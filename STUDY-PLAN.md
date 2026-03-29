@@ -81,13 +81,13 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 | Domain | Card Range | Count |
 |--------|-----------|-------|
-| Domain 1: General Construction | Cards 1-60 | ~60 |
-| Domain 2: Accounting & Financial Reporting | Cards 61-200 | ~140 |
-| Domain 3: Cost Accounting & Budgeting | Cards 201-280 | ~80 |
-| Domain 4: Taxation | Cards 281-360 | ~80 |
-| Domain 5: Internal Controls & Risk | Cards 361-420 | ~60 |
-| Domain 6: Information Technology | Cards 421-460 | ~40 |
-| Domain 7: Management & Organization | Cards 461-530 | ~70 |
+| Domain 1: General Construction | Cards 1-75 | 75 |
+| Domain 2: Accounting & Financial Reporting | Cards 76-225 | 150 |
+| Domain 3: Cost Accounting & Budgeting | Cards 226-300 | 75 |
+| Domain 4: Taxation | Cards 301-375 | 75 |
+| Domain 5: Internal Controls & Risk | Cards 376-425 | 50 |
+| Domain 6: Information Technology | Cards 426-460 | 35 |
+| Domain 7: Management & Organization | Cards 461-530 | 70 |
 
 ---
 
@@ -99,32 +99,32 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- Construction Industry Overview**
 - **Learn:** [Domain 1 Guide](domain-1-general.md) -- Industry structure, types of contractors (GC, specialty, heavy/highway), public vs. private work, industry economic cycles
-- **Flash cards:** Cards 1-10
+- **Flash cards:** Cards 1-13
 - **Practice:** 5 questions on contractor types and industry structure
 
 **Tuesday -- Project Delivery Methods**
 - **Learn:** Design-Bid-Build, Design-Build, CM at Risk, CM Agency, IPD (Integrated Project Delivery), Multi-Prime
-- **Flash cards:** Cards 11-20
+- **Flash cards:** Cards 14-25
 - **Practice:** 5 questions -- given a scenario, identify the correct delivery method and who bears the risk
 
 **Wednesday -- Contract Types & Pricing**
 - **Learn:** Lump sum (fixed price), GMP (Guaranteed Maximum Price), cost-plus, time & materials, unit price contracts. Risk allocation in each type. Change order mechanics.
-- **Flash cards:** Cards 21-30
+- **Flash cards:** Cards 26-38
 - **Practice:** 5 questions on contract type selection and risk allocation
 
 **Thursday -- Bonding & Suretyship**
 - **Learn:** Bid bonds, performance bonds, payment bonds. The surety relationship (principal, obligee, surety). Miller Act (federal) and Little Miller Acts (state). Bonding capacity and how it's calculated. Letters of credit vs. bonds.
-- **Flash cards:** Cards 31-40
+- **Flash cards:** Cards 39-50
 - **Practice:** 5 questions on bonding scenarios
 
 **Friday -- Insurance & Risk Transfer**
 - **Learn:** CGL (Commercial General Liability), Builder's Risk, Professional Liability, OCIP/CCIP (wrap-up programs), Workers' Comp, Umbrella/Excess policies, Subcontractor Default Insurance (SDI) vs. surety bonds
-- **Flash cards:** Cards 41-50
+- **Flash cards:** Cards 51-63
 - **Practice:** 5 questions on insurance coverage scenarios
 
 **Saturday -- Lien Law, Licensing & Regulatory**
 - **Learn:** Mechanic's lien rights, preliminary notices, lien waivers (conditional vs. unconditional, progress vs. final), contractor licensing, prevailing wage / Davis-Bacon Act, OSHA basics
-- **Flash cards:** Cards 51-60
+- **Flash cards:** Cards 64-75
 - **Practice:** 10 questions covering all of Week 1
 
 ### Spaced Repetition This Week
@@ -152,39 +152,39 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- Construction ERP Systems**
 - **Learn:** [Domain 6 Guide](domain-6-it.md) -- ERP system components (GL, AP, AR, payroll, job cost). Major construction ERP vendors (Sage, Viewpoint, CMiC, Procore). Integration points between modules. Cloud vs. on-premise trade-offs.
-- **Flash cards:** Cards 421-430
+- **Flash cards:** Cards 426-431
 - **Practice:** 5 questions on ERP selection and integration
-- **Review (spaced repetition):** Domain 1 cards 1-20
+- **Review (spaced repetition):** Domain 1 cards 1-25
 
 **Tuesday -- Estimating & Project Management Software**
 - **Learn:** Estimating software features, bid management, digital plan rooms, project management platforms, document control, submittals and RFI tracking
-- **Flash cards:** Cards 431-438
+- **Flash cards:** Cards 432-437
 - **Practice:** 5 questions on software selection scenarios
-- **Review:** Domain 1 cards 21-40
+- **Review:** Domain 1 cards 26-50
 
 **Wednesday -- BIM & Emerging Technology**
 - **Learn:** Building Information Modeling (BIM) -- 3D/4D/5D models, clash detection, LOD (Level of Development). Drones in construction. GPS/machine control. Prefabrication/modular construction technology. IoT on jobsites.
-- **Flash cards:** Cards 439-445
+- **Flash cards:** Cards 438-443
 - **Practice:** 5 questions on BIM and technology applications
-- **Review:** Domain 1 cards 41-60
+- **Review:** Domain 1 cards 51-75
 
 **Thursday -- Cybersecurity & Data Protection**
 - **Learn:** Cybersecurity threats in construction (phishing, ransomware, wire fraud). Data backup and disaster recovery. Access controls and user permissions. Cyber insurance. PCI compliance for payment processing.
-- **Flash cards:** Cards 446-452
+- **Flash cards:** Cards 444-449
 - **Practice:** 5 questions on cybersecurity scenarios
-- **Review:** Domain 1 cards 1-30 (second pass)
+- **Review:** Domain 1 cards 1-38 (second pass)
 
 **Friday -- System Implementation & Controls**
 - **Learn:** Software implementation lifecycle, data migration, user training, change management. IT general controls (ITGC). Segregation of duties in systems. Audit trails. Report writing and BI tools.
-- **Flash cards:** Cards 453-458
+- **Flash cards:** Cards 450-455
 - **Practice:** 5 questions on IT controls and implementation
-- **Review:** Domain 1 cards 31-60 (second pass)
+- **Review:** Domain 1 cards 39-75 (second pass)
 
 **Saturday -- Domain 6 Comprehensive Review**
 - **Learn:** Review all Domain 6 material, fill gaps
-- **Flash cards:** Cards 459-460 + review all Domain 6 cards (421-460)
+- **Flash cards:** Cards 456-460 + review all Domain 6 cards (426-460)
 - **Practice:** 10 questions covering all of Domain 6
-- **Review:** Domain 1 cards 1-60 (rapid pass -- flag any you still miss)
+- **Review:** Domain 1 cards 1-75 (rapid pass -- flag any you still miss)
 
 ### Spaced Repetition This Week
 - Daily 15-min review block: Rotate through Domain 1 cards as shown above
@@ -212,37 +212,37 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- ASC 606 Five-Step Model**
 - **Learn:** [Domain 2 Guide](domain-2-accounting.md) + [ASC 606 for Construction](ASC-606-CONSTRUCTION.md) -- The five steps: (1) Identify the contract, (2) Identify performance obligations, (3) Determine transaction price, (4) Allocate transaction price, (5) Recognize revenue. How ASC 606 replaced percentage-of-completion and completed contract methods.
-- **Flash cards:** Cards 61-72
+- **Flash cards:** Cards 76-88
 - **Practice:** 5 questions on the five-step model
-- **Review:** Domain 6 cards 421-440
+- **Review:** Domain 6 cards 426-443
 
 **Tuesday -- Performance Obligations & Contract Combinations**
 - **Learn:** Single vs. multiple performance obligations. Criteria for combining contracts. Criteria for separate performance obligations (capable of being distinct + distinct in context). Contract modifications (prospective vs. cumulative catch-up).
-- **Flash cards:** Cards 73-84
+- **Flash cards:** Cards 89-101
 - **Practice:** 5 questions -- given a scenario, identify whether to combine contracts or separate performance obligations
-- **Review:** Domain 6 cards 441-460
+- **Review:** Domain 6 cards 444-460
 
 **Wednesday -- Input vs. Output Methods (Revenue Recognition Over Time)**
 - **Learn:** Criteria for recognizing revenue over time (3 criteria, any one is sufficient). Input methods (cost-to-cost, most common in construction). Output methods (units delivered, milestones). Measuring progress. Cost-to-cost calculations with worked examples.
-- **Flash cards:** Cards 85-96
+- **Flash cards:** Cards 102-113
 - **Practice:** 10 cost-to-cost calculation problems (work these by hand)
-- **Review:** Domain 1 cards 1-30
+- **Review:** Domain 1 cards 1-38
 
 **Thursday -- Variable Consideration & Constraint**
 - **Learn:** Variable consideration (incentive fees, penalties, claims, change orders, liquidated damages). The constraint -- include variable consideration only to the extent it is probable a significant reversal won't occur. Expected value vs. most likely amount methods.
-- **Flash cards:** Cards 97-108
+- **Flash cards:** Cards 114-125
 - **Practice:** 5 questions on variable consideration scenarios
-- **Review:** Domain 1 cards 31-60
+- **Review:** Domain 1 cards 39-75
 
 **Friday -- Contract Costs & Loss Contracts**
 - **Learn:** Costs to obtain a contract (bid costs -- generally expensed; only capitalize if incremental and expected to recover). Costs to fulfill a contract (mobilization, pre-contract costs). Loss contracts -- recognize the entire loss immediately when identified. Calculating the provision for anticipated loss.
-- **Flash cards:** Cards 109-120
+- **Flash cards:** Cards 126-138
 - **Practice:** 5 loss contract calculation problems
-- **Review:** Domain 6 cards 421-460 (rapid pass)
+- **Review:** Domain 6 cards 426-460 (rapid pass)
 
 **Saturday -- ASC 606 Comprehensive Review**
 - **Learn:** Re-read [ASC 606 for Construction](ASC-606-CONSTRUCTION.md) end-to-end, fill gaps
-- **Flash cards:** Review cards 61-120
+- **Flash cards:** Cards 139-150 + review cards 76-138
 - **Practice:** 15 ASC 606 questions (mixed topics)
 - **Review:** Any Domain 1 or 6 cards you've been flagging
 
@@ -274,42 +274,42 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- Work-in-Progress (WIP) Schedules: Structure & Concepts**
 - **Learn:** [WIP Mastery](WIP-MASTERY.md) -- WIP schedule structure (contract price, costs incurred to date, estimated costs to complete, estimated total cost, % complete, earned revenue, billings to date, over/under billings). The relationship between the WIP schedule and the balance sheet/income statement.
-- **Flash cards:** Cards 121-132
+- **Flash cards:** Cards 151-163
 - **Practice:** 5 WIP interpretation questions
-- **Review:** Domain 2 cards 61-90
+- **Review:** Domain 2 cards 76-113
 
 **Tuesday -- WIP Calculations: Worked Examples**
 - **Learn:** [WIP Mastery](WIP-MASTERY.md) worked examples -- Calculate % complete, earned revenue, cost of revenue earned, gross profit, over/under billings for multiple contracts. Journal entries for billings, cost recognition, and revenue recognition.
-- **Flash cards:** Cards 133-144
+- **Flash cards:** Cards 164-175
 - **Practice:** Build a complete WIP schedule from scratch for 3 sample contracts (work by hand)
-- **Review:** Domain 2 cards 91-120
+- **Review:** Domain 2 cards 114-150
 
 **Wednesday -- WIP Analysis & Red Flags**
 - **Learn:** WIP analysis -- fade/gain analysis (how estimates change over time), profit fade, backlog analysis, gross profit trends, over-billing vs. under-billing patterns. Red flags: consistent over-billing, erratic estimate changes, jobs with zero profit adjustment. What auditors and sureties look for in a WIP.
-- **Flash cards:** Cards 145-156
+- **Flash cards:** Cards 176-188
 - **Practice:** Given 3 different WIP schedules, identify the red flags and explain what they indicate
-- **Review:** Domain 1 cards 31-60
+- **Review:** Domain 1 cards 39-75
 
 **Thursday -- Construction Financial Statements**
 - **Learn:** Construction-specific balance sheet presentation (costs and estimated earnings in excess of billings vs. billings in excess of costs and estimated earnings). Income statement presentation. Completed contract method (still used for some short-term contracts). Cash basis vs. accrual. Construction-specific notes and disclosures.
-- **Flash cards:** Cards 157-172
+- **Flash cards:** Cards 189-200
 - **Practice:** 5 questions on financial statement classification and presentation
-- **Review:** Domain 6 cards 421-460
+- **Review:** Domain 6 cards 426-460
 
 **Friday -- Joint Ventures, Consolidation & Other Topics**
 - **Learn:** Construction joint ventures -- proportionate consolidation vs. equity method. Accounting for JV interests. Prequalification financial statements. Percentage-of-completion wrap-up (legacy). Retainage accounting (asset for retainage receivable, liability for retainage payable). Uninstalled materials.
-- **Flash cards:** Cards 173-190
+- **Flash cards:** Cards 201-213
 - **Practice:** 5 questions on JVs, retainage, and consolidation
-- **Review:** Domain 2 cards 61-120
+- **Review:** Domain 2 cards 76-150
 
 **Saturday -- Domain 2 Comprehensive Review**
 - **Learn:** Review entire [Domain 2 Guide](domain-2-accounting.md), focus on weak areas
-- **Flash cards:** Cards 191-200 + review all Domain 2 cards (61-200)
+- **Flash cards:** Cards 214-225 + review all Domain 2 cards (76-225)
 - **Practice:** 20 mixed Domain 2 questions (include at least 5 WIP calculations)
 - **Review:** Build a one-page Domain 2 cheat sheet from memory
 
 ### Spaced Repetition This Week
-- Daily review rotates through Domains 1, 6, and Domain 2 Part 1 (cards 61-120) as shown above
+- Daily review rotates through Domains 1, 6, and Domain 2 Part 1 (cards 76-150) as shown above
 - Domains 1 and 6 should be near-automatic at this point
 
 ### Weekend Checkpoint (Sunday)
@@ -336,43 +336,43 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- Job Costing Fundamentals**
 - **Learn:** [Domain 3 Guide](domain-3-cost-accounting.md) -- Direct vs. indirect costs, job cost ledger structure, cost codes and cost categories (labor, material, subcontract, equipment, other). Job cost reports. Cost allocation to specific contracts.
-- **Flash cards:** Cards 201-215
+- **Flash cards:** Cards 226-238
 - **Practice:** 5 questions on cost classification and job costing
-- **Review:** Domain 2 cards 121-156 (WIP cards)
+- **Review:** Domain 2 cards 151-188 (WIP cards)
 
 **Tuesday -- Estimating & Budgeting**
 - **Learn:** Estimating process (quantity takeoff, pricing, bid assembly). Types of estimates (conceptual, schematic, detailed). Estimating accuracy ranges. Budget development from estimates. Baseline budget vs. revised budget. Change order impact on budgets.
-- **Flash cards:** Cards 216-228
+- **Flash cards:** Cards 239-250
 - **Practice:** 5 questions on estimating and budget scenarios
-- **Review:** Domain 2 cards 157-200
+- **Review:** Domain 2 cards 189-225
 
 **Wednesday -- Overhead Allocation & Equipment Costing**
 - **Learn:** Overhead allocation methods (direct labor hours, direct labor dollars, direct cost). Home office overhead vs. field overhead. Equipment costing (ownership vs. operating costs, internal rental rates, depreciation methods). Equipment rent vs. own analysis.
-- **Flash cards:** Cards 229-242
+- **Flash cards:** Cards 251-263
 - **Practice:** 5 overhead allocation calculation problems
-- **Review:** Domain 1 cards 1-30
+- **Review:** Domain 1 cards 1-38
 
 **Thursday -- Earned Value Management (EVM)**
 - **Learn:** EVM terminology: PV (Planned Value / BCWS), EV (Earned Value / BCWP), AC (Actual Cost / ACWP). Key metrics: SV (Schedule Variance = EV - PV), CV (Cost Variance = EV - AC), SPI (Schedule Performance Index = EV/PV), CPI (Cost Performance Index = EV/AC). EAC (Estimate at Completion) calculations.
-- **Flash cards:** Cards 243-255
+- **Flash cards:** Cards 264-275
 - **Practice:** 10 EVM calculation problems (work every formula by hand)
-- **Review:** Domain 2 cards 61-120 (ASC 606)
+- **Review:** Domain 2 cards 76-150 (ASC 606)
 
 **Friday -- Cost Reporting & Variance Analysis**
 - **Learn:** Job cost reports (cost to date, committed costs, projected final cost, variance). Variance analysis (labor productivity, material usage, subcontractor performance). Forecasting cost to complete. The connection between cost projections and WIP schedule estimates.
-- **Flash cards:** Cards 256-270
+- **Flash cards:** Cards 276-288
 - **Practice:** Given a job cost report, calculate variances and project final cost
-- **Review:** Domain 6 cards 421-460
+- **Review:** Domain 6 cards 426-460
 
 **Saturday -- Domain 3 Comprehensive Review**
 - **Learn:** Review [Domain 3 Guide](domain-3-cost-accounting.md), focus on formulas and calculations
-- **Flash cards:** Cards 271-280 + review all Domain 3 cards (201-280)
+- **Flash cards:** Cards 289-300 + review all Domain 3 cards (226-300)
 - **Practice:** 15 mixed Domain 3 questions + review [Formulas Cheat Sheet](FORMULAS.md) EVM section
 - **Review:** Write out all EVM formulas from memory, then verify
 
 ### Spaced Repetition This Week
 - Daily review rotates through Domains 1, 2, and 6 as shown above
-- Domain 2 WIP cards (121-156) get extra attention since they connect directly to cost accounting
+- Domain 2 WIP cards (151-188) get extra attention since they connect directly to cost accounting
 
 ### Weekend Checkpoint (Sunday)
 - **Self-assessment:** 25 Domain 3 questions, timed (30 minutes)
@@ -398,37 +398,37 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- Long-Term Contract Methods (Section 460)**
 - **Learn:** [Domain 4 Guide](domain-4-taxation.md) -- IRC Section 460 overview. Percentage-of-completion method (PCM) for tax purposes (required for large contractors). Completed contract method (CCM) for tax (available for small contractors). The 10% method (defer recognition until 10% of estimated costs incurred). Cost-to-cost for tax vs. GAAP.
-- **Flash cards:** Cards 281-295
+- **Flash cards:** Cards 301-313
 - **Practice:** 5 questions on Section 460 method selection
-- **Review:** Domain 3 cards 201-240
+- **Review:** Domain 3 cards 226-263
 
 **Tuesday -- Small Contractor Exemption & Method Selection**
 - **Learn:** Small contractor exemption ($30M gross receipts test, 3-year average, post-TCJA threshold). Exemption from PCM for small contractors. Home construction contract exception. Short-term contract exception (completed within 2 years). Method selection decision tree.
-- **Flash cards:** Cards 296-308
+- **Flash cards:** Cards 314-325
 - **Practice:** 5 scenarios -- determine which tax method applies to each contractor
-- **Review:** Domain 3 cards 241-280
+- **Review:** Domain 3 cards 264-300
 
 **Wednesday -- Look-Back Interest (Section 460(b))**
 - **Learn:** Look-back calculation. When look-back applies (contracts completed using PCM). How to calculate hypothetical tax underpayment/overpayment. De minimis exception. Filing Form 8697. Simplified marginal impact method vs. actual reallocation method.
-- **Flash cards:** Cards 309-320
+- **Flash cards:** Cards 326-338
 - **Practice:** 5 look-back calculation problems
-- **Review:** Domain 2 cards 61-120
+- **Review:** Domain 2 cards 76-150
 
 **Thursday -- Entity Selection & Tax Planning**
 - **Learn:** Entity selection for contractors (C-corp, S-corp, partnership, LLC, sole proprietor). Tax rate implications. Self-employment tax. Qualified business income deduction (Section 199A) for pass-through entities. Accounting method changes (Form 3115). Cash vs. accrual method selection. Section 481(a) adjustments.
-- **Flash cards:** Cards 321-340
+- **Flash cards:** Cards 339-350
 - **Practice:** 5 entity selection scenarios
-- **Review:** Domain 2 cards 121-170
+- **Review:** Domain 2 cards 151-200
 
 **Friday -- TCJA Impact & Other Tax Topics**
 - **Learn:** Tax Cuts and Jobs Act impact on contractors: gross receipts threshold increase, 100% bonus depreciation (phasing down), interest limitation (Section 163(j)), NOL rules, AMT changes. R&D credit for construction. Retirement plan options. Multi-state taxation issues for contractors.
-- **Flash cards:** Cards 341-355
+- **Flash cards:** Cards 351-363
 - **Practice:** 5 questions on TCJA provisions and tax planning
-- **Review:** Domain 1 cards 1-60
+- **Review:** Domain 1 cards 1-75
 
 **Saturday -- Domain 4 Comprehensive Review**
 - **Learn:** Review [Domain 4 Guide](domain-4-taxation.md) + [Tax Guide for Contractors](TAX-GUIDE-CONSTRUCTION.md)
-- **Flash cards:** Cards 356-360 + review all Domain 4 cards (281-360)
+- **Flash cards:** Cards 364-375 + review all Domain 4 cards (301-375)
 - **Practice:** 15 mixed Domain 4 questions
 - **Review:** Build a tax method decision tree from memory
 
@@ -460,37 +460,37 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Monday -- COSO Internal Control Framework**
 - **Learn:** [Domain 5 Guide](domain-5-internal-controls.md) -- COSO five components (Control Environment, Risk Assessment, Control Activities, Information & Communication, Monitoring). 17 principles. Applying COSO to a construction company. Tone at the top in a decentralized industry.
-- **Flash cards:** Cards 361-372
+- **Flash cards:** Cards 376-384
 - **Practice:** 5 questions on COSO components and principles
-- **Review:** Domain 4 cards 281-320
+- **Review:** Domain 4 cards 301-338
 
 **Tuesday -- Construction-Specific Controls**
 - **Learn:** Key controls for construction: job cost approvals, change order authorization, payroll controls (certified payroll, prevailing wage compliance), accounts payable (subcontractor invoices, lien waiver tracking), equipment controls, inventory/materials controls. Segregation of duties in small contractors.
-- **Flash cards:** Cards 373-384
+- **Flash cards:** Cards 385-392
 - **Practice:** 5 questions -- identify the missing control in a scenario
-- **Review:** Domain 4 cards 321-360
+- **Review:** Domain 4 cards 339-375
 
 **Wednesday -- Fraud in Construction**
 - **Learn:** Common construction fraud schemes: bid rigging, kickbacks, ghost employees, time theft, materials theft, fictitious subcontractors, overbilling schemes (front-loading, unbalanced bids), payroll fraud. Fraud triangle (pressure, opportunity, rationalization). Anti-fraud programs. Whistleblower mechanisms.
-- **Flash cards:** Cards 385-396
+- **Flash cards:** Cards 393-401
 - **Practice:** 5 fraud scenario identification questions
-- **Review:** Domain 2 cards 121-170 (WIP -- since WIP manipulation is a fraud risk)
+- **Review:** Domain 2 cards 151-200 (WIP -- since WIP manipulation is a fraud risk)
 
 **Thursday -- Risk Management & Insurance (Advanced)**
 - **Learn:** Enterprise risk management (ERM). Risk identification, assessment, response (avoid, mitigate, transfer, accept). Construction-specific risks: weather, labor shortages, material price escalation, design errors, subcontractor default, regulatory changes. Contract risk allocation clauses (indemnification, limitation of liability, consequential damages waiver).
-- **Flash cards:** Cards 397-408
+- **Flash cards:** Cards 402-409
 - **Practice:** 5 risk assessment scenarios
-- **Review:** Domain 3 cards 201-250
+- **Review:** Domain 3 cards 226-263
 
 **Friday -- Bonding Capacity & Surety Relationships**
 - **Learn:** How sureties evaluate contractors: financial statements (WIP is critical), working capital, net worth, bank relationships, management experience, work on hand, largest project completed. Bonding capacity calculations. How to improve bonding capacity. The CPA's role in surety submissions. Surety financial statement requirements.
-- **Flash cards:** Cards 409-418
+- **Flash cards:** Cards 410-417
 - **Practice:** Given financial data, assess bonding capacity and identify improvement opportunities
-- **Review:** Domain 3 cards 251-280
+- **Review:** Domain 3 cards 264-300
 
 **Saturday -- Domain 5 Comprehensive Review**
 - **Learn:** Review [Domain 5 Guide](domain-5-internal-controls.md), focus on weak areas
-- **Flash cards:** Cards 419-420 + review all Domain 5 cards (361-420)
+- **Flash cards:** Cards 418-425 + review all Domain 5 cards (376-425)
 - **Practice:** 15 mixed Domain 5 questions
 - **Review:** Connect Domain 5 to Domain 2 -- how do internal controls affect the reliability of WIP data?
 
@@ -522,31 +522,31 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Learn:** [Domain 7 Guide](domain-7-management.md) -- Strategic planning process for contractors. SWOT analysis. Market analysis and go/no-go decisions. Business development and client relationship management. Prequalification from the owner's perspective vs. the contractor's.
 - **Flash cards:** Cards 461-475
 - **Practice:** 5 questions on strategic planning and go/no-go analysis
-- **Review:** Domain 5 cards 361-396
+- **Review:** Domain 5 cards 376-401
 
 **Tuesday -- Human Resources & Labor**
 - **Learn:** HR management in construction: recruiting, retention, training, succession planning. Union vs. non-union labor. Prevailing wage and Davis-Bacon compliance (from management perspective). Employee vs. independent contractor classification. Safety programs and OSHA. Workers' comp experience modification rate (EMR).
 - **Flash cards:** Cards 476-490
 - **Practice:** 5 questions on HR and labor scenarios
-- **Review:** Domain 5 cards 397-420
+- **Review:** Domain 5 cards 402-425
 
 **Wednesday -- Financial Management & KPIs**
 - **Learn:** Key financial ratios and KPIs for contractors: current ratio, working capital, debt-to-equity, backlog, revenue per employee, overhead rate, profit fade, return on equity. Benchmarking against CFMA's Annual Financial Survey. Cash flow management in construction (front-loading vs. underbilling cash impact).
 - **Flash cards:** Cards 491-502
 - **Practice:** Calculate KPIs from given financial data, interpret results
-- **Review:** Domain 2 cards 61-120
+- **Review:** Domain 2 cards 76-150
 
 **Thursday -- Mergers, Acquisitions & Succession**
 - **Learn:** M&A in construction: valuation methods (book value, multiple of earnings, DCF), due diligence, key person risk, contract assignment, bonding transfer, goodwill. Succession planning: buy-sell agreements, ESOP, management buyout, family transition. Key person insurance.
 - **Flash cards:** Cards 503-515
 - **Practice:** 5 M&A and succession planning scenarios
-- **Review:** Domain 4 cards 281-340
+- **Review:** Domain 4 cards 301-350
 
 **Friday -- Legal & Organizational Structure**
 - **Learn:** Organizational structure for construction companies. Corporate governance. Board responsibilities. Dispute resolution (mediation, arbitration, litigation). Contract administration. Compliance programs. Ethics policies.
 - **Flash cards:** Cards 516-525
 - **Practice:** 5 questions on organizational and legal topics
-- **Review:** Domain 4 cards 341-360
+- **Review:** Domain 4 cards 351-375
 
 **Saturday -- Domain 7 Comprehensive Review**
 - **Learn:** Review [Domain 7 Guide](domain-7-management.md), focus on weak areas
@@ -582,25 +582,25 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Scenario:** A new construction company is forming. What entity type? What insurance? What bonding? What tax method? What ERP system? Work through a complete startup scenario.
 - **Flash cards:** Review your 30 weakest cards from any domain
 - **Practice:** 10 cross-domain questions (entity selection + insurance + tax methods)
-- **Review:** Domain 2 cards 61-120 (ASC 606 -- keep this sharp)
+- **Review:** Domain 2 cards 76-150 (ASC 606 -- keep this sharp)
 
 **Tuesday -- Scenario: Mid-Project Financial Review (Domains 2, 3, 5)**
 - **Scenario:** You're reviewing a contractor at mid-year. Analyze the WIP schedule, identify cost overruns from the job cost report, evaluate internal controls, and determine if there's a loss provision needed.
 - **Flash cards:** Review your 30 weakest cards from any domain
 - **Practice:** 10 cross-domain questions (WIP + job costing + controls)
-- **Review:** Domain 2 cards 121-200 (WIP + financial statements)
+- **Review:** Domain 2 cards 151-225 (WIP + financial statements)
 
 **Wednesday -- Scenario: Year-End Audit & Tax (Domains 2, 4, 5)**
 - **Scenario:** Year-end for a mid-size contractor. Prepare WIP adjustments, determine tax method compliance, calculate look-back interest, evaluate control deficiencies, prepare surety financial statements.
 - **Flash cards:** Review your 30 weakest cards from any domain
 - **Practice:** 10 cross-domain questions (financial reporting + tax + controls)
-- **Review:** Domain 4 cards 281-360
+- **Review:** Domain 4 cards 301-375
 
 **Thursday -- Scenario: Technology & Controls (Domains 5, 6, 7)**
 - **Scenario:** A contractor is implementing a new ERP system. Evaluate IT controls, change management, cybersecurity risks, segregation of duties, and the impact on financial reporting.
 - **Flash cards:** Review your 30 weakest cards from any domain
 - **Practice:** 10 cross-domain questions (IT + controls + management)
-- **Review:** Domain 3 cards 201-280
+- **Review:** Domain 3 cards 226-300
 
 **Friday -- Weak Area Deep Dive #1**
 - **Learn:** Revisit your #1 weakest domain (identified in Week 8 checkpoint). Re-read the domain guide. Focus on the topics you consistently miss on flash cards and practice questions.
@@ -641,13 +641,13 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Scenario:** A contractor is in financial distress. Analyze: WIP shows consistent over-billing, bonding capacity is declining, cash flow is negative, tax payments are delinquent, IT systems have control gaps, key employees are leaving. What do you do?
 - **Flash cards:** 30 weakest cards
 - **Practice:** 10 cross-domain questions
-- **Review:** Domain 2 cards 121-170 (WIP -- your most important cards)
+- **Review:** Domain 2 cards 151-200 (WIP -- your most important cards)
 
 **Tuesday -- Scenario: Growing Contractor (All Domains)**
 - **Scenario:** A contractor is growing from $20M to $50M revenue. Implications: may lose small contractor tax exemption, needs more bonding, ERP system needs upgrading, internal controls need strengthening, may need to add financial staff, M&A opportunities arise.
 - **Flash cards:** 30 weakest cards
 - **Practice:** 10 cross-domain questions
-- **Review:** Domain 4 cards 281-320 (tax method thresholds)
+- **Review:** Domain 4 cards 301-338 (tax method thresholds)
 
 **Wednesday -- Timed Mini-Exam #1**
 - **Practice:** 50 questions, 60 minutes, strict timing (1.2 min/question, matching real exam pace)
@@ -776,7 +776,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 **Tuesday -- Domain 2 Final Review (It's 25% of the Exam)**
 - **Learn:** [WIP Mastery](WIP-MASTERY.md) -- one final read-through
-- **Flash cards:** All Domain 2 cards (61-200) -- rapid pass
+- **Flash cards:** All Domain 2 cards (76-225) -- rapid pass
 - **Practice:** 10 WIP calculation problems + 10 ASC 606 questions
 - **Review:** Can you build a WIP schedule from memory? If not, do it one more time.
 
@@ -850,13 +850,13 @@ This table shows which domain flash cards to review each week, in addition to th
 
 | Week | New Domain | Review Domains (15 min/day rotation) |
 |------|-----------|--------------------------------------|
-| 1 | D1 (1-60) | Same-week cards only |
-| 2 | D6 (421-460) | D1 |
-| 3 | D2a (61-120) | D1, D6 |
-| 4 | D2b (121-200) | D1, D6, D2a |
-| 5 | D3 (201-280) | D2 (full), D1 |
-| 6 | D4 (281-360) | D2, D3 |
-| 7 | D5 (361-420) | D2, D3, D4 |
+| 1 | D1 (1-75) | Same-week cards only |
+| 2 | D6 (426-460) | D1 |
+| 3 | D2a (76-150) | D1, D6 |
+| 4 | D2b (151-225) | D1, D6, D2a |
+| 5 | D3 (226-300) | D2 (full), D1 |
+| 6 | D4 (301-375) | D2, D3 |
+| 7 | D5 (376-425) | D2, D3, D4 |
 | 8 | D7 (461-530) | D2, D4, D5 |
 | 9 | Cross-domain | Weakest cards from all domains |
 | 10 | Cross-domain | Weakest cards from all domains |

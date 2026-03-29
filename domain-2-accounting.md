@@ -891,6 +891,29 @@ This ASC topic covers two categories:
 
 ---
 
+## Bridge: How ASC 606 Decisions Flow Into the WIP Schedule
+
+Understanding ASC 606 and understanding WIP schedules are both necessary — but the exam tests whether you can **connect them**. Here's how each ASC 606 decision directly affects WIP line items:
+
+| ASC 606 Decision | WIP Schedule Impact |
+|------------------|-------------------|
+| **Step 1: Identify the contract** | Creates a new row on the WIP schedule. Combined contracts = one row. |
+| **Step 2: Performance obligations** | Usually single PO = single WIP line. Multiple POs = potentially separate WIP tracking. |
+| **Step 3: Transaction price** (including variable consideration) | Sets the **Contract Price** column. Change orders, claims, and incentives that meet the constraint increase this amount. |
+| **Step 4: Allocate transaction price** | Rarely affects WIP for single-PO contracts. For multiple POs, may require separate revenue tracking. |
+| **Step 5: Recognize revenue** (input method) | Drives **% Complete**, **Earned Revenue**, and **Gross Profit** columns. |
+| **Contract modification** (cumulative catch-up) | Changes Contract Price AND Total Estimated Cost → recalculates % Complete → adjusts Earned Revenue in current period. |
+| **Contract modification** (prospective) | Creates a new WIP row for the new PO, or adjusts remaining estimates only. |
+| **Loss contract identified** | Total Estimated Cost exceeds Contract Price → **Provision for Loss** recognized immediately for the FULL loss. |
+| **Uninstalled materials** | Excluded from **Costs to Date** in the % Complete numerator (or recognized at zero margin). |
+| **Variable consideration constrained** | Excluded from **Contract Price** until highly probable → reduces Earned Revenue and may increase Under-Billing. |
+
+**How to use this on the exam:** When you see a scenario with a contract modification, change order, or claim, mentally walk through: (1) How does this change the transaction price? (2) How does this change total estimated cost? (3) Recalculate % complete. (4) What's the new earned revenue? (5) Compare to billings for over/under. This 5-step mental process will answer 80% of Domain 2 calculation questions.
+
+> **Exam Alert**: The most common trap is changing one variable without recalculating the others. A change order that adds $500K to contract price AND $400K to estimated costs changes BOTH the numerator ratio and the total earned revenue. Candidates who only adjust one side get the wrong answer.
+
+---
+
 ## 4. Financial Statement Presentation
 
 ### Balance Sheet: Construction-Specific Items

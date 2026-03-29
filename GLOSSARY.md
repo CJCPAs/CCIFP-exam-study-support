@@ -350,7 +350,75 @@
 
 ---
 
-## Numbers & Thresholds (2024)
+## X
+
+*No common CCIFP terms begin with X.*
+
+---
+
+## Y
+
+*No common CCIFP terms begin with Y.*
+
+---
+
+## Z
+
+**Zero-Based Budgeting** — *Domain 3, 7* — A budgeting method where every expense must be justified from zero each period, rather than basing the budget on prior-year amounts plus incremental changes. Useful for controlling G&A overhead during revenue declines.
+
+**Zero-Profit Method** — *Domain 2* — Under ASC 606, when the outcome of a contract cannot be reliably estimated, revenue is recognized only to the extent of costs incurred (zero margin). No profit is recognized until the outcome becomes more certain.
+
+---
+
+## Additional Terms (Cross-Referenced)
+
+**AIA G702/G703** — *Domain 1, 2* — Standard forms for contractor payment applications. G702 is the Application and Certificate for Payment; G703 is the Continuation Sheet showing the schedule of values and progress billing detail. Used on most commercial construction projects.
+
+**Apprenticeship Program** — *Domain 7* — A structured training program combining classroom instruction with on-the-job training for construction craft workers. May be registered with the Department of Labor. Important for addressing the skilled labor shortage.
+
+**Backlog-to-Revenue Ratio** — *Domain 7* — Backlog divided by annual revenue. Indicates how many years of work are under contract. Typical range: 1.0-2.0. Below 1.0 signals a need to win more work; above 2.0 may indicate capacity constraints.
+
+**Benford's Law** — *Domain 5* — A statistical principle that in naturally occurring number sets, the leading digit "1" appears about 30% of the time, "2" about 17.6%, etc. Used in fraud detection to identify fabricated invoices or journal entries where digit distribution is unnatural.
+
+**Book-to-Burn Ratio** — *Domain 7* — The ratio of new contracts booked to revenue burned (recognized) in a period. A ratio > 1.0 means backlog is growing; < 1.0 means backlog is shrinking.
+
+**Borrowing Base Certificate** — *Domain 7* — A periodic report (usually monthly) submitted to the bank showing eligible receivables, inventory, and other collateral supporting the line of credit. The bank uses it to determine available borrowing.
+
+**Cash Conversion Cycle** — *Domain 7* — The time between paying for materials/labor and collecting payment from the owner. In construction: (days of WIP) + (days of receivables) − (days of payables). Shorter = better cash flow.
+
+**Certified Payroll** — *Domain 7* — A payroll report required on federal (Davis-Bacon) and many state prevailing wage projects. Certifies that workers were paid at or above the prevailing wage rate. Filed weekly with WH-347 form.
+
+**Contingency** — *Domain 3* — A dollar amount added to a cost estimate to cover unknown risks. Typically 2-10% of estimated direct costs. Should be explicitly tracked and released only as specific risks materialize — not used as a slush fund.
+
+**Earned Value (Construction Context)** — *Domain 3* — In construction productivity tracking (distinct from EVM metrics), the budgeted labor hours for work actually completed. Used to measure crew productivity against the estimate.
+
+**Final Completion** — *Domain 1* — The point at which ALL work is finished, including punch list items, cleaning, and all contractual obligations. Triggers final retention release. Distinct from substantial completion.
+
+**Joint Check Agreement** — *Domain 1, 5* — An arrangement where the GC issues a check payable to both the subcontractor and the sub's supplier/vendor. Ensures the supplier gets paid, reducing mechanic's lien risk. A risk management tool.
+
+**Notice to Proceed (NTP)** — *Domain 1* — Written notice from the owner directing the contractor to begin work. Typically starts the contract time clock. Work performed before NTP may not be compensable.
+
+**Pay Application** — *Domain 1, 2* — The contractor's monthly billing document submitted to the owner requesting payment for work completed. Usually on AIA G702/G703 forms. Includes schedule of values, retention, and change order status.
+
+**Punch List** — *Domain 1* — A list of incomplete or deficient work items identified near the end of a project that must be corrected before final completion. Typically prepared by the owner's representative or architect during a walk-through.
+
+**Request for Information (RFI)** — *Domain 1, 6* — A formal question from the contractor to the designer/owner seeking clarification on drawings or specifications. RFIs are tracked and numbered. Excessive RFIs may indicate poor design documents.
+
+**Schedule of Values (SOV)** — *Domain 1, 2* — A detailed breakdown of the contract price into line items used as the basis for monthly progress billing. Approved by the owner at project start. Front-loading the SOV accelerates cash flow but may be a red flag.
+
+**Shop Drawing** — *Domain 1, 6* — Detailed drawings prepared by the contractor or supplier showing how specific items will be fabricated and installed. Submitted to the designer for review and approval before fabrication.
+
+**Submittal** — *Domain 1, 6* — A document (product data, shop drawing, sample, or mock-up) submitted by the contractor to the designer for review. Part of the quality control process. Tracked in submittal logs.
+
+**Substantial Completion** — *Domain 1* — The point at which the work is sufficiently complete for the owner to use it for its intended purpose. Triggers: warranty period start, partial retention release, transfer of risk of loss. Different from final completion.
+
+**Surety Agent/Producer** — *Domain 1, 5* — The insurance professional who places the contractor's surety bonds with a surety company. Acts as an intermediary. The relationship is critical — a good agent advocates for the contractor's bonding capacity.
+
+**Time Value of Money (TVM)** — *Domain 7* — The principle that money available now is worth more than the same amount in the future due to its earning potential. Relevant to: project financing, equipment lease-vs-buy analysis, business valuation (DCF method).
+
+---
+
+## Numbers & Thresholds (2024-2025)
 
 | Threshold | Amount | Significance |
 |-----------|--------|-------------|

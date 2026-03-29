@@ -83,7 +83,7 @@ The **Certified Construction Industry Financial Professional** designation is ad
 
 | Resource | Description |
 |----------|-------------|
-| [Flash Cards (530+)](FLASH-CARDS.md) | Scenario-based cards organized by domain and difficulty |
+| [Flash Cards (530)](FLASH-CARDS.md) | Scenario-based cards organized by domain and difficulty |
 | [Practice Exam 1](practice-exams/exam-1.md) | 100 questions, full exam simulation |
 | [Practice Exam 2](practice-exams/exam-2.md) | 100 questions, full exam simulation |
 | [Practice Exam 3](practice-exams/exam-3.md) | 100 questions, full exam simulation |

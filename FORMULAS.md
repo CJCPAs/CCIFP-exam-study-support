@@ -370,6 +370,154 @@ CAGR = (Ending Value / Beginning Value)^(1/n) − 1
 
 ---
 
+## 8. ASC 606 Specific Calculations (Domain 2)
+
+### Variable Consideration — Expected Value Method
+
+```
+Expected Value = Σ (Probability × Amount) for each possible outcome
+```
+
+**Example:** Incentive fee: 60% chance of $500K, 40% chance of $0
+→ Expected value = (0.60 × $500,000) + (0.40 × $0) = **$300,000**
+
+Include only if "highly probable" a significant reversal won't occur (constraint test).
+
+### Variable Consideration — Most Likely Amount Method
+
+```
+Most Likely Amount = The single most probable outcome
+```
+
+Use when outcomes are binary (all-or-nothing). Example: Liquidated damages of $200K/day — either assessed or not.
+
+### Contract Modification — Cumulative Catch-Up
+
+```
+Step 1: New Transaction Price = Old Price + Modification Amount
+Step 2: New Total Estimated Cost = Old Estimate + Modification Costs
+Step 3: New % Complete = Costs to Date / New Total Estimated Cost
+Step 4: New Cumulative Revenue = New % Complete × New Transaction Price
+Step 5: Current Period Revenue = New Cumulative Revenue − Prior Cumulative Revenue
+```
+
+### Costs to Fulfill a Contract (ASC 340-40)
+
+Capitalize if ALL three criteria met:
+1. Costs relate directly to a specific contract
+2. Costs generate or enhance resources used to satisfy future POs
+3. Costs are expected to be recovered
+
+---
+
+## 9. Depreciation Methods (Domain 4)
+
+### MACRS Recovery Periods (Construction Assets)
+
+| Asset Type | GDS (Regular MACRS) | ADS (Alternative) |
+|-----------|--------------------|--------------------|
+| Vehicles (cars, light trucks) | 5 years | 5 years |
+| Heavy equipment (excavators, cranes) | 5 years | 6 years |
+| Office furniture & fixtures | 7 years | 10 years |
+| Land improvements (site work) | 15 years | 20 years |
+| Nonresidential buildings | 39 years | 40 years |
+| Residential rental property | 27.5 years | 30 years |
+
+### MACRS Double Declining Balance (200% DB)
+
+```
+Year 1 Rate = (2 / Recovery Period) × Cost (after bonus depreciation if applicable)
+Subsequent years: (2 / Recovery Period) × Remaining Book Value
+Switch to straight-line when SL produces a larger deduction
+```
+
+### Section 179 + Bonus Depreciation Ordering
+
+```
+Step 1: Apply Section 179 (up to annual limit) — get both federal AND state deductions
+Step 2: Apply Bonus Depreciation to remaining cost — federal deduction (state varies)
+Step 3: Apply regular MACRS to any amount not covered by 179 or bonus
+```
+
+### Units of Production Depreciation (Equipment)
+
+```
+Per-Unit Cost = (Cost − Salvage Value) / Total Estimated Units (hours, miles, CY)
+Annual Depreciation = Per-Unit Cost × Actual Units Used
+```
+
+---
+
+## 10. Additional Tax Formulas (Domain 4)
+
+### UNICAP Simplified Production Method (Section 263A)
+
+```
+Additional Costs to Capitalize =
+  (Total Indirect Costs ÷ Total Direct Costs) × Direct Costs Allocated to Contracts
+```
+
+Small contractors (≤$29M average gross receipts) are EXEMPT from UNICAP.
+
+### Excess Business Loss Limitation (Section 461(l))
+
+```
+Excess Business Loss = Business Losses − (Business Income + Threshold Amount)
+Threshold (2024): $305,000 single / $610,000 MFJ
+Excess is treated as NOL carryforward, not currently deductible
+```
+
+### Self-Employment Tax
+
+```
+SE Tax = 92.35% × Net SE Income × 15.3% (up to SS wage base)
+                                    + 2.9% (Medicare on amount above SS wage base)
+                                    + 0.9% (Additional Medicare if over $200K/$250K MFJ)
+```
+
+### Installment Sale — Gross Profit Percentage
+
+```
+Gross Profit % = (Selling Price − Adjusted Basis) / Selling Price
+Taxable Gain Each Year = Payment Received × Gross Profit %
+```
+
+Used when selling a construction company via installment sale.
+
+---
+
+## 11. Construction-Specific Ratios (Domain 7)
+
+### Cash Conversion Cycle
+
+```
+Cash Conversion Cycle = Days of WIP + Days of Receivables − Days of Payables
+  Where:
+    Days of WIP = (Under-Billings / Annual Revenue) × 365
+    Days of Receivables = (AR / Annual Revenue) × 365
+    Days of Payables = (AP / Annual Revenue) × 365
+```
+
+Shorter cycle = better cash flow management.
+
+### Book-to-Burn Ratio
+
+```
+Book-to-Burn = New Contracts Booked / Revenue Recognized (in same period)
+  > 1.0 = Backlog growing
+  < 1.0 = Backlog shrinking
+```
+
+### Borrowing Base Calculation
+
+```
+Borrowing Base = (% × Eligible Receivables) − Over-Billings − Outstanding Draws
+  Typical %: 75-80% of receivables under 90 days
+  Eligible excludes: retention, related party receivables, foreign receivables
+```
+
+---
+
 ## Quick Reference Card
 
 | What You Need | Formula |
@@ -390,6 +538,15 @@ CAGR = (Ending Value / Beginning Value)^(1/n) − 1
 | Bonding Capacity | ~10× Net Worth |
 | QBI Deduction | 20% × QBI (subject to W-2/UBIA limit) |
 | EMR | Actual Losses / Expected Losses |
+| Variable Consideration (EV) | Σ (Probability × Amount) |
+| Cumulative Catch-Up | New % × New Price − Prior Revenue |
+| MACRS Year 1 (200% DB) | (2 / Life) × Cost |
+| Borrowing Base | (% × Eligible AR) − Over-Billings |
+| Cash Conversion Cycle | Days WIP + Days AR − Days AP |
+| Book-to-Burn | New Contracts / Revenue Recognized |
+| SE Tax | 92.35% × Net SE Income × 15.3% |
+| Installment GP % | (Sell Price − Basis) / Sell Price |
+| Excess Business Loss | Bus. Loss − (Bus. Income + Threshold) |
 
 ---
 

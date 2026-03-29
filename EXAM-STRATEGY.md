@@ -260,24 +260,29 @@ Think through the chain:
 
 ### You're Ready to Pass If:
 
-- [ ] You score 75%+ on all three practice exams
-- [ ] You can calculate WIP schedules in your sleep
-- [ ] You can explain the 5 steps of ASC 606 without looking
-- [ ] You know the PCM/CCM decision tree for tax
-- [ ] You can calculate look-back interest
-- [ ] You can calculate EVM metrics (CPI, SPI, EAC)
-- [ ] You know COSO's 5 components
-- [ ] You can name 5 common construction fraud schemes
-- [ ] You understand bonding capacity calculation
-- [ ] You know the TCJA impacts on contractors (199A, 163(j), bonus depreciation)
+These are **measurable benchmarks** — test yourself honestly.
+
+| Skill | Benchmark | How to Test |
+|-------|-----------|-------------|
+| Practice exam scores | Score 75%+ on all 3 practice exams | Take each exam timed (2 hours per 100 questions) |
+| WIP schedule calculations | Solve 5 WIP problems in 15 minutes with 90%+ accuracy | Use WIP practice problems from [WIP-MASTERY.md](WIP-MASTERY.md) |
+| ASC 606 5-step model | Write all 5 steps and key decisions from memory in 3 minutes | Blank paper test — write, then check against [ASC-606-CONSTRUCTION.md](ASC-606-CONSTRUCTION.md) |
+| Tax method decision tree | Correctly classify 10 contractor scenarios (PCM/CCM/10%) in 5 minutes | Use Domain 4 practice questions — must get 9/10 correct |
+| Look-back interest | Complete a 3-year look-back calculation in 10 minutes | Use the worked example in [TAX-GUIDE-CONSTRUCTION.md](TAX-GUIDE-CONSTRUCTION.md), then do it without looking |
+| EVM metrics | Calculate CPI, SPI, EAC, CV, SV from raw data in 5 minutes | Given PV, EV, AC, BAC — calculate all 5 metrics without formula reference |
+| COSO framework | List all 5 components and give a construction example for each in 2 minutes | Write them, then check against [domain-5-internal-controls.md](domain-5-internal-controls.md) |
+| Construction fraud | Name and describe 6+ fraud schemes with red flags in 3 minutes | Write from memory, check against Domain 5 guide |
+| Bonding capacity | Calculate aggregate and single-job capacity from a simple balance sheet in 5 minutes | Given equity and working capital, calculate capacity with rule-of-thumb formulas |
+| TCJA impacts | List 4 key TCJA changes for contractors and their effects in 2 minutes | 199A, 163(j), bonus depreciation schedule, small contractor threshold — write all from memory |
 
 ### You Need More Study If:
 
-- You consistently score below 70% on practice exams
-- You can't distinguish GAAP from tax revenue recognition methods
-- WIP calculations confuse you
-- You don't know what over-billing vs under-billing means
-- You're guessing on most Domain 2 questions
+- You score below 70% on any practice exam
+- WIP calculations take you more than 5 minutes per problem
+- You confuse GAAP revenue recognition (ASC 606) with tax methods (PCM/CCM)
+- You can't determine over-billing vs under-billing from a set of numbers within 60 seconds
+- You're guessing on more than 30% of Domain 2 questions
+- You can't recall the bonus depreciation phase-down schedule (100/80/60/40/20/0)
 
 ---
 

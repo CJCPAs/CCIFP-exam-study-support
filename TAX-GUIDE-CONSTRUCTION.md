@@ -1,6 +1,6 @@
 # Tax Guide for Construction Contractors: Complete CCIFP Reference
 
-> A comprehensive reference covering long-term contract accounting for tax, entity selection, TCJA impacts, multi-state issues, and more. All thresholds reflect 2024-2026 indexed amounts unless otherwise noted.
+> A comprehensive reference covering long-term contract accounting for tax, entity selection, TCJA impacts, multi-state issues, and more. All thresholds reflect 2024-2025 indexed amounts (with 2026 estimates where available) unless otherwise noted. See the Quick Reference table at the end for a consolidated view of all key thresholds.
 
 ---
 
@@ -34,7 +34,7 @@ START: Is this a long-term contract?
 |          No special long-term contract rules apply.
 |
 +-- YES --> Is the taxpayer a "large contractor"?
-            (Average annual gross receipts > $29M over prior 3 tax years)
+            (Average annual gross receipts > $29M (2024, inflation-adjusted annually) over prior 3 tax years)
             |
             +-- YES --> MUST use Percentage-of-Completion Method (PCM) for tax
             |           - No exceptions (unless home construction contract -- see below)
@@ -130,7 +130,7 @@ Current Year Revenue = Cumulative Revenue - Revenue Recognized in Prior Years
 
 ### UNICAP Rules (Section 263A)
 
-Large contractors (>$29M gross receipts) must capitalize indirect costs to their long-term contracts under Section 263A. This is called the "UNICAP" requirement.
+Large contractors (>$29M (2024, inflation-adjusted annually) gross receipts) must capitalize indirect costs to their long-term contracts under Section 263A. This is called the "UNICAP" requirement.
 
 **Costs that must be capitalized under UNICAP:**
 
@@ -149,7 +149,7 @@ Large contractors (>$29M gross receipts) must capitalize indirect costs to their
 2. **Simplified service cost method** -- uses labor-based allocation
 3. **Modified simplified production method** -- combination approach
 
-**Exam Alert:** Small contractors (under $29M) are exempt from UNICAP for long-term contracts. This is one of the biggest advantages of the small contractor exemption.
+**Exam Alert:** Small contractors (under $29M (2024, inflation-adjusted annually)) are exempt from UNICAP for long-term contracts. This is one of the biggest advantages of the small contractor exemption.
 
 ### Interaction with AMT (Alternative Minimum Tax)
 
@@ -221,9 +221,9 @@ This is a critical and heavily tested concept. A contract is complete when:
 
 | Contractor Type | Can Use CCM? | Conditions |
 |-----------------|-------------|------------|
-| Small contractor (under $29M avg gross receipts) | Yes | For contracts expected to complete within 2 years OR home construction contracts |
+| Small contractor (under $29M (2024, inflation-adjusted annually) avg gross receipts) | Yes | For contracts expected to complete within 2 years OR home construction contracts |
 | Small contractor -- home construction | Yes | For ALL home construction contracts regardless of duration |
-| Large contractor (over $29M) | No | Must use PCM (except home construction) |
+| Large contractor (over $29M (2024, inflation-adjusted annually)) | No | Must use PCM (except home construction) |
 | Large contractor -- home construction | Yes | Only for home construction contracts |
 
 ### Home Construction Contract Exception
@@ -273,7 +273,7 @@ The 10% method is most advantageous when:
 
 ### Who Can Use It
 
-- Small contractors (under $29M) for contracts expected to take more than 2 years
+- Small contractors (under $29M (2024, inflation-adjusted annually)) for contracts expected to take more than 2 years
 - Available as an alternative to PCM for non-home-construction contracts
 - NOT available for large contractors (they must use PCM)
 
@@ -602,8 +602,8 @@ Effective tax savings at 37% rate: $120,000 x 37% = $44,400
 
 | Feature | Section 179 | Bonus Depreciation |
 |---------|-------------|-------------------|
-| Annual limit | $1,220,000 (2024) | Unlimited |
-| Phase-out threshold | $3,050,000 (2024) | No phase-out |
+| Annual limit | $1,160,000 (2023) / $1,220,000 (2024) / $1,250,000 (2025 est.) | Unlimited |
+| Phase-out threshold | $2,890,000 (2023) / $3,050,000 (2024) / $3,130,000 (2025 est.) | No phase-out |
 | Taxable income limitation | Yes (cannot create a loss) | No (can create/increase a loss) |
 | State treatment | Varies widely; many states decouple | Varies; many states decouple |
 | Election | Elective (property-by-property) | Automatic (opt-out available) |
@@ -636,7 +636,7 @@ Business Interest Income + 30% of Adjusted Taxable Income (ATI)
 
 **Important:** For tax years beginning after 2021, ATI is calculated WITHOUT adding back depreciation, amortization, or depletion. This makes the limitation more restrictive.
 
-**Small business exception:** Taxpayers with average annual gross receipts of $29M or less (same threshold as small contractor exemption) are exempt from Section 163(j).
+**Small business exception:** Taxpayers with average annual gross receipts of $29M or less (2024, inflation-adjusted annually; same threshold as small contractor exemption) are exempt from Section 163(j).
 
 **Electing Real Property Trade or Business:**
 
@@ -1610,22 +1610,61 @@ Pacific Coast Builders is headquartered in Oregon (no sales tax). They perform a
 
 ---
 
-## Quick Reference: Key Thresholds (2024-2026)
+## Quick Reference: Current Thresholds (2024-2026)
+
+### Construction-Specific Thresholds
 
 | Item | 2024 | 2025 (est.) | 2026 (est.) |
 |------|------|-------------|-------------|
-| Small contractor exemption | $29M | $30M | $31M |
-| Section 179 expense limit | $1,220,000 | $1,250,000 | TBD |
-| Section 179 phase-out threshold | $3,050,000 | $3,130,000 | TBD |
-| QBI deduction phase-in (single) | $191,950 | $197,300 | Expires? |
-| QBI deduction phase-in (MFJ) | $383,900 | $394,600 | Expires? |
-| Bonus depreciation rate | 60% | 40% | 20% |
-| Excess business loss (single) | $305,000 | $313,000 | TBD |
-| Excess business loss (MFJ) | $610,000 | $626,000 | TBD |
-| Social Security wage base | $168,600 | $176,100 | TBD |
-| Estate tax exemption | $13.61M | $13.99M | ~$7M (sunset?) |
+| Small contractor exemption (3-yr avg gross receipts) | $29M | $30M | $31M |
+| Section 163(j) small business exception | $29M | $30M | $31M |
 
-**Note:** 2025 and 2026 figures are estimates based on projected CPI adjustments. Actual amounts will be published by the IRS in Revenue Procedures. The TCJA provisions (QBI deduction, bonus depreciation, excess business loss limitation) are scheduled to expire or phase down -- legislative changes may alter these projections.
+### Depreciation and Expensing
+
+| Item | 2023 | 2024 | 2025 (est.) | 2026 (est.) |
+|------|------|------|-------------|-------------|
+| Section 179 expense limit | $1,160,000 | $1,220,000 | $1,250,000 | Indexed to CPI |
+| Section 179 phase-out threshold | $2,890,000 | $3,050,000 | $3,130,000 | Indexed to CPI |
+| Bonus depreciation rate | 80% | 60% | 40% | 20% |
+
+### Bonus Depreciation Phase-Down Schedule
+
+| Tax Year | Rate |
+|----------|------|
+| 2022 and prior | 100% |
+| 2023 | 80% |
+| 2024 | 60% |
+| 2025 | 40% |
+| 2026 | 20% |
+| 2027+ | 0% |
+
+### Pass-Through and QBI Thresholds
+
+| Item | 2024 | 2025 (est.) | 2026 (est.) |
+|------|------|-------------|-------------|
+| QBI deduction phase-in (single) | $191,950 | $197,300 | Scheduled to expire 12/31/2025 |
+| QBI deduction phase-in (MFJ) | $383,900 | $394,600 | Scheduled to expire 12/31/2025 |
+| Excess business loss limit (single) | $305,000 | $313,000 | Indexed to CPI |
+| Excess business loss limit (MFJ) | $610,000 | $626,000 | Indexed to CPI |
+
+### Payroll and Estate
+
+| Item | 2024 | 2025 (est.) | 2026 (est.) |
+|------|------|-------------|-------------|
+| Social Security wage base | $168,600 | $176,100 | Indexed to CPI |
+| Estate tax exemption | $13.61M | $13.99M | ~$7M (TCJA sunset) |
+
+### Corporate Tax Rate
+
+| Item | 2024-2026 |
+|------|-----------|
+| C-Corp rate | Flat 21% (permanent under TCJA) |
+| Top individual rate | 37% (scheduled to revert to 39.6% after 2025) |
+
+**Notes:**
+- 2025 and 2026 figures marked "(est.)" are estimates based on projected CPI adjustments. Actual amounts will be published by the IRS in Revenue Procedures.
+- TCJA provisions scheduled to expire or phase down after 2025: QBI deduction (Section 199A), individual rate reductions, estate tax exemption doubling. Legislative changes may alter these projections.
+- "Indexed to CPI" means the IRS will publish the exact amount annually; the value is not yet known.
 
 ---
 
