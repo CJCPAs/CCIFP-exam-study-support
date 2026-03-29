@@ -7,14 +7,14 @@
 > **Warning**
 > **IMPORTANT: Please Read Before Using This Resource**
 >
-> This guide is for informational and educational purposes only and does not constitute professional accounting, tax, legal, or financial advice. The information may not be complete or current, and accounting standards, tax laws, and regulations change frequently. Always consult with a qualified CPA, tax professional, or attorney before making decisions about your specific situation. See the [full disclaimer](#important-disclaimer) below.
+> This study guide is for informational and educational purposes only and does not constitute professional accounting, tax, legal, or financial advice. It is an **exam preparation resource**, not a practice manual. Accounting standards, tax laws, and exam content change frequently. Always consult with a qualified professional before making decisions about your specific situation, and verify current exam requirements directly with [ICCIFP](https://www.iccifp.org/). See the [full disclaimer](#important-disclaimer) below.
 
 > **Note**
 > **Open Source & Community-Driven**
 >
-> A comprehensive, community-driven resource for CCIFP exam preparation — covering all 7 exam domains, WIP schedules, ASC 606, construction taxation, and more.
+> A comprehensive, community-driven study resource for the CCIFP (Certified Construction Industry Financial Professional) exam — covering all 7 exam domains with study guides, flash cards, practice exams, and real-world scenarios.
 >
-> We believe accurate construction accounting knowledge should be accessible to everyone. This is an open source project and we welcome contributions, corrections, and improvements from the community. If you find an error or have expertise to share, please contribute! Together, we can make this resource better for everyone.
+> We believe quality exam preparation materials should be accessible to everyone in the construction finance community. This is an open source project and we welcome contributions, corrections, and improvements. If you find an error, spot an outdated threshold, or have expertise to share, please contribute! Together, we can make this the best CCIFP study resource available.
 >
 > Found an issue? [Open an issue](../../issues) or [submit a pull request](../../pulls).
 
@@ -151,45 +151,50 @@ Found an error? Have a suggestion? This resource improves with input from the co
 
 ## Important Disclaimer
 
-**THIS GUIDE IS FOR INFORMATIONAL AND EDUCATIONAL PURPOSES ONLY.**
+**THIS STUDY GUIDE IS FOR INFORMATIONAL AND EDUCATIONAL PURPOSES ONLY.**
 
-The information contained in this guide, including all tutorials, templates, examples, charts of accounts, checklists, and reference materials, is provided "as is" without warranty of any kind, express or implied. This guide does not constitute professional accounting, tax, legal, or financial advice.
+The information contained in this guide, including all study guides, flash cards, practice exams, formulas, scenarios, and reference materials, is provided "as is" without warranty of any kind, express or implied. This guide does not constitute professional accounting, tax, legal, or financial advice. It is an **exam preparation resource**, not a practice manual or authoritative reference.
 
 **Please Note:**
 
-**Not Professional Advice:** This guide is not a substitute for professional accounting, tax, or legal counsel. Every business situation is unique, and the information provided here may not be appropriate for your specific circumstances. Construction accounting involves complex areas including revenue recognition under ASC 606, percentage-of-completion accounting, and job costing methodologies that require professional judgment.
+**Not Professional Advice:** This study guide is not a substitute for professional accounting, tax, or legal counsel. The content is designed to help candidates prepare for the CCIFP exam, not to provide guidance for real-world accounting, tax, or business decisions. Construction accounting involves complex areas including revenue recognition under ASC 606, long-term contract taxation, and cost accounting methodologies that require professional judgment in practice.
 
-**No CPA-Client Relationship:** Reading, using, or relying on this guide does not create a CPA-client, attorney-client, or any other professional relationship between you and the author(s) or publisher(s) of this content.
+**No CPA-Client Relationship:** Reading, using, or relying on this guide does not create a CPA-client, attorney-client, or any other professional relationship between you and the author(s) or contributor(s) of this content.
 
-**Verify with Professionals:** Before implementing any accounting methods, chart of accounts structures, job costing procedures, WIP schedules, or other financial practices described in this guide, you should consult with qualified professionals including:
+**Not Affiliated with ICCIFP or CFMA:** This is an independent, community-created study resource. It is **not** published, endorsed, or affiliated with the Institute of Certified Construction Industry Financial Professionals (ICCIFP), the Construction Financial Management Association (CFMA), or any official exam body. Always verify current exam content, format, eligibility requirements, and registration details directly at [iccifp.org](https://www.iccifp.org/).
 
+**Verify with Authoritative Sources:** Before relying on any accounting standards, tax thresholds, or regulatory information in this guide for professional purposes, verify with authoritative sources including:
+
+- The [Financial Accounting Standards Board (FASB)](https://www.fasb.org/) for current GAAP standards
+- The [IRS](https://www.irs.gov/) for current tax law, thresholds, and forms
+- The [AICPA](https://www.aicpa.org/) Audit and Accounting Guide for Construction Contractors
 - A Certified Public Accountant (CPA) with construction industry experience
-- A tax professional familiar with contractor tax obligations
-- An attorney for lien law, contract, and compliance matters
 - A surety bond professional for bonding capacity questions
 
-**Accuracy Not Guaranteed:** While every effort has been made to ensure accuracy, accounting standards (GAAP/ASC 606), tax laws, lien statutes, and software features change frequently. The author(s) and contributors make no guarantees that the information is current, complete, or error-free. Even authoritative sources like the AICPA Audit and Accounting Guide for Construction Contractors cannot cover every detail — neither can this guide.
+**Accuracy Not Guaranteed:** While every effort has been made to ensure accuracy, accounting standards (GAAP/ASC 606), tax laws (IRC Section 460, TCJA provisions), inflation-adjusted thresholds, and exam content change frequently. The author(s) and contributors make no guarantees that the information is current, complete, or error-free. Tax thresholds, Section 179 limits, bonus depreciation percentages, and QBI phase-in amounts are inflation-adjusted annually — always verify the current year's figures with the IRS.
 
-**Open Source Disclaimer:** This is a community-driven, open source project. While we welcome contributions and strive for accuracy, content is provided by various contributors and may contain errors. Always verify critical information with authoritative sources such as the Financial Accounting Standards Board (FASB), your state's contractor licensing board, or a qualified professional.
+**Practice Exam Disclaimer:** The practice exams in this guide are **not** actual CCIFP exam questions and have no connection to ICCIFP's exam development process. They are independently created to approximate exam-level difficulty and domain coverage. Actual exam questions, passing scores, and question formats may differ. Calculation answers have not been independently audited — verify any answer that seems incorrect.
 
-**State and Local Variations:** Construction accounting requirements, lien laws, retention rules, prevailing wage requirements, and tax obligations vary significantly by state, county, and municipality. This guide provides general guidance and may not address requirements specific to your jurisdiction. Always verify requirements with your state contractor licensing board and local authorities.
+**Open Source Disclaimer:** This is a community-driven, open source project. Content is provided by various contributors and may contain errors, outdated information, or differences of professional opinion. Always verify critical information — especially numerical thresholds, tax rates, and accounting treatments — with authoritative sources before relying on them for exam preparation or professional purposes.
 
-**Regulatory References:** Construction accounting is governed by various standards and regulations including:
+**Regulatory References:** The CCIFP exam covers topics governed by various standards and regulations including:
 
 - ASC 606 (Revenue from Contracts with Customers) — FASB standard for revenue recognition
 - ASC 340-40 (Other Assets and Deferred Costs — Contracts with Customers)
+- ASC 842 (Leases) and ASC 326 (Credit Losses / CECL)
+- IRC Section 460 — Long-term contract accounting methods for tax
+- Tax Cuts and Jobs Act (TCJA) — Section 199A, 163(j), bonus depreciation
+- COSO Internal Control Framework
 - AICPA Audit and Accounting Guide: Construction Contractors
-- State-specific contractor licensing laws and lien statutes
-- Davis-Bacon Act (for federal prevailing wage requirements)
-- State prevailing wage laws (vary by jurisdiction)
+- Davis-Bacon Act and state prevailing wage laws
 
-**Limitation of Liability:** In no event shall the author(s), publisher(s), or contributors be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of or reliance on this guide.
+**Limitation of Liability:** In no event shall the author(s), publisher(s), or contributors be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of or reliance on this guide, including but not limited to exam outcomes, professional decisions, or financial losses.
 
-**Your Responsibility:** You are solely responsible for determining whether the information in this guide is appropriate for your situation and for any actions you take based on this information.
+**Your Responsibility:** You are solely responsible for determining whether the information in this guide is appropriate for your exam preparation and for any actions you take based on this information. Passing the CCIFP exam depends on many factors beyond any single study resource.
 
 **BY USING THIS GUIDE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREE TO THIS DISCLAIMER.**
 
-If you need professional assistance with your construction accounting, please consult with a licensed CPA who specializes in construction accounting, a construction attorney, or other qualified professional in your area.
+If you need professional assistance with construction accounting, tax compliance, or bonding, please consult with a licensed CPA who specializes in the construction industry, a construction attorney, or other qualified professional in your area. For CCIFP exam registration and requirements, visit [iccifp.org](https://www.iccifp.org/).
 
 ---
 
