@@ -1,6 +1,10 @@
-# Domain 6: Information Technology (~8% of Exam)
+# Domain 6: Information Technology
 
-> **Technology is reshaping construction finance.** At 8% of the exam, this is the smallest domain — but it's also where the industry is changing fastest. The exam tests whether you understand the technology ecosystem that supports construction financial management, not whether you can configure software.
+*Last Updated: December 2026*
+
+> **Exam weight:** **Information Technology is 7% of the current exam, about 14 of 200 questions** ([exam content outline](https://ccifp.cfma.org/examcontent)). It is one of the smaller domains (Human Resources is also 7% and Taxes is 6%), so limit your study time here. The "Exam Alert" boxes below are this guide's study suggestions, not statements about actual exam questions.
+
+> **Technology is reshaping construction finance.** Focus on the technology ecosystem that supports construction financial management, not on how to configure software. Vendor names, ownership, pricing, implementation times, and dollar or percentage ranges in this guide are general planning estimates, not survey data or quotes. Software changes often, so confirm details with the vendor.
 
 Think of this domain as answering one big question: **How does data flow from the field to the financial statements, and what technology makes that possible?**
 
@@ -39,11 +43,11 @@ A general-purpose accounting system tracks revenue and expenses by account. A co
 | **Sage Intacct Construction** | Sage | Mid-size contractors moving to cloud | Cloud-native; modern UI; strong financial reporting; newer entrant to construction |
 | **Viewpoint Vista** | Trimble | Mid-to-large GCs ($50M-$2B+) | Comprehensive suite (HR, equipment, service); strong project management integration; SQL-based |
 | **Viewpoint Spectrum** | Trimble | Small-to-mid contractors ($5M-$200M) | Cloud-hosted; easier implementation; good for growing companies |
-| **Procore Financial Management** | Procore | Companies already on Procore PM | Seamless PM-to-finance data flow; cloud-native; newer financial module |
+| **Procore Financial Management** | Procore | Companies already on Procore PM | Project-level cost, commitment, and invoice management; cloud-native; normally paired with a separate accounting system or ERP that holds the general ledger |
 | **CMiC** | CMiC | Large ENR-ranked contractors ($500M+) | Enterprise-grade; fully integrated (PM, finance, HR); handles massive project volumes |
 | **Foundation Software** | Foundation | Small-to-mid specialty contractors ($2M-$100M) | Affordable; easy to learn; solid job costing; good for trade contractors |
-| **COINS** | COINS (Construction Industry Solutions) | International and large domestic contractors | Multi-currency; multi-company; strong in UK/international markets |
-| **ComputerEase** | Viewpoint (acquired) | Small contractors ($1M-$50M) | Entry-level construction accounting; affordable; simple |
+| **COINS** (Access COINS) | The Access Group (acquired December 2022) | International and large domestic contractors | Multi-currency; multi-company; strong in UK/international markets |
+| **ComputerEase** | Deltek (acquired August 2019) | Small contractors ($1M-$50M) | Entry-level construction accounting; affordable; simple |
 | **Jonas Construction** | Jonas Software | Small-to-mid contractors | Cloud-based; service management focus; good for contractors with service divisions |
 
 ### Core ERP Modules for Construction
@@ -60,7 +64,7 @@ A general-purpose accounting system tracks revenue and expenses by account. A co
 | **Purchase Orders** | Committed cost tracking, approval workflows |
 | **Subcontract Management** | Subcontract tracking, change orders, compliance, payments |
 
-> **Exam Alert**: The exam won't ask you to navigate specific software menus, but it will ask about the *purpose* of construction ERP modules and how they support financial reporting. Know that **job costing is the foundational module** — everything else builds on it. Also understand that WIP schedules are typically generated from the ERP's job cost data combined with project manager estimates.
+> **Exam Alert**: Don't study specific software menus. Study the *purpose* of construction ERP modules and how they support financial reporting. Know that **job costing is the foundational module** — everything else builds on it. Also understand that WIP schedules are typically generated from the ERP's job cost data combined with project manager estimates.
 
 ### ERP Selection Considerations
 
@@ -81,15 +85,15 @@ When a construction CFO is evaluating ERP options, a structured comparison is es
 | Criteria | **Sage 300 CRE** | **Viewpoint Vista** | **CMiC** | **Foundation Software** | **Procore Financial** |
 |----------|------------------|--------------------|---------|-----------------------|----------------------|
 | **Best Company Size** | Mid-size ($20M-$500M) | Mid-to-large ($50M-$2B+) | Large/ENR-ranked ($500M+) | Small-to-mid ($2M-$100M) | Mid-size already on Procore PM ($20M-$500M) |
-| **Approximate Annual Cost** | $25K-$100K+ (license + maintenance) | $50K-$200K+ (license + maintenance) | $150K-$500K+ (enterprise license) | $5K-$30K (license + maintenance) | $25K-$100K+ (subscription) |
-| **Deployment Model** | On-premise (cloud hosting available via partners) | On-premise or hosted | On-premise or private cloud | On-premise (cloud-hosted option) | Cloud-native (SaaS) |
+| **Approximate Annual Cost** (unverified estimates) | $25K-$100K+ (license + maintenance) | $50K-$200K+ (license + maintenance) | $150K-$500K+ (enterprise license) | $5K-$30K (license + maintenance) | $25K-$100K+ (subscription) |
+| **Deployment Model** | On-premise (cloud hosting available via partners) | On-premise or hosted | On-premise or private cloud | On-premise (cloud-hosted option) | Cloud-native (SaaS); usually connected to a separate general ledger |
 | **Ease of Use** | Moderate — dated interface, steep learning curve, but deeply familiar to industry veterans | Moderate — powerful but complex; requires trained users | Complex — enterprise system with significant training requirements | High — intuitive interface, easiest to learn among construction ERPs | High — modern UI, especially for users already on Procore PM |
 | **Reporting Capabilities** | Strong — extensive built-in reports, Crystal Reports integration, large third-party report library | Very strong — SQL-based, highly customizable, Power BI integration | Enterprise-grade — executive dashboards, multi-entity consolidation, advanced analytics | Adequate — standard job cost and financial reports; limited custom reporting | Growing — native dashboards, improving financial reporting; still maturing |
 | **Integration Options** | Extensive — largest third-party ecosystem in construction; APIs available | Strong — Trimble ecosystem (Viewpoint Spectrum, Field View), APIs | Fully integrated — PM, finance, HR in one database; limited third-party need | Limited — fewer integration partners; basic import/export capabilities | Strong — native Procore PM integration; growing API ecosystem |
 | **Mobile Access** | Limited native mobile — relies on third-party field apps | Viewpoint Field View for mobile; growing mobile capabilities | CMiC Field mobile app for field data entry | Limited mobile capabilities | Excellent — Procore's mobile app is industry-leading |
 | **Typical Implementation** | 3-6 months | 6-12 months | 12-24 months | 1-3 months | 3-6 months (financial module add-on) |
 
-> **Exam Alert**: You will not be asked to recommend a specific ERP by name. However, you should understand the **selection criteria** — company size, total cost of ownership, integration needs, deployment model, and scalability. The exam tests whether you can evaluate technology decisions from a financial management perspective, not whether you know product features.
+> **Exam Alert**: Rather than learning products by name, understand the **selection criteria** — company size, total cost of ownership, integration needs, deployment model, and scalability. Evaluate technology decisions from a financial management perspective, not by product features.
 
 ### Cloud vs. On-Premise: The Deployment Decision
 
@@ -106,7 +110,7 @@ The construction industry is in the middle of a major shift from on-premise to c
 | **Customization** | More flexibility to customize | Limited to vendor's configuration options |
 | **Updates** | Company controls update timing (can delay) | Vendor pushes updates (must adapt to vendor's schedule) |
 
-**Industry trend**: New ERP implementations are overwhelmingly cloud-based. On-premise installations are primarily existing customers maintaining legacy systems. The exam is unlikely to ask you to recommend one over the other, but you should understand the financial trade-offs.
+**Industry trend**: New ERP implementations are overwhelmingly cloud-based. On-premise installations are primarily existing customers maintaining legacy systems. Understand the financial trade-offs rather than memorizing which is "better".
 
 ### Why This Matters
 
@@ -200,7 +204,8 @@ Estimating is where a construction project's financial story begins. The estimat
 | **Sage Estimating** (formerly Timberline Estimating) | Sage | GCs and specialty contractors using Sage 300 CRE | Tight integration with Sage 300 CRE; assembly-based estimating; large cost databases |
 | **PlanSwift** | ConstructConnect | Trade contractors, small GCs | Digital takeoff + estimating; visual/intuitive; affordable |
 | **B2W Estimate** | B2W Software (Trimble) | Heavy civil contractors | Production-based estimating; strong equipment costing; integrates with B2W Track |
-| **WinEst** (now ProEst) | ProEst | GCs and CMs; conceptual through detailed estimates | Cloud-based; parametric + detailed estimating; good for CM/GC firms |
+| **WinEst** | Trimble | GCs and CMs; conceptual through detailed estimates | Database-driven estimating; good for CM/GC firms |
+| **ProEst** | Autodesk (acquired following a December 2021 announcement) | GCs and trade contractors on Autodesk Construction Cloud | Cloud-based; combines cost estimating, digital takeoff, and bid-day analysis. A separate product from WinEst |
 | **On-Screen Takeoff (OST)** | ConstructConnect | Takeoff-focused users | Digital plan measurement; works with multiple estimating tools |
 | **Bluebeam Revu** | Bluebeam (Nemetschek) | Digital takeoff and markup | PDF-based markup and measurement; not a full estimating system but widely used for takeoff |
 
@@ -234,8 +239,8 @@ Project management (PM) platforms handle the operational side of construction: s
 | **Procore** | Procore Technologies | Market leader; comprehensive PM suite; massive user base | Change order tracking, budget views, commitment tracking, invoice management |
 | **Autodesk Build** (formerly PlanGrid + BIM 360) | Autodesk | Strong for document management, field collaboration, BIM integration | RFI and change order tracking; quality management data |
 | **Bluebeam Revu** | Bluebeam (Nemetschek) | PDF markup, digital takeoff, collaboration | Document review workflows; not a full PM platform but ubiquitous in the industry |
-| **Prolog** | Trimble | Large project/program management | Cost tracking, contract administration, reporting |
-| **e-Builder** | Trimble | Owner's rep and program management | Capital program management, budget tracking, typically used by owners |
+| **ProjectSight** (successor to Prolog; [Prolog support ended September 30, 2023](https://info.viewpoint.com/Prolog-and-Prolog-Sky-EOL.html)) | Trimble | Project management for contractors | Cost tracking, contract administration, reporting |
+| **Trimble Unity Construct** ([formerly e-Builder](https://www.trimble.com/en/blog/construction/article/what-happened-to-e-builder)) | Trimble | Owner's rep and program management | Capital program management, budget tracking, typically used by owners |
 | **Buildertrend** | Buildertrend | Residential and light commercial | All-in-one for small builders; scheduling, selections, financials |
 | **CMiC** | CMiC | Enterprise PM + Finance in one system | Fully integrated — PM and finance share the same database |
 
@@ -257,7 +262,7 @@ Project management (PM) platforms handle the operational side of construction: s
 
 ## 4. BIM (Building Information Modeling)
 
-BIM is a 3D model-based process that gives architecture, engineering, and construction (AEC) professionals the tools to plan, design, construct, and manage buildings and infrastructure. For the CCIFP exam, you need to understand BIM's **financial implications**, not how to create a model.
+BIM is a 3D model-based process that gives architecture, engineering, and construction (AEC) professionals the tools to plan, design, construct, and manage buildings and infrastructure. For exam study, focus on BIM's **financial implications**, not how to create a model.
 
 ### What BIM Is
 
@@ -292,7 +297,7 @@ BIM is a 3D model-based process that gives architecture, engineering, and constr
 
 ### Level of Development (LOD)
 
-LOD defines how much detail and reliability the model contains at each project phase:
+LOD defines how much detail and reliability a model *element* contains. Elements in one model can be at different levels, so the phases below are typical, not fixed:
 
 | LOD | Phase | Description | Financial Use |
 |-----|-------|-------------|--------------|
@@ -311,7 +316,7 @@ LOD defines how much detail and reliability the model contains at each project p
 - BIM is the shared data platform
 - Financial implications: shared savings/overruns require robust cost tracking and transparent reporting
 
-> **Exam Alert**: Know the BIM dimensions (3D through 5D at minimum) and that **5D BIM = cost integration**. Understand that BIM's primary financial benefit is **reducing change orders and rework through better pre-construction coordination**. The exam won't ask you to use BIM software.
+> **Exam Alert**: Know the BIM dimensions (3D through 5D at minimum) and that **5D BIM = cost integration**. Understand that BIM's primary financial benefit is **reducing change orders and rework through better pre-construction coordination**. Definitions beyond 5D vary by source.
 
 ---
 
@@ -334,9 +339,9 @@ Construction generates enormous volumes of documents — and the ability to orga
 
 | Document Type | Typical Retention Period | Why |
 |--------------|------------------------|-----|
-| **Tax records** | 7 years (IRS statute of limitations, longer for some situations) | Tax audits, amended returns |
+| **Tax records** | At least 3 years from filing (the general IRS period); 6 years if more than 25% of gross income was omitted; 7 years for bad-debt or worthless-security claims; no limit if no return or a fraudulent return was filed ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)). Many firms use 7 years as a simple policy. Keep equipment records until the period runs out for the year of sale, and long-term contract cost records until look-back years close | Tax audits, amended returns, look-back |
 | **Contracts** | Life of project + statute of limitations (often 6-10 years post-completion) | Warranty claims, latent defect litigation |
-| **Payroll/certified payroll** | 3-7 years (varies by jurisdiction and project type) | DOL audits, prevailing wage compliance |
+| **Payroll/certified payroll** | Employment tax records at least 4 years (IRS); FLSA payroll records 3 years; Davis-Bacon payrolls 3 years after the prime contract's work is completed; states can require longer | DOL audits, prevailing wage compliance |
 | **Safety records (OSHA logs)** | 5 years | OSHA audits |
 | **Insurance/claims** | Indefinite (for occurrence-based policies) | Long-tail claims (asbestos, environmental) |
 | **Corporate records** | Permanent | Entity governance |
@@ -423,23 +428,29 @@ The gold standard is **real-time job cost visibility** — where field-entered d
 
 ## 7. IT Budget Planning for Construction Companies
 
-Understanding what a construction company should spend on technology — and how to allocate that budget — is an important competency for financial professionals. Technology spending in construction has historically lagged other industries, but the gap is closing rapidly.
+Understanding what a construction company should spend on technology — and how to allocate that budget — is an important competency for financial professionals. Technology spending in construction has historically lagged other industries.
 
 ### Industry Benchmarks
 
-| Metric | Construction Industry | All Industries Average |
-|--------|----------------------|----------------------|
-| **IT spend as % of revenue** | 1.5-3.0% | 3.5-6.0% |
-| **IT staff per 100 employees** | 1-2 | 4-6 |
-| **Cloud vs. on-premise spending** | Shifting toward 40-60% cloud | 60-70% cloud |
+Published surveys put contractors' IT spending at roughly **1% to 2% of revenue, often less**, but the free figures are old:
 
-**Why construction is lower**: High revenue-per-transaction (a single project can be $10M+), field-heavy workforce, slower technology adoption culture. However, companies investing at the higher end of the range (2.5-3.0%) consistently report better project outcomes, faster billing cycles, and more accurate financial reporting.
+| Survey | Finding |
+|--------|---------|
+| Gartner, 2013 ([ENR](https://www.enr.com/articles/8573-construction-industry-dead-last-in-it-spend)) | About 1.6% of revenue for construction firms near $250M; about 1.1% for the largest firms. Last among the industries measured |
+| JBKnowledge, 2015 ([ENR](https://www.enr.com/articles/39533-it-investment-survey-shows-weak-funding-light-staffing)) | More than half of contractors spent 2% or less, against a cross-industry average of about 3.5% |
+| ICCIFP, December 2015 ([survey results](https://iccifp.memberclicks.net/assets/Surveys/it%20survey%20results%2012-14-15.pdf)) | Most responding companies spent much less than 1% |
+
+Current figures are sold in paid reports (for example, [Avasant's 2026/2027 construction chapter](https://avasant.com/report/it-spending-and-staffing-benchmarks-2026-2027-chapter-45-construction-and-general-contracting/)). Treat any single percentage as a starting point for questions, not a target.
+
+**Why construction is lower**: High revenue-per-transaction (a single project can be $10M+), large pass-through subcontract revenue, a field-heavy workforce, and slower technology adoption.
 
 ### IT Budget Template for a Mid-Size Contractor ($50M-$200M Revenue)
 
+The dollar ranges are illustrative. The row amounts and percentages are separate rough guides and will not tie exactly.
+
 | Category | Typical Annual Cost Range | % of IT Budget | Notes |
 |----------|--------------------------|---------------|-------|
-| **ERP Software** (license/subscription, maintenance) | $30K-$150K | 15-25% | Largest single line item; includes annual maintenance/subscription fees |
+| **ERP Software** (license/subscription, maintenance) | $30K-$150K | 15-25% | Usually the largest software line item; includes annual maintenance/subscription fees |
 | **Hardware** (servers, workstations, field devices) | $25K-$75K | 10-15% | Refresh cycle every 3-5 years; include field tablets and ruggedized devices |
 | **Cybersecurity** (firewalls, endpoint protection, training, insurance) | $20K-$60K | 10-15% | Growing rapidly; includes cyber insurance premiums ($5K-$25K alone) |
 | **Training** (software training, IT skills development) | $10K-$40K | 5-10% | Often underfunded; critical for ERP adoption and cybersecurity awareness |
@@ -448,21 +459,20 @@ Understanding what a construction company should spend on technology — and how
 | **Internet/Connectivity** (office, job site, VPN) | $15K-$40K | 5-8% | Job site connectivity is a growing expense and operational necessity |
 | **Specialty Software** (estimating, PM, BIM, document mgmt) | $20K-$80K | 10-15% | Subscription costs add up across multiple platforms |
 | **Contingency/Projects** | 10-15% of total budget | 10-15% | New implementations, upgrades, unplanned needs |
-| **TOTAL** | **$200K-$700K** | **100%** | Roughly 1.5-3.0% of revenue |
+| **TOTAL** | **$200K-$750K** | **100%** | About 0.4% of revenue at either end ($200K on $50M; $750K on $200M). A company with a larger internal IT staff or a system replacement under way will spend more |
 
 ### Rules of Thumb for Construction IT Budgets
 
-- **Minimum viable spend**: 1.5% of revenue — below this, the company is likely running outdated systems with significant risk exposure
-- **Target spend**: 2.0-2.5% of revenue — supports current systems, adequate security, and incremental improvements
-- **Growth/transformation spend**: 3.0%+ of revenue — funds ERP upgrades, new platform implementations, and digital transformation initiatives
-- **ERP implementation year**: Budget an additional 0.5-1.0% of revenue above normal IT spend for implementation costs (consulting, data migration, training, parallel processing)
-- **Cyber insurance**: Budget $5K-$25K annually depending on company size and coverage limits — this is now a cost of doing business, not optional
+- **Build the budget bottom-up**: list systems, devices, support, security, and training, then compare the total with revenue. Do not start from a percentage
+- **Use a consistent base**: a GC that subcontracts most of its work will show a lower percentage of revenue than a self-performing contractor with the same IT needs. Cost per user or per employee is often a better comparison
+- **ERP implementation year**: budget implementation costs (consulting, data migration, training, parallel processing) separately from normal IT spend
+- **Cyber insurance**: get a quote. Premiums depend on size, limits, and controls such as MFA, and many owners and lenders now expect coverage
 
 ### Why This Matters
 
 Construction CFOs who cannot articulate their technology cost structure are at a disadvantage in bonding discussions, audit planning, and strategic decision-making. Sureties increasingly ask about technology capabilities during bonding reviews. Auditors assess IT controls as part of their risk assessment. And boards/owners want to know that technology investments are generating returns.
 
-> **Exam Alert**: The exam may present a scenario where you need to evaluate whether a technology investment is reasonable for a construction company of a given size. Know the benchmark ranges (1.5-3.0% of revenue for construction) and understand that the biggest budget categories are ERP software, IT support, and cybersecurity. Also understand that implementation years require significantly higher spending.
+> **Exam Alert**: Be able to evaluate whether a technology investment is reasonable for a company of a given size. Understand that construction typically spends a smaller share of revenue on IT than other industries, and that the biggest budget categories are usually IT support, ERP software, and cybersecurity. Also understand that implementation years require significantly higher spending.
 
 ---
 
@@ -476,7 +486,7 @@ Security controls in construction technology protect financial data, prevent fra
 |---------|-------------|------------------------|
 | **Multi-factor authentication (MFA)** | Two or more verification methods | Required for ERP access, especially remote/VPN |
 | **Single sign-on (SSO)** | One credential for multiple systems | Simplifies access when using multiple construction apps |
-| **Password policies** | Complexity, rotation, lockout | Standard; especially important for shared field computers |
+| **Password policies** | Long, unique passwords; screening against breached passwords; lockout. Current NIST guidance no longer favors forced periodic changes unless there is evidence of compromise | Standard; avoid shared logins on field computers |
 | **Biometric** | Fingerprint, facial recognition | Increasingly used for time and attendance |
 
 ### Role-Based Access Control (RBAC)
@@ -492,7 +502,7 @@ RBAC assigns permissions based on the user's role, not their individual identity
 | **Field Superintendent** | Enter daily logs and timecards; view project budget; no financial access |
 | **Executive** | Dashboard/reporting access; approval authority; may have full read access |
 
-> **Exam Alert**: The exam tests whether you understand that **RBAC enforces segregation of duties in software** — the same principle as manual controls, implemented digitally. A common exam question will present a scenario where a user has conflicting access (e.g., AP entry + check printing) and ask you to identify the control weakness.
+> **Exam Alert**: Understand that **RBAC enforces segregation of duties in software** — the same principle as manual controls, implemented digitally. Practice spotting users with conflicting access (e.g., AP entry + check printing).
 
 ### Audit Trails
 
@@ -527,15 +537,15 @@ Software controls should enforce the same separation that manual controls achiev
 
 Construction companies are increasingly targeted by cybercriminals because they process high-value transactions, rely on email-based payment communications, and often have less mature IT security than other industries of similar size. Every construction company needs a documented incident response plan.
 
-#### Business Email Compromise (BEC) — The #1 Cyber Threat to Contractors
+#### Business Email Compromise (BEC) — A Top Cyber Threat to Contractors
 
-BEC attacks account for more financial losses in construction than any other cyber threat. The typical attack: a criminal impersonates a subcontractor, vendor, or executive via email and requests a change to bank account information for wire transfers or ACH payments. By the time the fraud is discovered, the money is gone.
+BEC is one of the costliest forms of cybercrime. The FBI's 2025 internet crime report listed about $3.05 billion of reported BEC losses across all industries, second only to investment fraud ([ABA Banking Journal](https://bankingjournal.aba.com/2026/04/fbi-cybercrime-losses-increased-26-in-2025/), [SOCRadar summary](https://socradar.io/blog/fbi-ic3-2025-internet-crime-report-10-takeaways/)). Contractors are natural targets because they make large payments to many parties. The typical attack: a criminal impersonates a subcontractor, vendor, or executive via email and requests a change to bank account information for wire transfers or ACH payments. By the time the fraud is discovered, the money is gone.
 
 **BEC Response Steps:**
 
-1. **Immediately contact your bank** — Request a wire recall or ACH reversal. Speed is critical — within 24 hours, recovery is possible; after 72 hours, it rarely is
+1. **Immediately contact your bank** — Request a wire recall or ACH reversal. Speed is critical — the chance of recovery drops sharply after the first 24 to 72 hours
 2. **Preserve all evidence** — Do not delete the fraudulent emails; screenshot them and note all headers, timestamps, and reply addresses
-3. **Report to the FBI's IC3** (Internet Crime Complaint Center at ic3.gov) — This is required for insurance claims and may aid recovery through the FBI's Recovery Asset Team
+3. **Report to the FBI's IC3** (Internet Crime Complaint Center at ic3.gov) — Do this right away. Many insurers ask for the report, and it may aid recovery through the FBI's Recovery Asset Team
 4. **Notify your cyber insurance carrier** — Most policies require notification within 24-72 hours of discovery
 5. **Identify the scope** — Determine if other payment instructions were compromised; review all recent banking changes
 6. **Implement callback verification** — Require phone verification (to a known number, not one from the email) for all bank account changes going forward
@@ -546,7 +556,7 @@ Ransomware can shut down a construction company's operations entirely — lockin
 
 **Ransomware Response Steps:**
 
-1. **Isolate affected systems immediately** — Disconnect from the network to prevent spread; do NOT shut down (forensic data may be lost)
+1. **Isolate affected systems immediately** — Disconnect them from the network to prevent spread. Leave them powered on if you can isolate them, because shutting down can destroy evidence in memory. If you cannot disconnect a device, CISA's checklist says to power it down to stop the spread ([CISA](https://www.cisa.gov/ransomware-response-checklist))
 2. **Activate your incident response team** — Internal IT, legal counsel, cyber insurance carrier, and forensics firm
 3. **Do NOT pay the ransom without expert guidance** — Payment does not guarantee data recovery; it may violate OFAC sanctions; your insurance carrier and legal counsel must be involved in this decision
 4. **Assess backup availability** — Can you restore from clean backups? When was the last verified backup? Are backups also encrypted?
@@ -557,10 +567,10 @@ Ransomware can shut down a construction company's operations entirely — lockin
 
 If personal data (employee SSNs, bank accounts, health information) is compromised:
 
-- **State breach notification laws** — All 50 states have breach notification requirements; timelines range from 30 to 90 days after discovery
+- **State breach notification laws** — All 50 states have breach notification requirements; deadlines vary: many say "without unreasonable delay", and states with a fixed limit commonly use 30 to 60 days. Some also require notice to the attorney general. Involve breach counsel immediately
 - **Federal requirements** — HIPAA (if health data is involved), IRS (if tax data is compromised)
 - **Contractual obligations** — Many owner contracts and government projects require breach notification to the project owner
-- **Construction-specific data at risk** — Certified payroll contains SSNs and wages; employee benefit records contain health data; ACH payment files contain bank account numbers
+- **Construction-specific data at risk** — Payroll records contain SSNs and wages (certified payrolls sent to agencies should show only an identifying number such as the last four digits, never the full SSN); employee benefit records contain health data; ACH payment files contain bank account numbers
 
 #### Cyber Insurance Claims Process
 
@@ -571,11 +581,11 @@ If personal data (employee SSNs, bank accounts, health information) is compromis
    - **First-party coverage**: Business interruption, data restoration, ransom payments, forensics
    - **Third-party coverage**: Liability to affected individuals, regulatory defense costs, PCI fines
    - **Social engineering coverage**: BEC and wire fraud losses (often a separate endorsement with sublimits)
-5. **Know your sublimits** — Social engineering coverage is typically $100K-$500K, far less than the main policy limit
+5. **Know your sublimits** — Social engineering coverage is often a small fraction of the main policy limit ($100K-$500K is a common range, but check your policy)
 
 #### Employee Cybersecurity Training Program
 
-A training program is the single most cost-effective cybersecurity investment a construction company can make. Most attacks succeed because of human error, not technology failure.
+A training program is among the most cost-effective cybersecurity investments a construction company can make, because many attacks rely on a person making a mistake. It supplements, and does not replace, payment verification and MFA.
 
 **Essential training components:**
 
@@ -605,6 +615,8 @@ Financial data loss can cripple a construction company. Backup and disaster reco
 - **2** different storage media (e.g., local server + cloud)
 - **1** copy stored offsite or in a geographically separate cloud region
 
+For ransomware, also keep at least one copy offline or immutable, so an attacker on your network cannot encrypt or delete it.
+
 **Construction-specific backup priorities:**
 
 | Data | Recovery Priority | Maximum Tolerable Downtime |
@@ -618,13 +630,13 @@ Financial data loss can cripple a construction company. Backup and disaster reco
 
 **Testing**: Backups that have never been tested are not backups — they are hopes. Test recovery of critical systems at least annually, including a full ERP database restore to a test environment.
 
-> **Exam Alert**: Cybersecurity questions on the exam focus on **controls and response procedures**, not technical details. Know that BEC is the most financially damaging cyber threat to contractors, that incident response requires immediate action (bank recall, evidence preservation, insurance notification), and that employee training is the most cost-effective preventive measure. Understand that RBAC, MFA, and segregation of duties are the foundational IT controls.
+> **Exam Alert**: For cybersecurity, study **controls and response procedures**, not technical details. Know that BEC is one of the most financially damaging cyber threats, that incident response requires immediate action (bank recall, evidence preservation, insurance notification), and that employee training and callback verification are low-cost preventive measures. Understand that RBAC, MFA, and segregation of duties are the foundational IT controls.
 
 ---
 
 ## 9. System Integration
 
-One of the biggest challenges in construction technology is getting systems to talk to each other. The exam tests whether you understand why integration matters and the common integration patterns.
+One of the biggest challenges in construction technology is getting systems to talk to each other. Understand why integration matters and the common integration patterns.
 
 ### The Construction Technology Data Flow
 
@@ -774,7 +786,7 @@ Technology integration is not a one-time project — it requires ongoing governa
 - **Test after updates** — When any connected system is updated or upgraded, test all integration points before releasing to production
 - **Document integration maps** — Maintain a diagram showing what connects to what, what data flows, and in which direction
 
-> **Exam Alert**: Integration is tested conceptually. Expect questions like: "When a change order is approved in the PM system, what must happen in the ERP?" Answer: The contract value and job budget must be updated to reflect the change order amount, or the WIP schedule will be inaccurate. Also understand the **single source of truth** principle — the ERP is the financial system of record, and integration failures that create conflicting data across systems are among the most dangerous technology risks for construction companies.
+> **Exam Alert**: Study integration conceptually. Ask yourself: "When a change order is approved in the PM system, what must happen in the ERP?" Answer: The contract value and job budget must be updated to reflect the change order amount, or the WIP schedule will be inaccurate. Also understand the **single source of truth** principle — the ERP is the financial system of record, and integration failures that create conflicting data across systems are among the most dangerous technology risks for construction companies.
 
 ---
 
@@ -790,19 +802,23 @@ The basic formula is straightforward:
 ROI = (Annual Benefits - Annual Costs) / Total Investment x 100
 ```
 
+When the investment is spread into an annualized cost, as in the example below, use that annualized cost as the denominator. State which version you used.
+
 But the real skill is **identifying and quantifying the benefits** in construction-specific terms.
 
 ### Common Benefit Categories
+
+All amounts are hypothetical examples of the arithmetic, not expected results.
 
 | Benefit Category | How to Quantify | Typical Impact |
 |-----------------|-----------------|---------------|
 | **Labor savings** | Hours saved x blended hourly rate (include burden) | Reducing 10 hours/week of manual data entry = $25K-$40K/year |
 | **Error reduction** | Historical error rate x average cost to correct | Eliminating 5 billing errors/month at $500 each = $30K/year |
 | **Faster billing cycles** | Days of DSO improvement x average daily revenue x cost of capital | Reducing DSO by 5 days on $100M revenue at 6% = $82K/year in carrying cost savings |
-| **Better WIP accuracy** | Avoided profit fade from earlier detection of overruns | Catching a 2% overrun on a $10M project 3 months earlier = $200K in avoided fade |
+| **Better WIP accuracy** | Avoided profit fade from earlier detection of overruns | Catching a 2% overrun trend on a $10M project early = up to $200K in avoided fade, only if it can still be corrected |
 | **Reduced rework** | Rework as % of revenue x expected reduction | Reducing rework from 5% to 3% on $100M revenue = $2M/year |
 | **Improved equipment utilization** | Fleet cost x utilization improvement % | 5% utilization improvement on $2M fleet = $100K/year |
-| **Compliance cost avoidance** | Fines, penalties, and remediation costs avoided | Avoiding one prevailing wage violation = $50K-$500K in penalties |
+| **Compliance cost avoidance** | Fines, penalties, and remediation costs avoided | Back wages, penalties, and lost bidding eligibility avoided; estimate from your own exposure |
 
 ### Simple ROI Example: Mobile Time Tracking Implementation
 
@@ -818,16 +834,22 @@ But the real skill is **identifying and quantifying the benefits** in constructi
 | | |
 | **Benefits** | |
 | Payroll processing time savings (20 hrs/week x $35/hr) | $36,400/year |
-| Reduced timecard errors (estimated 3% error rate on $30M labor → 50% reduction) | $450,000/year in more accurate job costing |
+| Reduced timecard errors (estimated 3% error rate on $30M labor → 50% reduction) | $450,000/year of labor charged to the right job. This is better information, *not* cash saved, so it is excluded from the total |
 | Faster job cost data (real-time vs. 1-week delay) | Difficult to quantify but enables faster management decisions |
-| Eliminated buddy punching and time inflation (estimated 2% of labor) | $600,000/year |
+| Eliminated buddy punching and time inflation (assumed 2% of labor) | $600,000/year (soft: depends entirely on the assumption) |
 | Certified payroll automation (10 hrs/week x $40/hr) | $20,800/year |
-| **Total Quantifiable Annual Benefit** | **$1,107,200/year** |
-| | |
-| **ROI** | **(1,107,200 - 49,000) / 49,000 = 2,160%** |
-| **Payback Period** | **Less than 1 month** |
+| **Hard benefits only** (processing time + certified payroll) | **$57,200/year** |
+| **Hard + soft benefits** | **$657,200/year** |
 
-**Why This Matters**: Even if you discount the "soft" benefits by 75%, the ROI is still compelling. The key to credibility is being conservative in your estimates and transparent about your assumptions. Overpromising ROI destroys credibility; underpromising and overdelivering builds it.
+| Case | Annual benefit | ROI on $49,000 annual cost | Payback on $75,000 upfront (devices + training) |
+|------|----------------|-----------------------------|-----------------------------------------------|
+| All benefits | $657,200 | (657,200 - 49,000) / 49,000 = **1,241%** | About 1.4 months |
+| Soft benefits cut by 75% | $207,200 | (207,200 - 49,000) / 49,000 = **323%** | About 5 months |
+| Hard benefits only | $57,200 | (57,200 - 49,000) / 49,000 = **17%** | About 2.3 years |
+
+Payback = $75,000 / (annual benefit - $24,000 subscription).
+
+**Why This Matters**: The answer swings from 17% to over 1,200% on one assumption: how much time inflation you have. Test that with a sample audit before you present the number. The key to credibility is being conservative in your estimates and transparent about your assumptions. Overpromising ROI destroys credibility; underpromising and overdelivering builds it.
 
 ### Presenting Technology ROI to Stakeholders
 
@@ -853,13 +875,13 @@ Different stakeholders care about different metrics:
 
 Sureties and banks increasingly evaluate a contractor's technology capability as part of their underwriting process. A contractor who can demonstrate that technology investments are improving financial controls, WIP accuracy, and management decision-making is a better credit and bonding risk. Conversely, a contractor running critical financial operations on spreadsheets and outdated software signals operational risk that can limit bonding capacity and credit availability.
 
-> **Exam Alert**: Technology ROI questions test your ability to think like a construction CFO, not a technologist. The correct answer will focus on **financial impact** — labor savings, error reduction, faster billing, better WIP accuracy — not on technical features. Know that the biggest ROI drivers in construction technology are labor cost savings, reduced errors, and faster/more accurate financial reporting.
+> **Exam Alert**: For technology ROI, think like a construction CFO, not a technologist. Focus on **financial impact** — labor savings, error reduction, faster billing, better WIP accuracy — not on technical features. Know that the biggest ROI drivers in construction technology are labor cost savings, reduced errors, and faster/more accurate financial reporting.
 
 ---
 
 ## 11. Emerging Technology
 
-The construction industry is experiencing rapid technology adoption. The exam tests your awareness of these technologies and their *financial implications* — not technical details.
+The construction industry is experiencing rapid technology adoption. Know these technologies and their *financial implications* — not technical details.
 
 ### 11.1 Drones
 
@@ -899,7 +921,7 @@ AI and machine learning are moving from buzzwords to practical tools in construc
 | Application | How It Works | Financial Impact | Maturity |
 |-------------|-------------|-----------------|----------|
 | **Predictive cost forecasting** | ML models analyze historical project data (cost curves, change order patterns, labor productivity) to predict final project cost earlier and more accurately than traditional methods | Earlier detection of profit fade; more accurate WIP schedules; better cash flow forecasting | Production-ready — multiple vendors offer this |
-| **Automated invoice processing** | OCR + AI reads vendor invoices, extracts key data (vendor, amount, PO number, cost code), and routes for approval | 50-70% reduction in AP processing time; fewer coding errors; faster cost posting | Production-ready — widely adopted |
+| **Automated invoice processing** | OCR + AI reads vendor invoices, extracts key data (vendor, amount, PO number, cost code), and routes for approval | Less AP processing time (vendors often advertise large reductions; test on your own invoices); fewer coding errors; faster cost posting | Production-ready — widely adopted |
 | **Document classification** | AI automatically categorizes incoming documents (submittals, RFIs, change orders, pay applications) and routes them to the correct workflow | Reduced administrative burden; faster response times; fewer lost or misfiled documents | Production-ready |
 | **Estimating assistance** | AI analyzes historical bid data to generate preliminary cost estimates and flag items where historical costs differ significantly from the estimate | Faster conceptual estimates; identification of estimating blind spots; improved bid accuracy | Early production — works well for repetitive project types |
 | **Safety analytics** | Computer vision analyzes jobsite photos and video to identify PPE violations, unsafe conditions, and near-miss situations | Reduced incident rates; lower EMR; lower insurance costs; fewer OSHA citations | Production-ready for basic PPE detection; advanced analysis still emerging |
@@ -919,10 +941,10 @@ AI and machine learning are moving from buzzwords to practical tools in construc
 - **Start with invoice processing** — It has the clearest ROI, fastest implementation, and lowest risk
 - **Demand proof** — Ask vendors for construction-specific case studies, not generic demos
 - **Protect your data** — Understand where your financial data goes when you use AI tools; ensure compliance with your cyber insurance policy and client confidentiality obligations
-- **Budget for adoption, not just purchase** — The software cost is 30% of the total investment; training, process redesign, and change management are the other 70%
+- **Budget for adoption, not just purchase** — Training, process redesign, and change management often cost more than the software itself
 - **Measure results** — Establish baseline metrics before implementation so you can prove (or disprove) ROI
 
-> **Exam Alert**: AI/ML questions will test your understanding of **practical financial applications**, not technical implementation. Know that automated invoice processing and predictive cost forecasting are the most immediately relevant AI applications for construction finance. Understand that AI augments human judgment (especially for cost-to-complete estimates and risk assessment) but does not replace it — project managers still own the WIP estimate.
+> **Exam Alert**: For AI/ML, study **practical financial applications**, not technical implementation. Know that automated invoice processing and predictive cost forecasting are the most immediately relevant AI applications for construction finance. Understand that AI augments human judgment (especially for cost-to-complete estimates and risk assessment) but does not replace it — project managers still own the WIP estimate.
 
 ### 11.4 Wearables
 
@@ -953,7 +975,7 @@ AI and machine learning are moving from buzzwords to practical tools in construc
 - Changing labor cost structure
 - Insurance and liability questions remain
 
-**Why This Matters**: The exam is increasingly testing awareness of emerging technology. You don't need deep technical knowledge, but you should be able to articulate the business case — what does the technology cost, what problem does it solve, and what's the financial return?
+**Why This Matters**: You don't need deep technical knowledge of emerging technology, but you should be able to articulate the business case — what does the technology cost, what problem does it solve, and what's the financial return?
 
 ---
 
@@ -968,10 +990,10 @@ AI and machine learning are moving from buzzwords to practical tools in construc
 | **PM** | Financial professionals need PM data (change orders, daily logs) for accurate reporting |
 | **BIM** | 5D = cost; primary financial benefit is reduced change orders and rework |
 | **Documents** | Know retention requirements; litigation holds suspend document destruction |
-| **IT budgeting** | Construction IT spend benchmarks at 1.5-3.0% of revenue; ERP, support, and cybersecurity are the biggest line items |
+| **IT budgeting** | Construction has historically spent about 1-2% of revenue or less on IT, below most industries; support, ERP, and cybersecurity are usually the biggest line items |
 | **Analytics** | Real-time job cost reporting is the goal; dashboards drive management decisions |
 | **Security** | RBAC enforces segregation of duties in software; audit trails are essential |
-| **Cybersecurity** | BEC is the #1 cyber threat to contractors; incident response requires immediate bank contact, evidence preservation, and insurance notification |
+| **Cybersecurity** | BEC is a leading cyber threat to contractors; incident response requires immediate bank contact, evidence preservation, and insurance notification |
 | **Integration** | ERP is the financial system of record; single source of truth is the goal; know API vs. file-based and real-time vs. batch |
 | **Technology ROI** | Quantify benefits in construction terms — labor savings, error reduction, faster billing, better WIP accuracy |
 | **AI/ML** | Invoice processing and predictive cost forecasting are the most practical current applications for construction finance |
@@ -1012,7 +1034,7 @@ D) Better marketing materials
 
 **C) Avoided field rework and change orders**
 
-Clash detection is the most financially significant benefit of BIM. Each clash caught in pre-construction (when it costs virtually nothing to fix in the model) prevents a potential field conflict that would require rework, change orders, schedule delays, and associated costs. Industry studies estimate that rework accounts for 5-10% of total project cost — much of it caused by coordination failures that BIM clash detection can prevent.
+Clash detection is the most financially significant benefit of BIM. Each clash caught in pre-construction (when it costs virtually nothing to fix in the model) prevents a potential field conflict that would require rework, change orders, schedule delays, and associated costs. Published estimates of rework cost vary widely, but coordination failures that clash detection can catch are a well-known cause.
 </details>
 
 ### Question 3
@@ -1165,7 +1187,7 @@ D) Reply to the email asking for written confirmation on company letterhead
 
 **C) Call the subcontractor at a previously verified phone number (not a number from the email) to confirm the bank account change before making any updates**
 
-This scenario describes a classic **Business Email Compromise (BEC)** attack — the #1 cyber threat to construction companies. The critical control is **out-of-band verification**: confirming the request through a different communication channel (phone call) using a previously verified contact number. The phone number must come from existing records, not from the suspicious email, because attackers often include a callback number that routes to them. Immediately updating the account (A) is exactly what the attacker wants. Forwarding to AP (B) just moves the problem without adding verification. Replying to the compromised email (D) gives the attacker another opportunity to provide fraudulent confirmation. Every construction company should have a written policy requiring phone verification for all bank account changes.
+This scenario describes a classic **Business Email Compromise (BEC)** attack — one of the costliest cyber threats to construction companies. The critical control is **out-of-band verification**: confirming the request through a different communication channel (phone call) using a previously verified contact number. The phone number must come from existing records, not from the suspicious email, because attackers often include a callback number that routes to them. Immediately updating the account (A) is exactly what the attacker wants. Forwarding to AP (B) just moves the problem without adding verification. Replying to the compromised email (D) gives the attacker another opportunity to provide fraudulent confirmation. Every construction company should have a written policy requiring phone verification for all bank account changes.
 </details>
 
 ### Question 12
@@ -1204,4 +1226,4 @@ This is the most common **system integration failure** in construction — the P
 
 ---
 
-*This study guide covers the major topics in Domain 6. While this is the smallest domain by exam weight (8%), don't neglect it — the questions tend to be straightforward if you understand the concepts, making it an easy place to pick up points.*
+*This study guide covers the major topics in Domain 6. Information Technology is 7% of the current exam, so cover it efficiently: learn the concepts above, work the practice questions, and spend the rest of your time on the heavier domains.*

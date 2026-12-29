@@ -1,6 +1,27 @@
 # CCIFP 12-Week Study Plan
 
-> **For working professionals.** 1-2 hours per day, 5-6 days per week. Weighted by exam domain percentages. Open this on Day 1 and follow it straight through to exam day.
+> **For working professionals.** 1-2 hours per day, 5-6 days per week. Organized by this repo's 7 study modules ("domains" below) and prioritized by the exam's 8 official content areas. Open this on Day 1 and follow it straight through to exam day.
+>
+> **Exam facts (December 2026):** 200 multiple-choice questions in one 4.5-hour session, with questions mixed rather than grouped by topic. No passing percentage is published, so the 70-75% targets below are study goals, not the pass mark. Confirm details in the current Candidate Information Bulletin at [ccifp.cfma.org](https://ccifp.cfma.org/journey-map).
+
+---
+
+## Official Exam Areas and Weights
+
+The exam has **8** content areas ([exam content](https://ccifp.cfma.org/examcontent)). This repo's 7 study modules do not match them one for one, so the module numbers are **not** exam weights.
+
+| Official area | Weight | About this many of 200 questions | Where to study it here |
+|---|---|---|---|
+| Accounting and Reporting | 23% | 46 | [Domain 2](domain-2-accounting.md), [WIP Mastery](WIP-MASTERY.md) |
+| Income (Revenue) Recognition Methods | 21% | 42 | [ASC 606](ASC-606-CONSTRUCTION.md), [WIP Mastery](WIP-MASTERY.md), [Domain 2](domain-2-accounting.md) |
+| Budgeting and Planning | 14% | 28 | [Domain 3](domain-3-cost-accounting.md), [Domain 7](domain-7-management.md) |
+| Risk Management | 13% | 26 | [Domain 5](domain-5-internal-controls.md), plus bonding and insurance in [Domain 1](domain-1-general.md) |
+| Legal | 9% | 18 | [Legal Guide](LEGAL-GUIDE.md), with more in [Domain 1](domain-1-general.md) (contracts, liens, bonds), [Domain 5](domain-5-internal-controls.md) (risk allocation clauses), and [Domain 7](domain-7-management.md) (disputes, employment) |
+| Human Resources | 7% | 14 | [Domain 7](domain-7-management.md) |
+| Information Technology | 7% | 14 | [Domain 6](domain-6-it.md) |
+| Taxes | 6% | 12 | [Domain 4](domain-4-taxation.md), [Tax Guide](TAX-GUIDE-CONSTRUCTION.md) |
+
+Accounting plus Income Recognition is **44%** of the exam. Adding Budgeting and Risk Management brings it to **71%**.
 
 ---
 
@@ -10,13 +31,13 @@
 
 This plan is built on four principles:
 
-1. **Confidence-first sequencing.** You start with the two lightest domains (Domain 1 at 12% and Domain 6 at 8%). These are the most accessible topics and together represent 20% of the exam. Knocking them out first builds momentum and gives you early wins before tackling the heavy material.
+1. **Confidence-first sequencing.** You start with the two most accessible modules (Domain 1, general construction knowledge, and Domain 6, IT). They build vocabulary that the heavier modules depend on and give you early wins.
 
-2. **Weight-proportional time allocation.** Domain 2 (Accounting & Financial Reporting) is 25% of the exam, so it gets 2 full weeks. Domains 3 and 4 (15% each) get 1 week each. The remaining domains get proportional coverage. Your study hours mirror the exam's scoring distribution.
+2. **Weight-aware time allocation.** Accounting and revenue recognition (44% of the exam) get 2 full weeks plus review time in most later weeks. Tax is only 6% of the exam, so Week 6 shows how to shorten it and use the time for Legal (9%), which has its own [Legal Guide](LEGAL-GUIDE.md).
 
-3. **Spaced repetition is non-negotiable.** You will forget 80% of what you learn within a week if you don't review it. Every week includes 15 minutes of daily flash card review from previous domains. The schedule tells you exactly which card ranges to revisit and when.
+3. **Spaced repetition is non-negotiable.** Without review you will forget most of what you learn. Every week includes 15 minutes of daily flash card review from previous domains. The schedule tells you exactly which card ranges to revisit and when.
 
-4. **Progressive integration.** Real exam questions cross domain boundaries. A tax question might require understanding of WIP schedules (Domain 2) and cost allocation (Domain 3). Weeks 9-12 deliberately mix domains to build the cross-referencing skills the exam actually tests.
+4. **Progressive integration.** Exam questions are mixed, and practical problems cross topic lines. A tax question might require understanding of WIP schedules (Domain 2) and cost allocation (Domain 3). Weeks 9-12 deliberately mix domains to build those cross-referencing skills.
 
 ### Daily Time Budget
 
@@ -32,8 +53,9 @@ This plan is built on four principles:
 
 - This study plan (you're reading it)
 - [Domain study guides](README.md) (Domains 1-7)
-- [Flash Cards (500+)](FLASH-CARDS.md)
+- [Flash Cards (530)](FLASH-CARDS.md)
 - [WIP Mastery](WIP-MASTERY.md) guide
+- [Legal Guide](LEGAL-GUIDE.md) (Legal is 9% of the exam)
 - [ASC 606 for Construction](ASC-606-CONSTRUCTION.md) guide
 - [Formulas Cheat Sheet](FORMULAS.md)
 - [Practice Exams 1-3](practice-exams/)
@@ -62,16 +84,16 @@ This plan is built on four principles:
 ### If You Have Only 6 Weeks
 
 Double the daily study time and follow this compressed sequence:
-- Week 1: Domains 1 + 6 (20% of exam)
+- Week 1: Domains 1 + 6 (general construction, legal and bonding basics, IT)
 - Week 2: Domain 2 Part 1 (ASC 606, revenue recognition)
 - Week 3: Domain 2 Part 2 (WIP, financial statements) + Domain 3
-- Week 4: Domain 4 + Domain 5
+- Week 4: Domain 5 (risk, insurance, bonding) + the core of Domain 4 (PCM, CCM, small contractor test)
 - Week 5: Domain 7 + cross-domain practice
 - Week 6: Practice exams + final review
 
 ### If You Have Only 2 Weeks (Emergency Mode)
 
-Focus on the 55% core: Domains 2, 3, and 4. Read [WIP Mastery](WIP-MASTERY.md) and [ASC 606](ASC-606-CONSTRUCTION.md) cover to cover. Do all 500+ flash cards. Take all 3 practice exams. Skim Domains 1, 5, 6, 7 guides for key terms only.
+Focus on the areas that carry **71%** of the exam: Accounting, Income Recognition, Budgeting, and Risk Management. Read [WIP Mastery](WIP-MASTERY.md) and [ASC 606](ASC-606-CONSTRUCTION.md) cover to cover, then the Domain 2, 3, and 5 guides. Drill the matching flash cards (76-300 and 376-425) before the rest. Take all 3 practice exams. Skim Domains 1, 4, 6, and 7 for key terms, contract and lien rules, and HR basics. If you are not close to ready, ask about an [extension](https://ccifp.cfma.org/fees) before your window closes.
 
 ---
 
@@ -91,9 +113,9 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 1: Foundation -- General Construction Knowledge (Domain 1, ~12%)
+## Week 1: Foundation -- General Construction Knowledge (Domain 1)
 
-**Goal:** Build the industry vocabulary and mental framework that every other domain depends on. If you don't understand delivery methods, contract types, and bonding, nothing else will stick.
+**Goal:** Build the industry vocabulary and mental framework that every other domain depends on. If you don't understand delivery methods, contract types, and bonding, nothing else will stick. The contract, lien, and bonding days also cover much of the exam's **Legal** (9%) and **Risk Management** (13%) areas.
 
 ### Daily Schedule
 
@@ -123,7 +145,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Practice:** 5 questions on insurance coverage scenarios
 
 **Saturday -- Lien Law, Licensing & Regulatory**
-- **Learn:** Mechanic's lien rights, preliminary notices, lien waivers (conditional vs. unconditional, progress vs. final), contractor licensing, prevailing wage / Davis-Bacon Act, OSHA basics
+- **Learn:** Mechanic's lien rights, preliminary notices, lien waivers (conditional vs. unconditional, progress vs. final), contractor licensing, prevailing wage / Davis-Bacon Act, OSHA basics. Look up the lien and retainage rules for your own state; they vary widely.
 - **Flash cards:** Cards 64-75
 - **Practice:** 10 questions covering all of Week 1
 
@@ -144,14 +166,14 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 2: Foundation -- Information Technology (Domain 6, ~8%)
+## Week 2: Foundation -- Information Technology (Domain 6)
 
-**Goal:** Cover the lightest domain on the exam. IT is heavily conceptual -- you either know the term or you don't. This is a high-ROI week: 8% of the exam in 6 days of study.
+**Goal:** Cover Information Technology, 7% of the exam (about 14 questions). IT is heavily conceptual -- you either know the term or you don't. If you already work with these systems, compress this week to 3 days and start Week 3 early.
 
 ### Daily Schedule
 
 **Monday -- Construction ERP Systems**
-- **Learn:** [Domain 6 Guide](domain-6-it.md) -- ERP system components (GL, AP, AR, payroll, job cost). Major construction ERP vendors (Sage, Viewpoint, CMiC, Procore). Integration points between modules. Cloud vs. on-premise trade-offs.
+- **Learn:** [Domain 6 Guide](domain-6-it.md) -- ERP system components (GL, AP, AR, payroll, job cost). Major construction software vendors (Sage, Viewpoint, CMiC for ERP; Procore for project management). Integration points between modules. Cloud vs. on-premise trade-offs.
 - **Flash cards:** Cards 426-431
 - **Practice:** 5 questions on ERP selection and integration
 - **Review (spaced repetition):** Domain 1 cards 1-25
@@ -204,9 +226,9 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 3: Heavy Hitter -- Accounting & Financial Reporting, Part 1 (Domain 2, ~25%)
+## Week 3: Heavy Hitter -- Accounting & Financial Reporting, Part 1 (Domain 2)
 
-**Goal:** This is the most important domain on the exam. You are spending two full weeks on it. Week 3 focuses on revenue recognition (ASC 606) and the conceptual framework. Week 4 focuses on WIP schedules, financial statements, and construction-specific accounting.
+**Goal:** This is the most important module. Income Recognition (21%) and Accounting and Reporting (23%) together are 44% of the exam, so you are spending two full weeks here. Week 3 focuses on revenue recognition (ASC 606) and the conceptual framework. Week 4 focuses on WIP schedules, financial statements, and construction-specific accounting.
 
 ### Daily Schedule
 
@@ -235,7 +257,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Domain 1 cards 39-75
 
 **Friday -- Contract Costs & Loss Contracts**
-- **Learn:** Costs to obtain a contract (bid costs -- generally expensed; only capitalize if incremental and expected to recover). Costs to fulfill a contract (mobilization, pre-contract costs). Loss contracts -- recognize the entire loss immediately when identified. Calculating the provision for anticipated loss.
+- **Learn:** Costs to obtain a contract (bid costs -- generally expensed; only capitalize if incremental and expected to recover). Costs to fulfill a contract (mobilization, pre-contract costs). Loss contracts -- recognize the entire loss immediately when identified. Calculating the provision for anticipated loss (total loss minus loss already recognized).
 - **Flash cards:** Cards 126-138
 - **Practice:** 5 loss contract calculation problems
 - **Review:** Domain 6 cards 426-460 (rapid pass)
@@ -266,9 +288,9 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 4: Heavy Hitter -- Accounting & Financial Reporting, Part 2 (Domain 2, ~25%)
+## Week 4: Heavy Hitter -- Accounting & Financial Reporting, Part 2 (Domain 2)
 
-**Goal:** Master WIP schedules, construction financial statements, and remaining Domain 2 topics. WIP is the single most tested topic on the CCIFP exam.
+**Goal:** Master WIP schedules, construction financial statements, and remaining Domain 2 topics. WIP sits at the center of the exam's two heaviest areas.
 
 ### Daily Schedule
 
@@ -291,13 +313,13 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Domain 1 cards 39-75
 
 **Thursday -- Construction Financial Statements**
-- **Learn:** Construction-specific balance sheet presentation (costs and estimated earnings in excess of billings vs. billings in excess of costs and estimated earnings). Income statement presentation. Completed contract method (still used for some short-term contracts). Cash basis vs. accrual. Construction-specific notes and disclosures.
+- **Learn:** Construction-specific balance sheet presentation (costs and estimated earnings in excess of billings vs. billings in excess of costs and estimated earnings; contract assets and contract liabilities under ASC 606). Income statement presentation. Why the completed contract method is no longer a GAAP option (ASC 606 allows point-in-time recognition only when no over-time criterion is met), though it survives for tax. Cash basis vs. accrual. Construction-specific notes and disclosures.
 - **Flash cards:** Cards 189-200
 - **Practice:** 5 questions on financial statement classification and presentation
 - **Review:** Domain 6 cards 426-460
 
 **Friday -- Joint Ventures, Consolidation & Other Topics**
-- **Learn:** Construction joint ventures -- proportionate consolidation vs. equity method. Accounting for JV interests. Prequalification financial statements. Percentage-of-completion wrap-up (legacy). Retainage accounting (asset for retainage receivable, liability for retainage payable). Uninstalled materials.
+- **Learn:** Construction joint ventures -- proportionate consolidation vs. equity method. Accounting for JV interests. Prequalification financial statements. Percentage-of-completion wrap-up (legacy). Retainage accounting (part of the contract asset or liability while payment is conditional, a receivable once only time must pass; liability for retainage payable). Uninstalled materials.
 - **Flash cards:** Cards 201-213
 - **Practice:** 5 questions on JVs, retainage, and consolidation
 - **Review:** Domain 2 cards 76-150
@@ -328,9 +350,9 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 5: Heavy Hitter -- Cost Accounting & Budgeting (Domain 3, ~15%)
+## Week 5: Heavy Hitter -- Cost Accounting & Budgeting (Domain 3)
 
-**Goal:** Master job costing, estimating, overhead allocation, and earned value management. This domain connects directly to Domain 2 -- costs drive WIP schedules.
+**Goal:** Master job costing, estimating, overhead allocation, and earned value management. This module supports the exam's **Budgeting and Planning** area (14%, about 28 questions) and connects directly to Domain 2 -- costs drive WIP schedules.
 
 ### Daily Schedule
 
@@ -390,20 +412,22 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 6: Heavy Hitter -- Taxation (Domain 4, ~15%)
+## Week 6: Taxation (Domain 4) and Legal Review
 
-**Goal:** Master construction-specific tax rules. This domain is where CPAs have a natural advantage, but construction tax has unique rules that general tax knowledge won't cover.
+**Goal:** Learn construction-specific tax rules. Taxes are **6%** of the exam (about 12 questions), fewer than Legal at 9% (about 18).
+
+**Recommended split:** Do Monday through Wednesday and Saturday as written, combine Thursday and Friday into one day of highlights, and give the freed day to **Legal**: contract clauses (changes, differing site conditions, delay, indemnity, pay-if-paid vs. pay-when-paid, termination), lien and bond claims, dispute resolution, and employment law basics. Work through the [Legal Guide](LEGAL-GUIDE.md) and its 12 questions first, then fill gaps from the [Domain 1](domain-1-general.md), [Domain 5](domain-5-internal-controls.md), and [Domain 7](domain-7-management.md) guides. Follow the full tax week only if tax is a weak spot or you need it for work.
 
 ### Daily Schedule
 
 **Monday -- Long-Term Contract Methods (Section 460)**
-- **Learn:** [Domain 4 Guide](domain-4-taxation.md) -- IRC Section 460 overview. Percentage-of-completion method (PCM) for tax purposes (required for large contractors). Completed contract method (CCM) for tax (available for small contractors). The 10% method (defer recognition until 10% of estimated costs incurred). Cost-to-cost for tax vs. GAAP.
+- **Learn:** [Domain 4 Guide](domain-4-taxation.md) -- IRC Section 460 overview. Percentage-of-completion method (PCM) for tax purposes (required unless an exception applies). Completed contract method (CCM) for tax (small contractors' contracts of 2 years or less, home construction, and newer residential contracts). The 10% method (elective version of PCM that defers recognition until 10% of estimated costs are incurred). Cost-to-cost for tax vs. GAAP.
 - **Flash cards:** Cards 301-313
 - **Practice:** 5 questions on Section 460 method selection
 - **Review:** Domain 3 cards 226-263
 
 **Tuesday -- Small Contractor Exemption & Method Selection**
-- **Learn:** Small contractor exemption ($30M gross receipts test, 3-year average, post-TCJA threshold). Exemption from PCM for small contractors. Home construction contract exception. Short-term contract exception (completed within 2 years). Method selection decision tree.
+- **Learn:** Small contractor exemption (gross receipts test: average of the 3 prior years at or under **$32M for 2026**, $33M for 2027; older material shows $29M or $30M), which also requires expected completion within 2 years. Related-entity aggregation. Home and residential construction contract exceptions. Method selection decision tree.
 - **Flash cards:** Cards 314-325
 - **Practice:** 5 scenarios -- determine which tax method applies to each contractor
 - **Review:** Domain 3 cards 264-300
@@ -415,15 +439,15 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Domain 2 cards 76-150
 
 **Thursday -- Entity Selection & Tax Planning**
-- **Learn:** Entity selection for contractors (C-corp, S-corp, partnership, LLC, sole proprietor). Tax rate implications. Self-employment tax. Qualified business income deduction (Section 199A) for pass-through entities. Accounting method changes (Form 3115). Cash vs. accrual method selection. Section 481(a) adjustments.
+- **Learn:** Entity selection for contractors (C-corp, S-corp, partnership, LLC, sole proprietor). Tax rate implications. Self-employment tax. Qualified business income deduction (Section 199A) for pass-through entities. Accounting method changes (Form 3115). Cash vs. accrual method selection. Section 481(a) adjustments, and why long-term contract changes use the cut-off basis instead.
 - **Flash cards:** Cards 339-350
 - **Practice:** 5 entity selection scenarios
 - **Review:** Domain 2 cards 151-200
 
-**Friday -- TCJA Impact & Other Tax Topics**
-- **Learn:** Tax Cuts and Jobs Act impact on contractors: gross receipts threshold increase, 100% bonus depreciation (phasing down), interest limitation (Section 163(j)), NOL rules, AMT changes. R&D credit for construction. Retirement plan options. Multi-state taxation issues for contractors.
+**Friday -- TCJA/OBBBA Impact & Other Tax Topics**
+- **Learn:** What the 2017 and 2025 tax acts mean for contractors: gross receipts threshold increase, 100% bonus depreciation (permanent for property acquired after January 19, 2025), higher Section 179 limits, interest limitation (Section 163(j), with depreciation added back again from 2025), NOL rules, AMT changes. R&D credit for construction and the funded research limit. Retirement plan options. Multi-state taxation issues for contractors.
 - **Flash cards:** Cards 351-363
-- **Practice:** 5 questions on TCJA provisions and tax planning
+- **Practice:** 5 questions on current tax law provisions and tax planning
 - **Review:** Domain 1 cards 1-75
 
 **Saturday -- Domain 4 Comprehensive Review**
@@ -434,7 +458,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ### Spaced Repetition This Week
 - Daily review rotates through Domains 2 and 3 as shown above (these connect most directly to tax)
-- Domain 1 gets a Saturday review to keep it fresh
+- Domain 1 gets a Friday review to keep it fresh
 
 ### Weekend Checkpoint (Sunday)
 - **Self-assessment:** 25 Domain 4 questions, timed (30 minutes)
@@ -447,14 +471,14 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - [ ] Apply the small contractor exemption (gross receipts test, thresholds)
 - [ ] Calculate look-back interest on a completed long-term contract
 - [ ] Select the optimal entity type for a contractor given specific facts
-- [ ] Explain TCJA changes that affect construction companies
+- [ ] Explain the TCJA and OBBBA changes that affect construction companies
 - [ ] Navigate the tax method decision tree (PCM vs. CCM vs. cash vs. accrual)
 
 ---
 
-## Week 7: Internal Controls & Risk Management (Domain 5, ~12%)
+## Week 7: Internal Controls & Risk Management (Domain 5)
 
-**Goal:** Understand COSO, construction-specific fraud risks, bonding from the surety's perspective, and risk management frameworks. If you have audit experience, portions of this will be familiar.
+**Goal:** Understand COSO, construction-specific fraud risks, bonding from the surety's perspective, and risk management frameworks. **Risk Management** is 13% of the exam (about 26 questions), more than twice the weight of tax. If you have audit experience, portions of this will be familiar.
 
 ### Daily Schedule
 
@@ -512,9 +536,9 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ---
 
-## Week 8: Management & Organization (Domain 7, ~13%)
+## Week 8: Management & Organization (Domain 7)
 
-**Goal:** Cover strategic management, HR, succession planning, M&A, and KPIs. This domain is broad but conceptual -- less calculation, more judgment.
+**Goal:** Cover strategic management, HR, succession planning, M&A, and KPIs. This module supports **Human Resources** (7%) and parts of **Budgeting and Planning** (14%) and **Legal** (9%). It is broad but conceptual -- less calculation, more judgment.
 
 ### Daily Schedule
 
@@ -531,7 +555,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Domain 5 cards 402-425
 
 **Wednesday -- Financial Management & KPIs**
-- **Learn:** Key financial ratios and KPIs for contractors: current ratio, working capital, debt-to-equity, backlog, revenue per employee, overhead rate, profit fade, return on equity. Benchmarking against CFMA's Annual Financial Survey. Cash flow management in construction (front-loading vs. underbilling cash impact).
+- **Learn:** Key financial ratios and KPIs for contractors: current ratio, working capital, debt-to-equity, backlog, revenue per employee, overhead rate, profit fade, return on equity. Benchmarking against CFMA's annual financial benchmarks. Cash flow management in construction (front-loading vs. underbilling cash impact).
 - **Flash cards:** Cards 491-502
 - **Practice:** Calculate KPIs from given financial data, interpret results
 - **Review:** Domain 2 cards 76-150
@@ -543,7 +567,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Domain 4 cards 301-350
 
 **Friday -- Legal & Organizational Structure**
-- **Learn:** Organizational structure for construction companies. Corporate governance. Board responsibilities. Dispute resolution (mediation, arbitration, litigation). Contract administration. Compliance programs. Ethics policies.
+- **Learn:** Review the [Legal Guide](LEGAL-GUIDE.md) deadlines table and redo any missed questions. Organizational structure for construction companies. Corporate governance. Board responsibilities. Dispute resolution (mediation, arbitration, litigation). Contract administration. Compliance programs. Ethics policies.
 - **Flash cards:** Cards 516-525
 - **Practice:** 5 questions on organizational and legal topics
 - **Review:** Domain 4 cards 351-375
@@ -574,7 +598,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ## Week 9: Cross-Domain Integration & Scenarios, Part 1
 
-**Goal:** Stop thinking in domain silos. Real exam questions combine concepts from multiple domains. This week, you practice integrated scenarios and begin systematic weak-area remediation.
+**Goal:** Stop thinking in domain silos. The exam mixes topics rather than grouping them. This week, you practice integrated scenarios and begin systematic weak-area remediation.
 
 ### Daily Schedule
 
@@ -619,7 +643,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - Keep a running list of cards you miss -- these get reviewed every day until you get them right 3 times in a row
 
 ### Weekend Checkpoint (Sunday)
-- **Self-assessment:** 50 mixed questions across all 7 domains, timed (60 minutes)
+- **Self-assessment:** 50 mixed questions across all 7 modules, timed (67 minutes at exam pace)
 - **Target score:** 70% overall, no domain below 60%
 - **Analysis:** Calculate your score by domain. Identify any domain still below 65%.
 
@@ -650,7 +674,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Domain 4 cards 301-338 (tax method thresholds)
 
 **Wednesday -- Timed Mini-Exam #1**
-- **Practice:** 50 questions, 60 minutes, strict timing (1.2 min/question, matching real exam pace)
+- **Practice:** 50 questions, 67 minutes, strict timing (1.35 min/question, matching the real exam pace of 270 minutes for 200 questions)
 - **Review:** Grade immediately. Review every wrong answer. Note the domain and topic for each miss.
 - **Flash cards:** Cards from the domains where you scored lowest on the mini-exam
 
@@ -661,7 +685,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Re-read relevant sections of domain guides
 
 **Friday -- Timed Mini-Exam #2**
-- **Practice:** 50 different questions, 60 minutes, strict timing
+- **Practice:** 50 different questions, 67 minutes, strict timing
 - **Review:** Grade immediately. Compare results to Wednesday -- did weak areas improve?
 - **Flash cards:** Target remaining weak areas
 
@@ -682,7 +706,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Mental preparation:** Next week is full practice exam mode. Rest your brain today.
 
 ### By End of Week 10, You Should Be Able To:
-- [ ] Complete 50 questions in 60 minutes without rushing
+- [ ] Complete 50 questions in 67 minutes without rushing
 - [ ] Score 70%+ on mixed-domain practice sets
 - [ ] Work any EVM, WIP, cost-to-cost, or look-back calculation from memory
 - [ ] Identify your top 5 most-missed topics and have a remediation plan
@@ -691,7 +715,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 
 ## Week 11: Full Practice Exam Mode
 
-**Goal:** Take all 3 full-length practice exams under real exam conditions. Build stamina for a 4-hour, 200-question test. Identify and fix any remaining gaps.
+**Goal:** Take all 3 practice exams under real exam conditions. Each is 100 questions, half the real length, so build stamina for a 4.5-hour, 200-question test by doing two back to back at least once if you can. Identify and fix any remaining gaps.
 
 ### Daily Schedule
 
@@ -702,7 +726,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Review:** Get your testing environment ready (quiet space, timer, scratch paper, calculator)
 
 **Tuesday -- Practice Exam 1 (Full Simulation)**
-- **Practice:** [Practice Exam 1](practice-exams/exam-1.md) -- 100 questions, 2 hours, strict timing
+- **Practice:** [Practice Exam 1](practice-exams/exam-1.md) -- 100 questions, 2 hours 15 minutes, strict timing
 - **Rules:** No breaks except one 5-minute break at question 50. No notes. No looking anything up. Simulate real exam conditions.
 - **After:** Grade immediately. Record score by domain. Do NOT review wrong answers today -- you need fresh eyes.
 
@@ -715,13 +739,13 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Practice:** Re-do the 10 hardest questions from Exam 1 (without looking at answers first)
 
 **Thursday -- Practice Exam 2 (Full Simulation)**
-- **Practice:** [Practice Exam 2](practice-exams/exam-2.md) -- 100 questions, 2 hours, strict timing
+- **Practice:** [Practice Exam 2](practice-exams/exam-2.md) -- 100 questions, 2 hours 15 minutes, strict timing
 - **Rules:** Same conditions as Tuesday
 - **After:** Grade immediately. Record score by domain. Compare to Exam 1 scores.
 
 **Friday -- Practice Exam 2 Review + Practice Exam 3**
 - **Morning (1 hour):** Review wrong answers from Exam 2 using the same process as Wednesday
-- **Afternoon/Evening (2 hours):** [Practice Exam 3](practice-exams/exam-3.md) -- 100 questions, 2 hours
+- **Afternoon/Evening (2 hours 15 minutes):** [Practice Exam 3](practice-exams/exam-3.md) -- 100 questions
 - **After:** Grade immediately. You now have 3 data points per domain.
 
 **Saturday -- Comprehensive Gap Analysis**
@@ -754,7 +778,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Rest:** Take the afternoon off. You've done 11 weeks of sustained study. Mental freshness matters for retention.
 
 ### By End of Week 11, You Should Be Able To:
-- [ ] Complete 100 questions in 2 hours consistently
+- [ ] Complete 100 questions in 2 hours 15 minutes consistently
 - [ ] Score 70%+ on full practice exams
 - [ ] Know exactly which 3-5 topics are your remaining weak spots
 - [ ] Have a one-page cram sheet with your most-forgotten facts and formulas
@@ -774,7 +798,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **Practice:** 15 questions targeting weak areas only
 - **Review:** Update cram sheet with any new insights
 
-**Tuesday -- Domain 2 Final Review (It's 25% of the Exam)**
+**Tuesday -- Domain 2 Final Review (Accounting + Income Recognition = 44% of the Exam)**
 - **Learn:** [WIP Mastery](WIP-MASTERY.md) -- one final read-through
 - **Flash cards:** All Domain 2 cards (76-225) -- rapid pass
 - **Practice:** 10 WIP calculation problems + 10 ASC 606 questions
@@ -795,14 +819,14 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 **Thursday -- Full Exam Strategy Review**
 - **Learn:** [Exam Strategy](EXAM-STRATEGY.md) -- complete review
 - **Key strategies to internalize:**
-  - Budget 1.2 minutes per question (200 questions / 240 minutes)
-  - Answer every question (no penalty for guessing)
+  - Budget 1.35 minutes per question (200 questions / 270 minutes)
+  - Answer every question (no guessing penalty is published on the pages reviewed; confirm in the Candidate Information Bulletin)
   - Flag difficult questions and come back (don't burn 5 minutes on one question)
   - Eliminate obviously wrong answers first, then choose between remaining
   - Read the question stem carefully -- "most likely," "best," "except," and "not" change the answer
   - For calculations, estimate first to eliminate wrong answers
 - **Flash cards:** Light review -- just your flagged/weak cards
-- **Practice:** 25 mixed questions at exam pace (30 minutes)
+- **Practice:** 25 mixed questions at exam pace (34 minutes)
 
 **Friday -- Light Review & Mental Preparation (Day Before Exam)**
 - **Morning only (1 hour max):**
@@ -810,7 +834,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
   - Flip through flash cards casually (don't stress about misses)
   - Review the [Formulas Cheat Sheet](FORMULAS.md) one last time
 - **Afternoon:** Stop studying. Seriously.
-  - Prepare your exam logistics: test center location, ID, confirmation email, directions, parking
+  - Prepare your exam logistics: test center location, ID, confirmation email, directions, parking (or, for live remote proctoring, your room, webcam, and system check)
   - Lay out what you're wearing (layers -- testing centers vary in temperature)
   - Set 2 alarms
   - Eat a good dinner. No alcohol.
@@ -824,7 +848,7 @@ Flash cards are organized by domain in [FLASH-CARDS.md](FLASH-CARDS.md):
 - **During the exam:**
   - First pass: answer everything you know immediately. Flag anything you're unsure about.
   - Second pass: return to flagged questions with fresh eyes.
-  - Watch the clock at questions 50, 100, and 150.
+  - Watch the clock: at an even pace you reach question 50 at 1:08, question 100 at 2:15, and question 150 at 3:23. Being slightly ahead leaves time to review flagged questions.
   - Use all available time. Don't leave early.
 - **After the exam:**
   - You're done. Don't second-guess your answers.
@@ -884,7 +908,7 @@ This table shows which domain flash cards to review each week, in addition to th
 | 11 | 300 (3 full exams) | 805 |
 | 12 | 85 | 890 |
 
-By exam day, you will have answered approximately **890 practice questions**. The exam has ~200. You will have seen 4x the question volume before you sit down.
+If you follow the plan, that is approximately **890 practice question attempts**. This repo does not contain that many different questions (the 3 practice exams have 300, and several domain guides add 10-15 each), so the total includes repeats, flash card drills, and problems you write from your own job data. Repeating missed questions after a gap of several days is a good use of the time.
 
 ---
 
@@ -898,16 +922,16 @@ By exam day, you will have answered approximately **890 practice questions**. Th
 | "I can't remember formulas" | [Formulas Cheat Sheet](FORMULAS.md) -- write them 5 times, then test yourself |
 | "I keep failing practice exams" | Analyze by domain. Find the 3 topics dragging you down. Re-read those sections. |
 | "I'm burning out" | Take a full day off. One rest day won't cost you the exam. Chronic fatigue will. |
-| "The exam is in 2 weeks and I'm not ready" | Emergency mode: WIP + ASC 606 + Flash Cards + Practice Exams. Focus on the 55% core (D2, D3, D4). |
+| "The exam is in 2 weeks and I'm not ready" | Emergency mode: WIP + ASC 606 + Flash Cards + Practice Exams. Focus on the 71% core (Accounting, Income Recognition, Budgeting, Risk: D2, D3, D5). |
 
 ---
 
 ## Post-Exam: What Happens Next
 
-- **Results** are typically available within 4-6 weeks
-- **If you pass:** Congratulations. Maintain your CCIFP with 90 CPE hours every 3 years. CFMA events, webinars, and local chapter meetings count.
-- **If you need to retake:** Review your score report by domain. Focus your study on the lowest-scoring domains. You already have the foundation -- this time you're filling gaps, not starting from scratch. Most retake candidates pass on the second attempt with targeted study.
+- **Results** appear on screen when you finish, with official results sent electronically within 72 hours. Candidates who pass are not told their score; those who do not get a scaled score and feedback by content area ([scoring](https://ccifp.cfma.org/procedure-scoring))
+- **If you pass:** Congratulations. You are certified once you also meet the eligibility rules, including 4,000 hours of construction-related financial experience within the last 5 years, earned before or after the exam. Check the [eligibility page](https://ccifp.cfma.org/eligibility) for the education rules. Maintain your CCIFP with **72 CPE hours every 3 years, at least 48 of them construction-specific**, plus a $200 annual fee ([recertification](https://ccifp.cfma.org/recertification)).
+- **If you need to retake:** Wait at least 2 weeks after a first attempt; up to two more attempts are allowed within 18 months of the original date. A retake costs $300 as of December 2026 ([fees](https://ccifp.cfma.org/fees)). Review your feedback by content area and focus on the lowest-scoring areas. You already have the foundation -- this time you're filling gaps, not starting from scratch.
 
 ---
 
-*Built for working professionals by a CPA who passed the CCIFP. Updated March 2026.*
+*Built for working professionals by a CPA who passed the CCIFP. Last Updated: December 2026.*

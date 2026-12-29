@@ -1,6 +1,8 @@
 # CCIFP Formulas Cheat Sheet
 
-> **Every calculation that could appear on the CCIFP exam.** Print this out, memorize it, and keep it next to you during study sessions.
+> **The calculations most worth knowing for the CCIFP exam.** Print this out, memorize it, and keep it next to you during study sessions.
+>
+> "Domain" numbers here refer to this repo's 7 study modules (domain-1 to domain-7), not the exam's 8 official content areas. For the official areas and weights, see the [Study Plan](STUDY-PLAN.md) or the [CCIFP exam content page](https://ccifp.cfma.org/examcontent). Tax figures are for 2026 unless noted.
 
 ---
 
@@ -85,10 +87,12 @@ Total Estimated Loss = Total Estimated Costs − Contract Price
 Provision for Loss = Total Estimated Loss − Loss Already Recognized
 ```
 
-**Critical Rule:** Recognize the ENTIRE estimated loss immediately when identified, not just the portion earned to date.
+**Critical Rule:** Recognize the ENTIRE estimated loss when it is identified, not just the portion earned to date (ASC 605-35-25-45 to 46). The *provision* is only the part not already recognized through percentage of completion.
 
-**Example:** Contract price = $2,000,000; Total estimated cost = $2,300,000
-→ Total estimated loss = **$300,000** (recognize immediately, even if only 10% complete)
+**Example:** Contract price = $2,000,000; Total estimated cost = $2,300,000; 10% complete
+→ Total estimated loss = **$300,000** (all of it hits income now)
+→ Loss already recognized through % complete = 10% × $300,000 = $30,000
+→ Provision (liability) = $300,000 − $30,000 = **$270,000**
 
 ---
 
@@ -121,8 +125,8 @@ Provision for Loss = Total Estimated Loss − Loss Already Recognized
 → CV = $350,000 − $420,000 = **−$70,000** (over budget by $70K)
 → SV = $350,000 − $400,000 = **−$50,000** (behind schedule)
 → CPI = $350,000 / $420,000 = **0.833** (getting $0.83 of work for every $1 spent)
-→ SPI = $350,000 / $400,000 = **0.875** (75% of planned progress)
-→ EAC = $1,000,000 / 0.833 = **$1,200,480** (projected final cost)
+→ SPI = $350,000 / $400,000 = **0.875** (87.5% of planned progress)
+→ EAC = $1,000,000 / (350,000 / 420,000) = **$1,200,000** (projected final cost; dividing by the rounded 0.833 gives $1,200,480)
 
 ### Overhead Rate
 
@@ -149,13 +153,13 @@ Margin % = Profit / Revenue (Selling Price)
 Break-Even Revenue = Fixed Costs / (1 − Variable Cost %)
 ```
 
-Or: Break-Even Revenue = Fixed Costs / Gross Margin %
+Or: Break-Even Revenue = Fixed Costs / Contribution Margin % (equals gross margin % only if all job costs are variable)
 
 ### Equipment Ownership Cost (Hourly)
 
 ```
 Hourly Ownership Cost = (Purchase Price − Salvage Value) / Useful Life in Hours
-                        + (Insurance + Taxes + Storage) / Annual Hours
+                        + (Insurance + Taxes + Storage + Cost of Capital) / Annual Hours
 ```
 
 ### Equipment Operating Cost (Hourly)
@@ -194,39 +198,55 @@ Note: Tax "allocable" costs may differ from GAAP costs (UNICAP adjustments)
 ### Look-Back Interest (Section 460)
 
 ```
-Step 1: For each prior year, recalculate revenue using ACTUAL total costs
+Step 1: For each prior year, recalculate revenue using ACTUAL total price and costs
         Actual % Complete (Year X) = Cumulative Costs through Year X / Actual Total Costs
-        Actual Revenue (Year X) = Actual % Complete × Contract Price
+        Actual Revenue (Year X) = Actual % Complete × Actual Contract Price
 
-Step 2: Calculate hypothetical tax using actual revenue
-Step 3: Calculate actual tax paid using estimated revenue
-Step 4: Interest = (Hypothetical Tax − Actual Tax) × IRS Underpayment Rate × Years
+Step 2: Calculate hypothetical tax for each year using actual revenue
+Step 3: Compare with the tax originally reported using estimated revenue
+Step 4: Interest = (Hypothetical Tax − Reported Tax) × IRS OVERPAYMENT Rate, compounded daily
+        Positive = you owe the IRS;  Negative = the IRS owes you
+        (same rate in both directions; Form 8697)
 ```
 
 ### Section 199A QBI Deduction
 
 ```
-QBI Deduction = LESSER of:
-  (a) 20% × Qualified Business Income, OR
-  (b) GREATER of:
-      (i) 50% × W-2 Wages, OR
-      (ii) 25% × W-2 Wages + 2.5% × UBIA of Qualified Property
+Taxable income at or below the threshold ($201,750 single / $403,500 MFJ for 2026):
+  QBI Deduction = 20% × Qualified Business Income
 
-Subject to: overall limitation of 20% × Taxable Income (before QBI deduction)
+Taxable income above the full phase-in ($276,750 single / $553,500 MFJ for 2026):
+  QBI Deduction = LESSER of:
+    (a) 20% × Qualified Business Income, OR
+    (b) GREATER of:
+        (i) 50% × W-2 Wages, OR
+        (ii) 25% × W-2 Wages + 2.5% × UBIA of Qualified Property
+  (between the two amounts, limit (b) is phased in)
+
+Always subject to: 20% × (Taxable Income before QBI deduction − Net Capital Gain)
 ```
+
+The deduction is permanent at 20% (P.L. 119-21, 2025). Thresholds: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf).
 
 ### Section 163(j) Interest Limitation
 
 ```
 Deductible Business Interest = Business Interest Income + 30% × ATI + Floor Plan Financing
-ATI = Taxable Income + Interest Expense + Depreciation (pre-2022) + NOL + QBI deduction
+ATI = Taxable Income + Business Interest Expense − Business Interest Income
+      + Depreciation, Amortization, Depletion + NOL deduction + QBI deduction
 ```
 
-Small business exception: Average gross receipts ≤ $29M (2024)
+The depreciation add-back applies again for tax years beginning after 2024. It did not apply for 2022-2024 ([IRS Q&As](https://www.irs.gov/newsroom/questions-and-answers-about-the-limitation-on-the-deduction-for-business-interest-expense)).
+
+Small business exception: average gross receipts for the 3 prior years ≤ $32M (2026) / $33M (2027)
 
 ### Bonus Depreciation Phase-Down
 
-| Year | Bonus % |
+**Property acquired after January 19, 2025: 100%, permanent** ([Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf)). The acquisition (binding contract) date controls, not the placed-in-service date.
+
+The old phase-down applies only to property acquired **before January 20, 2025**:
+
+| Placed in service | Bonus % |
 |------|---------|
 | 2022 and prior | 100% |
 | 2023 | 80% |
@@ -238,9 +258,14 @@ Small business exception: Average gross receipts ≤ $29M (2024)
 ### Gross Receipts Test (3-Year Average)
 
 ```
-Average = (Year 1 GR + Year 2 GR + Year 3 GR) / 3
-If Average ≤ $29M (2024) → Small Contractor Exemption applies
+Average = (Gross Receipts of the 3 tax years BEFORE the current year) / 3
+If Average ≤ the amount for the current year → gross receipts test is passed
+
+Year:    2023   2024   2025   2026   2027
+Amount:  $29M   $30M   $31M   $32M   $33M
 ```
+
+Combine related entities. For the Section 460 small contractor exemption the contract must **also** be expected to finish within 2 years. Sources: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027).
 
 ---
 
@@ -284,12 +309,12 @@ Return on Assets (ROA) = Net Income / Average Total Assets
 ```
 Backlog = Total Value of Uncompleted Contracts
 Backlog-to-Revenue Ratio = Backlog / Annual Revenue
-   Indicates future workload; typical range 1.0–2.0
+   Indicates future workload; 1.0–2.0 is often quoted, but it varies widely by trade
 
 Revenue per Employee = Total Revenue / Number of Employees
 
 Overhead Rate = G&A Expenses / Revenue
-   CFMA benchmark: 5%–12% depending on contractor type
+   Often quoted: 5%–12% depending on contractor type (illustrative; use CFMA's current benchmarker)
 
 Under-Billing Ratio = Under-Billings / Total Equity
    High ratio = cash flow risk
@@ -305,15 +330,21 @@ Over-Billing Ratio = Over-Billings / Total Revenue
 ### Aggregate Bonding Capacity (Rule of Thumb)
 
 ```
-Aggregate Program = 10 × Net Worth (Equity)
-   Some sureties use 15× for strong contractors, 5× for weaker ones
+Aggregate Program = LESSER of:
+   10–20 × Adjusted Working Capital, and
+   about 10 × Net Worth (Equity)
 
-Single Job Limit = Typically 30%–50% of Aggregate Program
+Single Job Limit ≈ 10 × Adjusted Working Capital (range 10–15×)
+   Older rule of thumb: 30%–50% of the aggregate program
 ```
 
-**Example:** Equity = $5,000,000
-→ Aggregate program ≈ **$50,000,000**
-→ Single job limit ≈ **$15,000,000–$25,000,000**
+These are rules of thumb, not standards; each surety sets its own ([UHY](https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity), [Procore](https://www.procore.com/library/bonding-capacity)). "Adjusted" means the surety has removed items such as old receivables, related-party notes, inventory, prepaids, and unsupported underbillings.
+
+**Example:** Equity = $5,000,000; Adjusted working capital = $3,000,000
+→ Net worth test: 10 × $5,000,000 = $50,000,000
+→ Working capital test at 15×: 15 × $3,000,000 = $45,000,000
+→ Aggregate program ≈ **$45,000,000** (the lesser)
+→ Single job limit ≈ 10 × $3,000,000 = **$30,000,000**
 
 ### Working Capital Impact on Bonding
 
@@ -331,11 +362,13 @@ Bonding companies prefer:
 ### Experience Modification Rate (EMR)
 
 ```
-EMR = Actual Losses / Expected Losses
+EMR ≈ Actual Losses / Expected Losses   (simplified)
   EMR < 1.0 = Better than average → lower premiums
   EMR > 1.0 = Worse than average → higher premiums
   EMR = 1.0 = Industry average
 ```
+
+The rating bureau's real formula weights small (primary) losses more heavily than large ones and usually uses 3 policy years, excluding the most recent. EMR multiplies the manual workers' compensation premium: an EMR of 0.85 cuts it by 15%.
 
 ---
 
@@ -381,7 +414,7 @@ Expected Value = Σ (Probability × Amount) for each possible outcome
 **Example:** Incentive fee: 60% chance of $500K, 40% chance of $0
 → Expected value = (0.60 × $500,000) + (0.40 × $0) = **$300,000**
 
-Include only if "highly probable" a significant reversal won't occur (constraint test).
+Include only to the extent it is **probable** that a significant reversal of cumulative revenue will not occur (the constraint, ASC 606-10-32-11). "Highly probable" is the IFRS 15 wording.
 
 ### Variable Consideration — Most Likely Amount Method
 
@@ -389,9 +422,11 @@ Include only if "highly probable" a significant reversal won't occur (constraint
 Most Likely Amount = The single most probable outcome
 ```
 
-Use when outcomes are binary (all-or-nothing). Example: Liquidated damages of $200K/day — either assessed or not.
+Use when there are only two likely outcomes (all-or-nothing). Example: a $200,000 bonus for finishing by June 30 -- either earned or not. Per-day liquidated damages have a range of outcomes, so expected value often fits better. Pick the method that better predicts the amount and use it consistently for the contract.
 
 ### Contract Modification — Cumulative Catch-Up
+
+Use when the remaining work is **not distinct** from the work already done (typical for construction change orders).
 
 ```
 Step 1: New Transaction Price = Old Price + Modification Amount
@@ -404,7 +439,7 @@ Step 5: Current Period Revenue = New Cumulative Revenue − Prior Cumulative Rev
 ### Costs to Fulfill a Contract (ASC 340-40)
 
 Capitalize if ALL three criteria met:
-1. Costs relate directly to a specific contract
+1. Costs relate directly to a contract or a specific anticipated contract
 2. Costs generate or enhance resources used to satisfy future POs
 3. Costs are expected to be recovered
 
@@ -420,24 +455,37 @@ Capitalize if ALL three criteria met:
 | Heavy equipment (excavators, cranes) | 5 years | 6 years |
 | Office furniture & fixtures | 7 years | 10 years |
 | Land improvements (site work) | 15 years | 20 years |
+| Qualified improvement property (QIP) | 15 years | 20 years |
 | Nonresidential buildings | 39 years | 40 years |
 | Residential rental property | 27.5 years | 30 years |
 
 ### MACRS Double Declining Balance (200% DB)
 
 ```
-Year 1 Rate = (2 / Recovery Period) × Cost (after bonus depreciation if applicable)
-Subsequent years: (2 / Recovery Period) × Remaining Book Value
-Switch to straight-line when SL produces a larger deduction
+Depreciable Basis = Cost − Section 179 − Bonus Depreciation
+Year 1 = (2 / Recovery Period) × Basis × 1/2   (half-year convention)
+Later years = (2 / Recovery Period) × Remaining Basis
+Switch to straight-line when it produces a larger deduction
+
+5-year property, IRS table: 20.00%, 32.00%, 19.20%, 11.52%, 11.52%, 5.76%
+```
+
+The 200% method covers 3-, 5-, 7-, and 10-year property. 15- and 20-year property uses 150% DB, and buildings use straight-line. A mid-quarter convention replaces half-year if more than 40% of the year's additions are placed in service in the last quarter.
+
+```
+Example: $100,000 of 5-year equipment, no Section 179 or bonus
+  Year 1 = 2/5 × $100,000 × 1/2 = $20,000;  Year 2 = 2/5 × $80,000 = $32,000
 ```
 
 ### Section 179 + Bonus Depreciation Ordering
 
 ```
-Step 1: Apply Section 179 (up to annual limit) — get both federal AND state deductions
-Step 2: Apply Bonus Depreciation to remaining cost — federal deduction (state varies)
+Step 1: Apply Section 179 (2026 limit $2,560,000; phase-out starts at $4,090,000)
+Step 2: Apply Bonus Depreciation to remaining cost (100% if acquired after 1/19/2025)
 Step 3: Apply regular MACRS to any amount not covered by 179 or bonus
 ```
+
+States differ on both: many disallow bonus, and some cap Section 179 well below the federal limit. Section 179 cannot create a loss; bonus can.
 
 ### Units of Production Depreciation (Equipment)
 
@@ -453,36 +501,41 @@ Annual Depreciation = Per-Unit Cost × Actual Units Used
 ### UNICAP Simplified Production Method (Section 263A)
 
 ```
-Additional Costs to Capitalize =
-  (Total Indirect Costs ÷ Total Direct Costs) × Direct Costs Allocated to Contracts
+Absorption Ratio = Additional Section 263A Costs Incurred ÷ Section 471 Costs Incurred
+Additional Costs to Capitalize = Absorption Ratio × Section 471 Costs in Ending Inventory
 ```
 
-Small contractors (≤$29M average gross receipts) are EXEMPT from UNICAP.
+This is for inventory and property produced for sale. Long-term contracts on PCM allocate indirect costs under Section 460(c) instead.
+
+Small contractors (average gross receipts ≤ $32M for 2026) are EXEMPT from UNICAP.
 
 ### Excess Business Loss Limitation (Section 461(l))
 
 ```
 Excess Business Loss = Business Losses − (Business Income + Threshold Amount)
-Threshold (2024): $305,000 single / $610,000 MFJ
-Excess is treated as NOL carryforward, not currently deductible
+Threshold (2026): $256,000 single / $512,000 MFJ   (2025: $313,000 / $626,000)
+Excess becomes an NOL carryforward, not currently deductible
 ```
 
 ### Self-Employment Tax
 
 ```
-SE Tax = 92.35% × Net SE Income × 15.3% (up to SS wage base)
-                                    + 2.9% (Medicare on amount above SS wage base)
-                                    + 0.9% (Additional Medicare if over $200K/$250K MFJ)
+Base = 92.35% × Net SE Income
+SE Tax = 12.4% × Base, up to the Social Security wage base ($184,500 for 2026; $192,300 for 2027),
+             less any wages already subject to Social Security tax
+       + 2.9% × all of Base (Medicare)
+       + 0.9% × Base above $200K single / $250K MFJ (Additional Medicare; wages count toward it)
 ```
 
 ### Installment Sale — Gross Profit Percentage
 
 ```
-Gross Profit % = (Selling Price − Adjusted Basis) / Selling Price
-Taxable Gain Each Year = Payment Received × Gross Profit %
+Gross Profit % = (Selling Price − Adjusted Basis − Selling Expenses) / Contract Price
+   Contract Price = Selling Price − debt the buyer assumes (up to basis)
+Taxable Gain Each Year = Principal Received × Gross Profit %
 ```
 
-Used when selling a construction company via installment sale.
+Used when selling a construction company via installment sale. Depreciation recapture is taxed in the **year of sale** even if no cash is received, and inventory and receivables do not qualify. Interest is taxed separately.
 
 ---
 
@@ -511,7 +564,8 @@ Book-to-Burn = New Contracts Booked / Revenue Recognized (in same period)
 ### Borrowing Base Calculation
 
 ```
-Borrowing Base = (% × Eligible Receivables) − Over-Billings − Outstanding Draws
+Borrowing Base = (% × Eligible Receivables) − Over-Billings (if the lender requires it)
+Available to Borrow = Borrowing Base − Outstanding Draws
   Typical %: 75-80% of receivables under 90 days
   Eligible excludes: retention, related party receivables, foreign receivables
 ```
@@ -526,7 +580,7 @@ Borrowing Base = (% × Eligible Receivables) − Over-Billings − Outstanding D
 | Earned Revenue | % Complete × Contract Price |
 | Over-Billing | Billings − Earned Revenue (when positive) |
 | Under-Billing | Earned Revenue − Billings (when positive) |
-| Loss Provision | Total Estimated Costs − Contract Price |
+| Loss Provision | (Total Estimated Costs − Contract Price) − Loss Already Recognized |
 | CPI | EV / AC |
 | SPI | EV / PV |
 | EAC | BAC / CPI |
@@ -535,19 +589,21 @@ Borrowing Base = (% × Eligible Receivables) − Over-Billings − Outstanding D
 | Margin | Profit / Revenue |
 | Current Ratio | Current Assets / Current Liabilities |
 | Working Capital | Current Assets − Current Liabilities |
-| Bonding Capacity | ~10× Net Worth |
+| Bonding Capacity | Lesser of 10–20× Adjusted Working Capital and ~10× Net Worth |
 | QBI Deduction | 20% × QBI (subject to W-2/UBIA limit) |
-| EMR | Actual Losses / Expected Losses |
+| EMR | Actual Losses / Expected Losses (simplified) |
 | Variable Consideration (EV) | Σ (Probability × Amount) |
 | Cumulative Catch-Up | New % × New Price − Prior Revenue |
-| MACRS Year 1 (200% DB) | (2 / Life) × Cost |
+| MACRS Year 1 (200% DB, half-year) | (2 / Life) × Basis × 1/2 |
 | Borrowing Base | (% × Eligible AR) − Over-Billings |
 | Cash Conversion Cycle | Days WIP + Days AR − Days AP |
 | Book-to-Burn | New Contracts / Revenue Recognized |
-| SE Tax | 92.35% × Net SE Income × 15.3% |
-| Installment GP % | (Sell Price − Basis) / Sell Price |
+| SE Tax | 92.35% × Net SE Income × 15.3% (12.4% part stops at the wage base) |
+| Installment GP % | (Sell Price − Basis) / Contract Price |
 | Excess Business Loss | Bus. Loss − (Bus. Income + Threshold) |
 
 ---
 
-*Memorize these formulas. The exam WILL test them. Focus on WIP calculations, EVM, and tax formulas — these have the most numerical questions.*
+*Focus first on WIP, revenue recognition, and EVM. Accounting and Reporting plus Income Recognition make up 44% of the exam; Taxes are 6%.*
+
+*Last Updated: December 2026*

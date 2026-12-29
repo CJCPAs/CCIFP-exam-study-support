@@ -1,6 +1,8 @@
-# Domain 4: Taxation (~15% of Exam)
+# Domain 4: Taxation
 
-> **Bottom line up front:** Taxation for construction contractors is unlike any other industry. The combination of long-term contract methods, look-back interest, multi-state nexus, and entity selection creates a web of interrelated rules that the CCIFP exam tests thoroughly. Master the decision trees and calculations in this guide, and this domain becomes 15% of easy points.
+> **Bottom line up front:** Taxation for construction contractors is unlike any other industry. The combination of long-term contract methods, look-back interest, multi-state nexus, and entity selection creates a web of interrelated rules that the CCIFP exam tests thoroughly. Official exam weight: **Taxes is 6%, about 12 of 200 questions** ([exam content](https://ccifp.cfma.org/examcontent)). Learn the decision tree and the core calculations here, then put more time into accounting, revenue recognition, budgeting, and risk. ("Domain 4" is this repo's module number, not an official domain number.)
+
+> **Which year?** Figures here are for **tax year 2026** unless labeled, per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). The exam can lag the law. If a question gives a year or a threshold, use what it gives. Older study material may show $25M or $29M receipts limits, bonus depreciation at 60%, or a QBI sunset; all are out of date for 2026.
 
 ---
 
@@ -44,7 +46,7 @@ Current Year Income = Cumulative Income - Income Recognized in Prior Years
 
 **Key rules:**
 - Costs are compared to total *estimated* costs (the cost-to-cost method)
-- "Costs incurred" includes only costs that reflect work performed (not materials purchased but not yet installed)
+- "Costs incurred" follows the tax cost-allocation rules. Direct materials count once they are **dedicated to the contract**, even if not yet installed ([Reg. §1.460-5(b)(2)](https://www.law.cornell.edu/cfr/text/26/1.460-5)). This can differ from GAAP
 - Income is reported regardless of whether cash has been received
 - This is the **required** method for "large" contractors (see threshold below)
 
@@ -55,11 +57,11 @@ Current Year Income = Cumulative Income - Income Recognized in Prior Years
 Under CCM, **all income and expenses** are deferred until the contract is complete.
 
 **Key rules:**
-- "Complete" means when final acceptance occurs or when 95% of total costs have been incurred (the "95% test" per IRS guidance)
+- "Complete" means the **earlier** of (1) final completion and acceptance, or (2) the customer using the property for its intended purpose **once at least 95%** of the allocable costs have been incurred ([Reg. §1.460-1(c)(3)](https://www.law.cornell.edu/cfr/text/26/1.460-1)). Reaching 95% of cost without customer use is not completion
 - All direct and allocable indirect costs are accumulated and deducted in the year of completion
 - This method provides **maximum tax deferral** -- no income until the job is done
 
-**Why This Matters:** CCM is the holy grail of tax planning for eligible contractors. A contractor with a 3-year project pays zero tax on that project's income until year 3. This is a massive cash flow advantage.
+**Why This Matters:** CCM is the holy grail of tax planning for eligible contractors. A contractor with a 3-year project generally pays no regular tax on that project's income until year 3. This is a large cash flow advantage, though individual owners may still face AMT (Section 7).
 
 > **Exam Alert:** CCM for tax is NOT the same as the old completed-contract method under GAAP. For financial reporting, ASC 606 governs revenue recognition (over time or at a point in time). For tax, CCM may still be available to exempt contractors. The exam loves to test this distinction.
 
@@ -68,6 +70,7 @@ Under CCM, **all income and expenses** are deferred until the contract is comple
 The 10% method is a **simplified cost deferral election** available to contractors using PCM. Under this method:
 
 - No income is recognized until at least **10% of total estimated contract costs** have been incurred
+- It applies only to contracts on PCM, and once elected it covers all such contracts entered into in that year and later
 - Once the 10% threshold is crossed, regular PCM applies retroactively to all costs incurred
 - This prevents reporting income on a contract that is barely started (e.g., only mobilization costs incurred)
 
@@ -77,7 +80,13 @@ The 10% method is a **simplified cost deferral election** available to contracto
 
 #### The "Large Contractor" Threshold
 
-A contractor is considered "large" (and **required** to use PCM) if its **average annual gross receipts for the 3 prior tax years exceed $29 million** (2024 threshold, adjusted annually for inflation).
+A contractor is considered "large" (and **required** to use PCM) if its **average annual gross receipts for the 3 prior tax years exceed $32 million** (tax year 2026 threshold; adjusted annually for inflation). The test is applied for the year each contract is **entered into**. The current year is not part of the average, related entities may have to be combined, and an average exactly equal to the threshold passes.
+
+| Tax year contract is entered into | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|
+| §448(c) threshold | $29M | $30M | $31M | **$32M** | $33M |
+
+*Sources: [Rev. Proc. 2024-40](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027).*
 
 **The 3-year average test:**
 
@@ -87,18 +96,19 @@ Average = (Year 1 Gross Receipts + Year 2 Gross Receipts + Year 3 Gross Receipts
 
 | Average Annual Gross Receipts | Required Method | Alternatives Available |
 |-------------------------------|----------------|----------------------|
-| **Over $29M** (2024) | PCM required | 10% method election only |
-| **$29M or under** (2024) | Exempt -- choose | CCM, PCM, or cash method |
+| **Over $32M** (2026) | PCM required (unless a home or residential construction exception applies) | 10% method election |
+| **$32M or under** (2026), and contract expected to finish within 2 years | Exempt -- choose | CCM, PCM, cash, or accrual |
+| **$32M or under** (2026), but contract expected to take **more than 2 years** | PCM required for that contract (unless a home or residential exception applies) | 10% method election |
 
-> **Exam Alert:** The $29M threshold was $25M when TCJA was enacted in 2017. It is adjusted for inflation annually. The exam may reference $25M (the statutory amount) or the current inflation-adjusted figure. Know both numbers.
+> **Exam Alert:** The threshold was $25M when TCJA was enacted in 2017 and is $32M for 2026. It is adjusted for inflation annually. The exam may reference $25M (the statutory amount) or the current inflation-adjusted figure. Know both numbers.
 
 #### Small Contractor Exemption
 
-Contractors with average annual gross receipts of **$29M or less** (the small contractor exemption) may use:
+The exemption has **two** requirements: (1) average annual gross receipts of **$32M or less** (2026), AND (2) at signing, the contractor expects the contract to be completed **within 2 years** of its start (3 years for residential construction contracts under the 2025 law). Qualifying contracts may use:
 
 - **CCM** (maximum deferral)
 - **PCM** (if they choose)
-- **Cash method** of accounting (yes, even an accrual-basis contractor can elect cash for certain contracts)
+- **Cash or accrual method** (switching methods requires following the Form 3115 rules in Section 9)
 - Exempt from UNICAP (Uniform Capitalization) rules for construction contracts
 - Exempt from mandatory PCM
 
@@ -106,19 +116,21 @@ This is one of the most valuable tax benefits available to mid-size contractors.
 
 #### Home Construction Contract Exception
 
-A **home construction contract** is a contract where 80% or more of estimated total costs are for the construction of:
-- 1-4 unit residential buildings
-- Improvements to land where such buildings will be located
+A **home construction contract** is a contract where 80% or more of estimated total costs are for:
+- Dwelling units in buildings with **4 or fewer** units
+- Improvements to real property directly related to those units and located on their site
 
 Home construction contracts may use CCM **regardless of the contractor's size**. Even a $500M revenue homebuilder can use CCM on qualifying contracts.
 
 #### Residential Construction Exception
 
-For **residential construction contracts** (buildings with 4+ dwelling units, like apartment complexes), contractors who exceed the $29M threshold may use the **70/30 method**:
-- 70% of the contract is reported under PCM
-- 30% of the contract is reported under CCM
+**Current rule (new):** For contracts entered into in tax years beginning after July 4, 2025 (**2026 and later** for calendar-year contractors), a **residential construction contract** is exempt from PCM **regardless of the contractor's size**. These contracts meet the same 80% cost test, but the building can have **more than 4 units** (apartments, condominiums). Large contractors can use CCM on them, though UNICAP (Section 263A) still applies unless the small-business test is met. [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) provides automatic consent to switch, on a cut-off basis.
 
-This is a partial deferral compromise for large residential builders.
+**Older contracts:** For residential contracts entered into before that change (buildings with more than 4 units), large contractors could use the **70/30 method**:
+- 70% of the contract is reported under PCM
+- 30% of the contract is reported under the contractor's exempt method, such as CCM
+
+The 70/30 method is repealed for new contracts, but it still matters for contracts already under way and may still appear in study material.
 
 ### Decision Tree: Which Tax Method Applies?
 
@@ -127,18 +139,24 @@ START: Is this a long-term contract (spans 2+ tax years)?
   |
   NO --> Regular accounting method applies (no special rules)
   |
-  YES --> Is it a home construction contract (80%+ costs for 1-4 unit residential)?
+  YES --> Is it a home construction contract (80%+ of costs for
+          dwelling units in buildings with 4 or fewer units)?
            |
            YES --> CCM available regardless of size
            |
-           NO --> Does contractor pass the small contractor exemption
-                  (3-year average gross receipts <= $29M)?
+           NO --> Is it a residential construction contract (same 80% test,
+                  more than 4 units)?
                   |
-                  YES --> Choose: CCM, PCM, cash method (exempt from PCM)
+                  YES --> Entered into in a tax year beginning after 7/4/2025:
+                  |         CCM available regardless of size
+                  |       Entered into earlier, large contractor:
+                  |         70/30 method available (70% PCM / 30% CCM)
                   |
-                  NO --> Is it a residential construction contract (4+ dwelling units)?
+                  NO --> Does the contractor pass BOTH small contractor tests?
+                         - 3-year average gross receipts <= $32M (2026), and
+                         - completion expected within 2 years
                          |
-                         YES --> 70/30 method available (70% PCM / 30% CCM)
+                         YES --> Choose: CCM, PCM, cash, accrual (exempt from PCM)
                          |
                          NO --> PCM required (may elect 10% method)
 ```
@@ -150,11 +168,11 @@ START: Is this a long-term contract (spans 2+ tax years)?
 | **Governing authority** | IRC Section 460 | FASB ASC 606 |
 | **Method name** | Percentage-of-completion | Revenue recognized "over time" |
 | **Progress measure** | Cost-to-cost only | Cost-to-cost, output methods, or other measures |
-| **Completion definition** | 95% of costs incurred | Substantial completion per contract terms |
+| **Completion definition** | Customer use plus 95% of costs, or final acceptance if earlier | Based on transfer of control, not a fixed test |
 | **Look-back interest** | Required on PCM contracts | Not applicable |
 | **CCM alternative** | Available for exempt contractors | Not available (ASC 606 eliminated it) |
 | **10% deferral** | Elective for PCM contracts | No equivalent |
-| **Materials** | Excluded unless installed | Depends on facts (may be excluded) |
+| **Materials** | Included once dedicated to the contract, even if uninstalled | Depends on control and facts (may be excluded) |
 
 > **Exam Alert:** The exam frequently tests whether you can distinguish tax accounting from financial reporting. Remember: ASC 606 eliminated the completed-contract method for GAAP, but CCM is still alive and well for tax purposes for qualifying contractors.
 
@@ -168,7 +186,7 @@ The look-back provision is a mechanism to **reconcile the difference between est
 
 **The core idea:** During a multi-year contract, you report income based on *estimated* total costs and profit. When the contract is complete, you know the *actual* numbers. If the estimates were wrong, you either overpaid or underpaid tax in earlier years. The look-back interest calculation charges (or credits) interest to account for the timing difference.
 
-**Why This Matters:** Look-back interest is one of the most unique and tested concepts in construction taxation. No other industry has anything like it. The exam expects you to understand the mechanics and be able to work through a basic calculation.
+**Why This Matters:** Look-back interest is one of the more unusual concepts in construction taxation. It applies to long-term contracts on PCM (including some manufacturing contracts), so few people outside construction see it. The exam expects you to understand the mechanics and be able to work through a basic calculation.
 
 ### When Does Look-Back Apply?
 
@@ -188,7 +206,7 @@ The look-back computation involves recomputing tax for each prior year of the co
 - If hypothetical > actual: You **underpaid** --> you owe look-back interest to the IRS
 - If hypothetical < actual: You **overpaid** --> the IRS owes you look-back interest
 
-**Step 4:** Apply IRS interest rates (the federal underpayment/overpayment rate, compounded daily) to each year's difference from the original due date to the filing date of the look-back return.
+**Step 4:** Apply the federal **overpayment** rate (one rate in both directions, compounded daily; [Form 8697 instructions](https://www.irs.gov/instructions/i8697)) to each year's difference from the original due date to the filing date of the look-back return.
 
 ### Worked Example
 
@@ -219,7 +237,7 @@ The look-back computation involves recomputing tax for each prior year of the co
 
 **Result:** Baxter overpaid $116,667 in Year 1 taxes because cost overruns reduced profitability. The IRS owes Baxter look-back interest on $116,667, calculated from the Year 1 filing due date to the Year 2 filing due date.
 
-If the IRS interest rate is approximately 7%, and the interest period is roughly 1 year:
+If the applicable IRS overpayment rate is 7% (an assumption; rates change quarterly), and the interest period is roughly 1 year:
 
 ```
 Look-back interest receivable (approximate) = $116,667 x 7% = ~$8,167
@@ -231,9 +249,9 @@ Look-back interest receivable (approximate) = $116,667 x 7% = ~$8,167
 
 A contractor is **exempt from the look-back computation** if the contract meets BOTH conditions:
 
-1. The contract is completed within **2 years** of the start date
+1. The contract is completed within **2 years** of the start date (the December 2025 Form 8697 instructions say 3 years for contracts entered into in tax years beginning after July 4, 2025)
 2. The **gross contract price does not exceed the lesser of**:
-   - $1,000,000, OR
+   - $1,000,000 (fixed by statute, not indexed), OR
    - 1% of the contractor's average annual gross receipts for the 3 preceding tax years
 
 This exemption spares small, short-duration contracts from the administrative burden of look-back calculations.
@@ -242,10 +260,10 @@ This exemption spares small, short-duration contracts from the administrative bu
 
 The look-back computation is reported on **IRS Form 8697** ("Interest Computation Under the Look-Back Method for Completed Long-Term Contracts"). Key points:
 
-- Filed with the tax return for the year the contract is completed
+- If interest is owed, it is attached to the tax return for the year the contract is completed; if a refund is due, it has been filed separately (check the current instructions)
 - Reports each recomputed year separately
 - Net interest is either paid to or received from the IRS
-- Pass-through entities (partnerships, S-Corps) may compute look-back at the entity level or pass it through to owners
+- For **closely held** pass-through entities, look-back applies at the **owner** level. Other pass-through entities compute it at the entity level using the simplified marginal impact method
 
 ---
 
@@ -279,7 +297,7 @@ Construction companies have unique characteristics that make entity selection mo
 - **Double taxation** -- corporate tax + dividend tax on distributions (combined rate can reach ~39.8%)
 - **No loss pass-through** -- operating losses stay trapped in the corporation
 - **Accumulated earnings tax** -- penalty tax if retaining earnings beyond reasonable business needs (currently 20%)
-- **Personal holding company risk** -- if passive income exceeds 60% of adjusted ordinary gross income
+- **Personal holding company risk** -- if passive-type income is at least 60% of adjusted ordinary gross income and five or fewer individuals own more than half the stock
 
 #### S-Corporation
 
@@ -325,7 +343,7 @@ Similar to LLC taxation, but with different liability exposure:
 
 - **General partners** have unlimited personal liability
 - **Limited partners** have liability limited to their investment but may be restricted from management
-- **Limited partners** are generally exempt from SE tax on their distributive share (a key distinction from LLC managing members)
+- **Limited partners** are generally exempt from SE tax on their distributive share, other than guaranteed payments for services (a key distinction from LLC managing members). Courts disagree on who counts as a "limited partner" when the partner works in the business: the Fifth Circuit ([*Sirius Solutions*, January 2026](https://law.justia.com/cases/federal/appellate-courts/ca5/24-60240/24-60240-2026-01-16.html)) looks to state-law limited liability, while the Tax Court and Second Circuit (*Soroban*) look to what the partner actually does
 - Special allocations and guaranteed payments operate the same as LLCs
 - Largely replaced by LLCs in modern practice, but still tested on the exam
 
@@ -368,29 +386,33 @@ Similar to LLC taxation, but with different liability exposure:
 
 ## 4. TCJA Impacts on Construction
 
-The Tax Cuts and Jobs Act of 2017 (TCJA) made sweeping changes that significantly affect construction contractors. The exam tests all of these.
+The Tax Cuts and Jobs Act of 2017 (TCJA) made sweeping changes that significantly affect construction contractors. The 2025 tax law ([P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf), often called OBBBA) then made many of them permanent and changed others. This section shows current law.
 
 ### 4A. Section 199A -- Qualified Business Income (QBI) Deduction
 
 #### How It Works
 
-Pass-through business owners (S-Corp shareholders, partners, LLC members, sole proprietors) may deduct up to **20% of their qualified business income** from their taxable income.
+Pass-through business owners (S-Corp shareholders, partners, LLC members, sole proprietors) may deduct up to **20% of their qualified business income** from their taxable income. The deduction was due to expire after 2025; it is now **permanent at 20%**.
 
 **Basic formula:**
 
 ```
-QBI Deduction = 20% x Qualified Business Income
+QBI Deduction = the LESSER of:
+  20% x Qualified Business Income (after any W-2/UBIA limit below), or
+  20% x (Taxable Income before this deduction - Net Capital Gain)
 ```
+
+The second line is the **overall taxable income limit**. It applies at every income level and is easy to forget. For 2026 there is also a minimum deduction of $400 for owners who are active in the business and have at least $1,000 of QBI from it.
 
 **But subject to limitations based on taxable income:**
 
-| Taxable Income (2024, MFJ) | Limitation |
+| Taxable Income (2026, MFJ) | W-2 wage/UBIA limitation |
 |---------------------------|------------|
-| **$383,900 or less** | Full 20% deduction, no limitations |
-| **$383,900 - $483,900** | Phase-in of W-2 wage/UBIA limitation |
-| **Over $483,900** | Full W-2 wage/UBIA limitation applies |
+| **$403,500 or less** | Does not apply |
+| **$403,500 - $553,500** | Phases in |
+| **Over $553,500** | Applies in full |
 
-*(Single filers: $191,950 / $241,950 thresholds)*
+*(Single filers, 2026: $201,750 / $276,750. For 2027 the starting points are $416,600 MFJ / $208,300 single.)*
 
 #### W-2 Wage and UBIA Limitations
 
@@ -409,7 +431,7 @@ For taxpayers above the threshold, the QBI deduction is limited to the **greater
 
 **Construction is generally NOT an SSTB.** This is a significant advantage. Construction contractors can claim the full QBI deduction even at high income levels, subject only to the W-2/UBIA limitations.
 
-> **Exam Alert:** The exam may try to trick you into classifying construction as an SSTB. It is not. Engineering and architecture firms that are separate from the construction company could be SSTBs, but the construction activity itself is not.
+> **Exam Alert:** The exam may try to trick you into classifying construction as an SSTB. It is not. **Architecture and engineering are not SSTBs either**; the statute specifically leaves them out. A separate consulting, legal, or accounting business owned by the contractor could be one.
 
 #### Worked Example: QBI Deduction
 
@@ -419,7 +441,7 @@ For taxpayers above the threshold, the QBI deduction is limited to the **greater
 - QBI from the LLC: $800,000
 - W-2 wages paid by LLC: $1,200,000
 - UBIA of qualified property: $3,000,000
-- Maria's total taxable income: $600,000 (above full phase-in threshold)
+- Maria's taxable income before the QBI deduction: $1,000,000, with no net capital gain (above the 2026 full phase-in threshold)
 
 **Calculation:**
 
@@ -430,22 +452,31 @@ Step 2 -- W-2/UBIA limitation (greater of):
 - Option B: (25% x $1,200,000) + (2.5% x $3,000,000) = $300,000 + $75,000 = **$375,000**
 - Greater of A and B = **$600,000**
 
-Step 3 -- QBI deduction = lesser of Step 1 and Step 2 = **$160,000**
+Step 3 -- Lesser of Step 1 and Step 2 = **$160,000**
 
-Maria deducts $160,000 from her taxable income. At a 37% marginal rate, this saves approximately $59,200 in federal tax.
+Step 4 -- Overall limit: 20% x $1,000,000 taxable income = **$200,000**. This is more than $160,000, so it does not reduce the deduction.
+
+QBI deduction = **$160,000**
+
+Maria deducts $160,000 from her taxable income. At a 37% marginal rate, this saves about $59,200 in federal tax.
+
+**What if** her taxable income were only $600,000? Then the overall limit would be 20% x $600,000 = $120,000, and she could deduct only $120,000.
 
 ### 4B. Bonus Depreciation
 
-TCJA provided **100% first-year bonus depreciation** for qualifying assets, which is now phasing down:
+TCJA provided **100% first-year bonus depreciation**, then phased it down. The 2025 law **permanently restored 100%** for property **acquired after January 19, 2025**. What counts is the **acquisition date** (generally the date of the binding written contract), not just the date placed in service ([Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf)).
 
-| Tax Year | Bonus Depreciation Rate |
-|----------|------------------------|
-| 2017-2022 | 100% |
-| 2023 | 80% |
-| 2024 | 60% |
-| 2025 | 40% |
-| 2026 | 20% |
-| 2027+ | 0% (unless Congress extends) |
+| When acquired | Placed in service | Bonus rate |
+|----------|------------------------|---|
+| **After January 19, 2025** | Any later date | **100%** |
+| Before January 20, 2025 | September 28, 2017 - 2022 | 100% |
+| Before January 20, 2025 | 2023 | 80% |
+| Before January 20, 2025 | 2024 | 60% |
+| Before January 20, 2025 | 2025 | 40% |
+| Before January 20, 2025 | 2026 | 20% |
+| Before January 20, 2025 | 2027+ | 0% |
+
+*(Certain long-production-period property and aircraft follow a schedule one year later. Many states do not follow federal bonus depreciation.)*
 
 #### Application to Construction Equipment
 
@@ -467,16 +498,19 @@ Bonus depreciation applies to:
 | Tax Year | Section 179 Limit | Phase-out Threshold |
 |----------|-------------------|-------------------|
 | 2024 | $1,220,000 | Begins at $3,050,000 |
+| 2025 | $2,500,000 | Begins at $4,000,000 |
+| **2026** | **$2,560,000** | **Begins at $4,090,000** |
+| 2027 | $2,640,000 | Begins at $4,230,000 |
 
 **Key differences from bonus depreciation:**
 - Section 179 has a dollar cap; bonus depreciation does not
-- Section 179 cannot create or increase a net operating loss; bonus depreciation can
+- Section 179 is limited to taxable business income, so it cannot create a loss (the excess carries forward); bonus depreciation can create a loss
 - Section 179 is elected per asset; bonus depreciation is all-or-nothing per class
 - Both can apply to the same asset (Section 179 first, then bonus on remainder)
 
-**Strategy for contractors:** Use Section 179 first (up to the limit), then bonus depreciation absorbs the rest. This maximizes first-year deductions.
+**Strategy for contractors:** With 100% bonus back, many purchases are fully deducted without Section 179. Section 179 still matters for property that gets less than 100% bonus (such as equipment under a contract signed before January 20, 2025), for states that allow 179 but not bonus, for certain nonresidential roofs, HVAC, fire, and security systems, and when an owner wants to choose asset by asset. When both apply, take Section 179 first, then bonus on the rest.
 
-> **Exam Alert:** Know the phase-down schedule for bonus depreciation. The exam may present a scenario in 2025 (40%) or 2026 (20%) and expect you to apply the correct rate.
+> **Exam Alert:** Check the **acquisition date** first. Equipment acquired after January 19, 2025 gets 100%. The phase-down percentages (80/60/40/20) apply only to property acquired before then. Older practice questions may still use the phase-down as if it applied to everything.
 
 ### 4C. Interest Limitation -- Section 163(j)
 
@@ -488,13 +522,13 @@ Business interest expense is limited to:
 Business Interest Income + 30% of Adjusted Taxable Income (ATI)
 ```
 
-**Adjusted Taxable Income (ATI):** Roughly equivalent to EBITDA through 2021, then EBIT starting 2022 (depreciation and amortization are no longer added back).
+**Adjusted Taxable Income (ATI):** Roughly tax-basis **EBITDA** for tax years beginning after December 31, 2024: depreciation, amortization, and depletion are added back ([IRS Q&A](https://www.irs.gov/newsroom/questions-and-answers-about-the-limitation-on-the-deduction-for-business-interest-expense)). ATI was closer to EBIT only for 2022-2024. (Floor plan financing interest is also deductible outside the 30% cap.)
 
 #### Small Business Exception
 
-Businesses with **average annual gross receipts of $29M or less** (2024, 3-year average) are **exempt** from the Section 163(j) limitation.
+Businesses with **average annual gross receipts of $32M or less** (2026, prior 3-year average) are **exempt** from the Section 163(j) limitation.
 
-> **Exam Alert:** Notice this is the SAME $29M threshold as the small contractor exemption for PCM. The exam loves to connect these -- a contractor under the threshold gets BOTH benefits.
+> **Exam Alert:** Notice this is the SAME Section 448(c) threshold ($32M for 2026) as the small contractor exemption for PCM. The exam loves to connect these -- a contractor under the threshold gets BOTH benefits.
 
 #### Impact on Leveraged Contractors
 
@@ -505,24 +539,24 @@ Large contractors that finance equipment or projects with significant debt may f
 A construction contractor may elect to be treated as a **real property trade or business** under Section 163(j). This election:
 
 - **Exempts** the business from the 30% ATI limitation on interest
-- **Requires** using the Alternative Depreciation System (ADS) for real property (longer recovery periods, no bonus depreciation on real property)
-- Is **irrevocable** once made
+- **Requires** using the Alternative Depreciation System (ADS) for real property (longer recovery periods, and no bonus depreciation on qualified improvement property)
+- Is generally **irrevocable** once made (a special IRS window to withdraw 2022-2024 elections closed October 15, 2026)
 
 **When this makes sense:** When interest expense is large and the contractor has minimal real property to depreciate (so the ADS trade-off is small).
 
 ### 4D. Small Contractor Exemption Enhancement
 
-TCJA raised the small contractor exemption threshold from **$10M to $25M** (now inflation-adjusted to approximately **$29M for 2024**). This was a massive expansion that exempted many mid-size contractors from:
+TCJA raised the small contractor exemption threshold from **$10M to $25M** (inflation-adjusted to **$32M for 2026**). This was a massive expansion that exempted many mid-size contractors from:
 
-| Requirement | Exempt If Under $29M |
+| Requirement | Exempt If At or Under $32M (2026) |
 |------------|---------------------|
-| Mandatory PCM | Yes -- can use CCM |
+| Mandatory PCM | Yes -- can use CCM on contracts expected to finish within 2 years |
 | UNICAP (Section 263A) | Yes -- no cost capitalization required |
 | Inventory accounting | Yes -- can treat as non-incidental materials and supplies |
 | Section 163(j) interest limitation | Yes |
-| Certain accounting method requirements | Yes |
+| Limits on using the overall cash method (Section 448) | Yes |
 
-**Why This Matters:** Before TCJA, the threshold was $10M. A contractor with $20M in revenue was forced to use PCM. After TCJA, that same contractor can use CCM, creating massive tax deferral opportunities. This single change saved the construction industry billions in accelerated tax payments.
+**Why This Matters:** Before TCJA, the threshold was $10M. A contractor with $20M in revenue was forced to use PCM. After TCJA, that same contractor can use CCM, creating significant tax deferral opportunities.
 
 ---
 
@@ -555,6 +589,7 @@ Many contractors do not realize that construction activities can qualify for the
 - Market research or customer surveys
 - Quality control testing (unless part of experimentation)
 - Activities after technical uncertainty is resolved
+- **Funded research:** Work where the customer pays regardless of success, or where the contractor keeps no substantial rights in the results. This is the main barrier for contractors on cost-plus and T&M work; fixed-price contracts are more likely to put the research risk on the contractor
 
 ### Calculating the Credit
 
@@ -572,6 +607,8 @@ Credit = 14% x (Current Year QREs - 50% of Average QREs for 3 Prior Years)
 ```
 
 Where **QREs** = Qualified Research Expenses (wages for research activities, supplies, contract research costs)
+
+**Interaction with deductions:** For tax years beginning after December 31, 2024, domestic research costs are again deductible as incurred (Section 174A). If you claim the credit, you must reduce that deduction by the credit or elect a reduced credit on a timely filed original return (Section 280C(c)).
 
 ### Documentation Requirements
 
@@ -600,7 +637,7 @@ The IRS requires **contemporaneous documentation**:
 
 #### Economic Nexus (Post-Wayfair)
 - Exceeding revenue thresholds from customers in the state (typically $100K-$500K)
-- Exceeding transaction count thresholds (typically 200+ transactions)
+- Exceeding transaction count thresholds (200 transactions in some states; a number of states have dropped this test)
 - Note: *South Dakota v. Wayfair* (2018) originally applied to sales tax, but many states have extended economic nexus concepts to income tax
 
 **Why This Matters:** A contractor that sends a crew to another state for a 2-week project may have created nexus in that state, triggering filing obligations, withholding requirements, and potential income tax liability.
@@ -624,6 +661,7 @@ Multi-state contractors face withholding obligations:
 
 - **Employee withholding:** Must withhold income tax for the state where the employee works, not where they live (some states have reciprocity agreements)
 - **Nonresident withholding:** Some states require withholding on payments to nonresident subcontractors or pass-through entity owners
+- **Form 1099-NEC/MISC:** The reporting threshold rose from $600 to **$2,000 for payments made in 2026** and is **$2,100 for 2027** ([IRS Pub. 15](https://www.irs.gov/publications/p15)). Some states keep lower thresholds. Still collect a W-9 before the first payment to any subcontractor
 - **Per diem and travel:** Generally not subject to withholding, but misclassification is an audit risk
 
 ### Sales and Use Tax on Construction Materials
@@ -633,7 +671,7 @@ Construction materials are subject to sales/use tax, but the rules vary dramatic
 | State Approach | How It Works | Examples |
 |---------------|-------------|---------|
 | **Tax on materials at purchase** | Contractor pays sales tax when buying materials; no tax on the construction contract | Most common approach |
-| **Tax on the contract** | No tax on material purchases; sales tax applies to the total contract price | Some states (e.g., HI, NM) |
+| **Tax on the contract** | Tax applies to the contractor's receipts from the contract; materials that become part of the project may be bought at a reduced rate or without tax if the state's rules and paperwork are met | Some states (e.g., HI general excise tax and NM gross receipts tax, which are taxes on the business's receipts rather than true sales taxes) |
 | **Hybrid** | Tax on materials only; installation labor exempt | Varies |
 | **Exemptions** | Government projects, certain infrastructure, affordable housing | Common |
 
@@ -670,9 +708,10 @@ Partners and S-Corp shareholders who own construction businesses may be affected
 #### Construction-Specific AMT Adjustments
 
 **Timing difference -- CCM vs. PCM:**
-- If a contractor uses **CCM for regular tax** (available to small contractors), they must use **PCM for AMT purposes**
+- If a contractor uses **CCM for regular tax** under the small contractor exemption, its individual owners must use **PCM for AMT purposes** (Section 56(a)(3))
+- **Exception:** home construction contracts, and residential construction contracts entered into in tax years beginning after July 4, 2025, may stay on CCM for AMT too
 - This creates a timing difference: income that is deferred under CCM for regular tax must be recognized under PCM for AMT
-- This is one of the most significant AMT preference items for construction contractors
+- This is one of the most significant AMT adjustments for construction contractors
 
 **Example:**
 - A contractor defers $500,000 of income under CCM for regular tax
@@ -680,19 +719,22 @@ Partners and S-Corp shareholders who own construction businesses may be affected
 - This additional $500,000 of AMT income could trigger AMT liability
 
 **Other AMT adjustments affecting contractor owners:**
-- Depreciation differences (AMT uses ADS for certain property)
-- State and local tax deduction limitations
+- Depreciation differences on property that did not take bonus depreciation
+- State and local taxes deducted for regular tax (added back for AMT)
 - Incentive stock options (if the contractor offers them)
 - Tax-exempt interest from private activity bonds
 
 #### TCJA Changes to Individual AMT
 
-TCJA significantly reduced the impact of AMT for individuals:
-- **Increased AMT exemption amounts** ($85,700 single / $133,300 MFJ for 2024)
-- **Raised phase-out thresholds** ($609,350 single / $1,218,700 MFJ for 2024)
-- **Eliminated AMT for C-Corporations** (but see CAMT below)
+TCJA significantly reduced the impact of AMT for individuals and **eliminated the old AMT for C-Corporations** (but see CAMT below). The 2025 law kept the higher exemptions but tightened the phase-out starting in 2026:
 
-**Result:** Far fewer individual taxpayers are subject to AMT post-TCJA, but high-income contractor owners using CCM may still be affected.
+| | 2025 | 2026 | 2027 |
+|---|---|---|---|
+| Exemption (single / MFJ) | $88,100 / $137,000 | **$90,100 / $140,200** | $93,000 / $144,700 |
+| Phase-out starts (single / MFJ) | $626,350 / $1,252,700 | **$500,000 / $1,000,000** | $515,950 / $1,031,900 |
+| Phase-out rate | 25% | **50%** | 50% |
+
+**Result:** Most individuals still avoid AMT, but from 2026 the exemption disappears faster (completely at $680,200 single / $1,280,400 MFJ of AMT income in 2026). High-income contractor owners using CCM are more exposed than they were in 2018-2025.
 
 ### Corporate AMT (CAMT) -- Post-Inflation Reduction Act
 
@@ -706,17 +748,17 @@ The Inflation Reduction Act of 2022 introduced a new **Corporate Alternative Min
 
 ### AMT Credit Carryforward
 
-When a taxpayer pays AMT, the amount in excess of regular tax may generate an **AMT credit** that carries forward to future years. The credit can offset regular tax liability in future years when regular tax exceeds AMT.
+When a taxpayer pays AMT, the part caused by timing differences (such as CCM vs. PCM) may generate an **AMT credit** that carries forward to future years. The credit can offset regular tax liability in future years when regular tax exceeds AMT.
 
 **For construction:** AMT paid due to CCM/PCM timing differences often reverses when contracts complete (because the deferred income is eventually recognized for regular tax). The AMT credit carryforward ensures the contractor is not permanently double-taxed.
 
 ### Small Contractor Exemption and AMT
 
 Here is the critical interaction:
-- Small contractors (under $29M) can use CCM for **regular tax**
-- But they must use PCM for **AMT** (creating timing differences)
-- TCJA's higher AMT exemptions mean many small contractors avoid AMT despite this adjustment
-- However, profitable contractors with large deferred income may still trigger AMT
+- Small contractors (at or under $32M for 2026) can use CCM for **regular tax**
+- But their individual owners must use PCM for **AMT** on those contracts, unless the home or residential exception applies (creating timing differences)
+- A small contractor that is a **C corporation** has no individual-style AMT, so this adjustment does not arise
+- Many owners still avoid AMT because of the exemption, but the lower 2026 phase-out thresholds pull in more owners with large deferred income
 
 ---
 
@@ -776,10 +818,10 @@ Losses from **passive activities** can only offset income from passive activitie
 |------------|-----------------|
 | **General partnership** | General partners owe SE tax on their entire distributive share |
 | **LLC** | Managing members generally owe SE tax (IRS position; case law evolving) |
-| **Limited partnership** | Limited partners are generally exempt from SE tax on distributive share |
+| **Limited partnership** | Limited partners are generally exempt from SE tax on distributive share (not on guaranteed payments for services); courts are split where the limited partner is active in the business |
 | **S-Corp JV** | Uncommon structure; SE tax applies only to W-2 wages, not K-1 income |
 
-> **Exam Alert:** The distinction between general/managing members (SE tax applies) and limited partners (SE tax exempt) is heavily tested. Know that LLC managing members are treated like general partners for SE tax purposes.
+> **Exam Alert:** The distinction between general/managing members (SE tax applies) and limited partners (generally SE tax exempt) is worth knowing cold. LLC managing members are generally treated like general partners for SE tax purposes.
 
 ### Basis Limitations
 
@@ -788,9 +830,9 @@ A partner cannot deduct losses in excess of their **tax basis** in the partnersh
 **Tax basis calculation:**
 
 ```
-Starting basis (cash + FMV of property contributed)
+Starting basis (cash + ADJUSTED BASIS of property contributed, not FMV)
 + Share of partnership liabilities (increases basis)
-+ Distributive share of income
++ Distributive share of income (including tax-exempt income)
 - Distributions received
 - Distributive share of losses
 = Ending basis (cannot go below zero)
@@ -802,7 +844,7 @@ Starting basis (cash + FMV of property contributed)
 1. **Basis limitation** (Section 704(d)) -- first hurdle
 2. **At-risk limitation** (Section 465) -- second hurdle
 3. **Passive activity limitation** (Section 469) -- third hurdle
-4. **Excess business loss limitation** (Section 461(l)) -- final hurdle
+4. **Excess business loss limitation** (Section 461(l)) -- final hurdle ($256,000 single / $512,000 MFJ for 2026; the excess becomes a net operating loss carryforward)
 
 Losses must pass ALL four tests to be currently deductible.
 
@@ -814,23 +856,25 @@ Losses must pass ALL four tests to be currently deductible.
 
 Common triggers for method changes in construction:
 
-- **Growing past the $29M threshold:** Must switch from CCM to PCM (if not already using PCM)
-- **Shrinking below the $29M threshold:** May switch from PCM to CCM
+- **Growing past the gross receipts threshold ($32M for 2026):** Must use PCM for non-exempt long-term contracts entered into from that year on; contracts already started stay on their existing method
+- **Falling back under the threshold:** May use an exempt method such as CCM for new qualifying contracts
 - **Cash to accrual conversion:** Required when exceeding gross receipts thresholds or when financial statement users demand accrual-basis reporting
 - **Changing from overall cash to overall accrual method**
-- **Adopting or revoking the 10% method**
+- **Adopting or revoking the 10% method** (adopted by election on a timely original return)
 - **IRS audit adjustment:** IRS determines the taxpayer is using an improper method
 
 ### Automatic vs. Non-Automatic Changes
 
 | Type | Description | Process |
 |------|-------------|---------|
-| **Automatic** | IRS has pre-approved the change (listed in Rev. Proc. 2024-23 or successor) | File Form 3115 with the tax return; no user fee; IRS consent is automatic |
-| **Non-automatic** | Change not listed as automatic | File Form 3115 in advance; pay user fee ($12,600 for 2024); wait for IRS ruling letter |
+| **Automatic** | IRS has pre-approved the change (listed in [Rev. Proc. 2025-23](https://www.irs.gov/irb/2025-24_IRB), as modified by Rev. Proc. 2026-32, or successor) | File Form 3115 with the tax return; no user fee; IRS consent is automatic |
+| **Non-automatic** | Change not listed as automatic | File Form 3115 during the year of change; pay user fee ($13,225 for 2026, lower for smaller taxpayers); wait for IRS consent letter |
 
-Most construction method changes (CCM to PCM, cash to accrual, adopting/revoking long-term contract methods) are **automatic** changes.
+Many common construction method changes (such as overall cash to accrual, and certain changes between exempt long-term contract methods) are on the **automatic** list, but check the current list and its eligibility rules for the specific change.
 
 ### Section 481(a) Adjustment
+
+> **Two different transition rules.** Taxpayer-initiated changes in **long-term contract methods** (such as CCM to PCM) are generally made on a **cut-off basis**: the new method applies only to contracts entered into in or after the year of change, old contracts finish on the old method, and there is **no Section 481(a) adjustment** ([Reg. §1.460-4(g)](https://www.law.cornell.edu/cfr/text/26/1.460-4)). Changes in the **overall** method (such as cash to accrual) do use a Section 481(a) adjustment. Some study material shows a 481(a) spread for CCM to PCM; know that the regulations use cut-off.
 
 When changing accounting methods, the taxpayer must compute a **Section 481(a) adjustment** to prevent income from being duplicated or omitted during the transition.
 
@@ -840,7 +884,7 @@ When changing accounting methods, the taxpayer must compute a **Section 481(a) a
 3. The difference is the **481(a) adjustment**
 
 **Spread period:**
-- **Positive adjustment** (income increases): Spread over **4 tax years** (25% each year)
+- **Positive adjustment** (income increases): Spread over **4 tax years** (25% each year). A taxpayer may elect to take a positive adjustment under $50,000 in one year
 - **Negative adjustment** (income decreases): Taken entirely in the **year of change** (year 1)
 
 > **Exam Alert:** The asymmetric spread period is frequently tested. Positive adjustments get 4 years to soften the blow. Negative adjustments are taken immediately (a benefit to the taxpayer). This asymmetry favors the taxpayer.
@@ -849,47 +893,57 @@ When changing accounting methods, the taxpayer must compute a **Section 481(a) a
 
 | From | To | Typical Trigger | 481(a) Direction |
 |------|----|-----------------|-----------------|
-| CCM | PCM | Grew past $29M threshold | Positive (income accelerated) |
-| PCM | CCM | Shrank below $29M threshold | Negative (income deferred) |
+| CCM | PCM | Grew past threshold ($32M for 2026) | None -- cut-off basis, new contracts only |
+| PCM | CCM | Back under threshold | None -- cut-off basis, new contracts only |
 | Cash | Accrual | Exceeding gross receipts thresholds | Positive (receivables recognized) |
-| Accrual | Cash | Qualifying under small contractor exemption | Negative (receivables deferred) |
-| Not using 10% method | 10% method | Electing deferral on barely-started contracts | Negative |
+| Accrual | Cash | Qualifying under the Section 448 gross receipts test | Usually negative (receivables deferred, net of payables) |
+| Not using 10% method | 10% method | Electing deferral on barely-started contracts | None -- applies to contracts entered into from the election year on |
 
 ### Worked Example: CCM to PCM Transition
 
 **Facts:**
-- Granite Contractors has grown past $29M average gross receipts
-- Must switch from CCM to PCM
-- Has 3 open contracts with $2,000,000 of income deferred under CCM
-- Under PCM, $1,200,000 would have been recognized already
+- Granite Contractors' prior 3-year average gross receipts first exceed the threshold in 2026
+- It has been using CCM
+- At January 1, 2026 it has 3 open contracts with $2,000,000 of income deferred under CCM
+- If those contracts had been on PCM, $1,200,000 would have been recognized already
 
-**481(a) adjustment:** $1,200,000 (positive -- income acceleration)
+**Result:** No Section 481(a) adjustment. The 3 open contracts were entered into when Granite qualified, so they stay on CCM and their income is reported when each is completed. Non-exempt long-term contracts Granite signs in 2026 or later use PCM. Granite does **not** pick up the $1,200,000 in 2026 or spread it over four years.
 
-**Spread:**
-- Year 1: $300,000 (25%)
-- Year 2: $300,000 (25%)
-- Year 3: $300,000 (25%)
-- Year 4: $300,000 (25%)
+**Planning point:** The first years after crossing the threshold can be heavy, because old CCM jobs close out while new jobs report income under PCM at the same time.
 
-This prevents Granite from being hit with $1,200,000 of additional income in a single year.
+### Worked Example: Cash to Accrual (Section 481(a))
+
+**Facts:**
+- A contractor changes its overall method from cash to accrual
+- At the start of the year of change it has $2,000,000 of receivables not yet taxed and $800,000 of payables not yet deducted
+
+**481(a) adjustment:** $2,000,000 - $800,000 = $1,200,000 (positive -- income increases)
+
+**Spread:** $300,000 (25%) in each of Years 1 through 4
+
+This prevents the contractor from being hit with $1,200,000 of additional income in a single year.
 
 ---
 
 ## Key Thresholds Reference (2024-2026)
 
+*Amounts are for tax year 2026 unless noted. Main sources: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026) and [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027).*
+
 | Threshold | Amount | What It Controls |
 |-----------|--------|-----------------|
-| **Small contractor exemption** | $29M (2024, inflation-adjusted) | PCM exemption, UNICAP exemption, 163(j) exemption |
+| **Small contractor exemption** | $32M (2026); $30M (2024), $31M (2025), $33M (2027) | PCM exemption, UNICAP exemption, 163(j) exemption |
 | **Statutory small contractor amount** | $25M (TCJA 2017, before inflation) | Base amount before annual adjustment |
-| **QBI deduction phase-in (MFJ)** | $383,900 - $483,900 (2024) | When W-2/UBIA limitations begin |
-| **QBI deduction phase-in (Single)** | $191,950 - $241,950 (2024) | When W-2/UBIA limitations begin |
-| **Section 179 limit** | $1,220,000 (2024) | Maximum immediate expensing per year |
-| **Section 179 phase-out** | $3,050,000 (2024) | Dollar-for-dollar reduction begins |
-| **Bonus depreciation** | 60% (2024), 40% (2025), 20% (2026) | First-year depreciation percentage |
-| **AMT exemption (MFJ)** | $133,300 (2024) | Individual AMT exemption |
-| **AMT exemption (Single)** | $85,700 (2024) | Individual AMT exemption |
+| **QBI deduction phase-in (MFJ)** | $403,500 - $553,500 (2026) | When W-2/UBIA limitations begin |
+| **QBI deduction phase-in (Single)** | $201,750 - $276,750 (2026) | When W-2/UBIA limitations begin |
+| **Section 179 limit** | $2,560,000 (2026); $2,640,000 (2027) | Maximum immediate expensing per year |
+| **Section 179 phase-out** | $4,090,000 (2026); $4,230,000 (2027) | Dollar-for-dollar reduction begins |
+| **Bonus depreciation** | 100%, permanent, if acquired after January 19, 2025 | First-year depreciation percentage |
+| **AMT exemption (MFJ)** | $140,200 (2026) | Individual AMT exemption |
+| **AMT exemption (Single)** | $90,100 (2026) | Individual AMT exemption |
 | **CAMT threshold** | $1B average AFSI | Corporate AMT (IRA 2022) |
-| **Look-back de minimis** | $1M contract price | Exemption from look-back computation |
+| **Look-back de minimis** | Completed within 2 years AND price not over the lesser of $1M or 1% of average receipts | Exemption from look-back computation |
+| **Excess business loss** | $256,000 single / $512,000 MFJ (2026) | Cap on net business losses against other income |
+| **Form 1099-NEC/MISC** | $2,000 (2026 payments); $2,100 (2027) | Reporting of payments to unincorporated subs and others |
 
 ---
 
@@ -897,7 +951,7 @@ This prevents Granite from being hit with $1,200,000 of additional income in a s
 
 ### Question 1: Long-Term Contract Method Selection
 
-Apex Construction has average annual gross receipts of $35 million over the past 3 years. They are building a commercial office building under a $12 million fixed-price contract that will take 18 months. Which method must Apex use for this contract?
+Apex Construction has average annual gross receipts of $35 million over the 3 prior tax years. In 2026 they sign a contract for a commercial office building, at a fixed price of $12 million, that will take 18 months. Which method must Apex use for this contract?
 
 **A.** Completed Contract Method (CCM)
 **B.** Percentage-of-Completion Method (PCM)
@@ -909,30 +963,26 @@ Apex Construction has average annual gross receipts of $35 million over the past
 
 **Answer: B -- Percentage-of-Completion Method (PCM)**
 
-Apex exceeds the $29M small contractor exemption threshold ($35M average > $29M). The contract spans 2 tax years (18 months), making it a long-term contract. The project is commercial (not residential or home construction), so no special exceptions apply. Large contractors must use PCM for non-exempt long-term contracts. CCM is only available to contractors under the $29M threshold, home construction contracts, or the 70/30 method for residential construction.
+Apex exceeds the 2026 small contractor threshold ($35M average > $32M). The contract spans at least 2 tax years (18 months), making it a long-term contract. The project is commercial (not residential or home construction), so no special exceptions apply. Large contractors must use PCM for non-exempt long-term contracts. CCM is available only for contracts of contractors at or under the threshold that are expected to finish within 2 years, for home construction contracts, and for residential construction contracts entered into in tax years beginning after July 4, 2025.
 </details>
 
 ---
 
 ### Question 2: Small Contractor Exemption
 
-Ridgeline Builders has the following gross receipts: Year 1: $24M, Year 2: $28M, Year 3: $32M. Can Ridgeline use the Completed Contract Method for a new commercial long-term contract in Year 4?
+Ridgeline Builders has the following gross receipts: 2023: $26M, 2024: $31M, 2025: $36M. In 2026 it signs a commercial contract that it expects to finish in 20 months. Can Ridgeline use the Completed Contract Method for this contract? (The 2026 threshold is $32M.)
 
-**A.** Yes, because they were under $29M in Year 1 and Year 2
-**B.** Yes, because their 3-year average is under $29M
-**C.** No, because their 3-year average exceeds $29M
-**D.** No, because they exceeded $29M in any single year
+**A.** Yes, because it was under $32M in 2023 and 2024
+**B.** Yes, because its 3-year average is not more than $32M and the contract is expected to finish within 2 years
+**C.** No, because its 3-year average exceeds $32M
+**D.** No, because it exceeded $32M in one of the three years
 
 <details>
 <summary><strong>Answer and Explanation</strong></summary>
 
-**Answer: C -- No, because their 3-year average exceeds $29M**
+**Answer: B -- Yes, because its 3-year average is not more than $32M and the contract is expected to finish within 2 years**
 
-The 3-year average test: ($24M + $28M + $32M) / 3 = $28M. Wait -- $28M is under $29M! This is actually a trick question.
-
-**Corrected answer: B -- Yes, because their 3-year average is under $29M**
-
-The 3-year average is $28M, which is under the $29M threshold. The test uses the AVERAGE of the 3 prior years, not any single year. Even though Ridgeline exceeded $29M in Year 3, the average keeps them under the threshold. Ridgeline qualifies for the small contractor exemption and can use CCM.
+The 3-year average is ($26M + $31M + $36M) / 3 = $31M, which is under the $32M threshold for 2026. The test uses the AVERAGE of the 3 prior years, not any single year. Even though Ridgeline exceeded $32M in 2025, the average keeps it under the threshold. The second requirement (completion expected within 2 years) is also met, so Ridgeline can use CCM on this contract.
 
 This illustrates why the 3-year average test matters: it smooths out revenue fluctuations. A contractor that has one big year does not automatically lose the exemption.
 </details>
@@ -963,7 +1013,7 @@ Palmer Paving completed a 3-year PCM contract in Year 3. During Year 1, Palmer e
 - Revenue recognized = $8M x 28.6% = $2,285,714
 - Gross profit = $2,285,714 - $2,000,000 = $285,714
 
-Palmer reported **$666,667** in gross profit but should have reported only **$285,714**. Palmer overpaid taxes in Year 1 by the tax on the difference ($380,953). The IRS owes Palmer interest on the overpayment.
+Palmer reported **$666,667** in gross profit but should have reported only **$285,714**. Palmer overpaid taxes in Year 1 by the tax on the difference ($380,952). The IRS owes Palmer interest on the overpayment.
 
 **Why?** Actual costs were higher than estimated ($7M vs. $6M), meaning the project was less profitable than originally thought. This caused Palmer to over-recognize income in Year 1.
 </details>
@@ -972,7 +1022,7 @@ Palmer reported **$666,667** in gross profit but should have reported only **$28
 
 ### Question 4: QBI Deduction Calculation
 
-Sarah Chen is the sole owner of Chen Mechanical, Inc. (S-Corp). Her QBI from the S-Corp is $500,000. The S-Corp pays total W-2 wages of $400,000 and has $600,000 of UBIA in qualified property. Sarah's total taxable income is $450,000 (MFJ). Is she subject to the W-2/UBIA limitation?
+Sarah Chen is the sole owner of Chen Mechanical, Inc. (S-Corp). Her QBI from the S-Corp is $500,000. The S-Corp pays total W-2 wages of $400,000 and has $600,000 of UBIA in qualified property. Sarah's 2026 taxable income before the QBI deduction is $450,000 (MFJ), with no net capital gain. Is she subject to the W-2/UBIA limitation?
 
 **A.** No, her income is below the lower threshold
 **B.** Yes, her income is in the phase-in range
@@ -984,7 +1034,7 @@ Sarah Chen is the sole owner of Chen Mechanical, Inc. (S-Corp). Her QBI from the
 
 **Answer: B -- Her income is in the phase-in range**
 
-For 2024 MFJ filers, the phase-in range is $383,900 to $483,900. Sarah's taxable income of $450,000 falls within this range, so the W-2/UBIA limitation is partially phased in.
+For 2026 MFJ filers, the phase-in range is $403,500 to $553,500. Sarah's taxable income of $450,000 falls within this range, so the W-2/UBIA limitation is partially phased in.
 
 Without the limitation, her QBI deduction would be: 20% x $500,000 = $100,000.
 
@@ -993,9 +1043,11 @@ The W-2/UBIA limitation (greater of):
 - (25% x $400,000) + (2.5% x $600,000) = $100,000 + $15,000 = $115,000
 - Greater = $200,000
 
-Since the limitation ($200,000) exceeds the basic deduction ($100,000), the limitation does not reduce the deduction in this case even at full phase-in. Sarah's QBI deduction is $100,000.
+Since the limitation ($200,000) exceeds the basic deduction ($100,000), the W-2/UBIA limitation does not reduce the deduction in this case even at full phase-in.
 
-Note: The QBI deduction absolutely applies to S-Corps (answer D is a distractor). Construction is not an SSTB, so there is no SSTB restriction.
+But the **overall taxable income limit** does: 20% x $450,000 = $90,000. Sarah's QBI deduction is the lesser amount, **$90,000**.
+
+Note: The QBI deduction absolutely applies to S-Corps (it is claimed by the shareholder; answer D is a distractor). Construction is not an SSTB, so there is no SSTB restriction.
 </details>
 
 ---
@@ -1025,7 +1077,7 @@ This is the classic JV scenario that demands partnership taxation:
 
 ### Question 6: Bonus Depreciation
 
-In 2025, Delta Earthworks purchases a used excavator for $800,000. What is the maximum first-year depreciation deduction (combining Section 179 and bonus depreciation)?
+In 2026, Delta Earthworks signs a contract for, buys, and places in service a used excavator (never used by Delta before) for $800,000, for use entirely in its business. What is the maximum first-year depreciation deduction (combining Section 179 and bonus depreciation)?
 
 **A.** $320,000
 **B.** $800,000
@@ -1037,20 +1089,20 @@ In 2025, Delta Earthworks purchases a used excavator for $800,000. What is the m
 
 **Answer: B -- $800,000**
 
-In 2025, bonus depreciation is 40%. However, **Section 179** allows immediate expensing up to $1,220,000 (2024 limit, inflation-adjusted for 2025). Since $800,000 is well under the Section 179 limit, Delta can expense the **entire $800,000** using Section 179 in year 1.
+The excavator was acquired after January 19, 2025, so **100% bonus depreciation** applies, and used equipment qualifies. Delta can deduct the **entire $800,000** in the first year.
 
-Section 179 is applied first. Since it covers the full cost, bonus depreciation is not even needed. The maximum first-year deduction is the full $800,000.
+Section 179 would reach the same answer if Delta has enough business income: $800,000 is under the 2026 limit of $2,560,000.
 
-If Section 179 were not available (e.g., if Delta had already used its full Section 179 limit on other assets), then bonus depreciation alone would yield: $800,000 x 40% = $320,000 in year 1, with the remaining $480,000 depreciated over the asset's recovery period.
+**Contrast (older rule):** If Delta had been bound by a written contract signed **before January 20, 2025** and placed the machine in service in 2025, bonus alone would be 40%, or $320,000. It could still have reached $800,000 by using Section 179 (2025 limit: $2,500,000).
 
-**Key takeaway:** Always consider Section 179 AND bonus depreciation together. Section 179 has a dollar cap but no percentage reduction.
+**Key takeaway:** Check the acquisition date before choosing a bonus rate, and consider Section 179 AND bonus depreciation together.
 </details>
 
 ---
 
 ### Question 7: Section 163(j) Interest Limitation
 
-Titan Construction (C-Corp) has the following for 2024: Adjusted Taxable Income (ATI) of $10,000,000, business interest expense of $4,000,000, and business interest income of $200,000. Titan's average annual gross receipts exceed $29M. What is Titan's allowable interest deduction?
+Titan Construction (C-Corp) has the following for 2026: Adjusted Taxable Income (ATI) of $10,000,000, business interest expense of $4,000,000, and business interest income of $200,000. Titan's average annual gross receipts exceed $32M. What is Titan's allowable interest deduction?
 
 **A.** $3,000,000
 **B.** $3,200,000
@@ -1071,17 +1123,17 @@ Business Interest Income + 30% of ATI
 
 Titan's actual interest expense is $4,000,000, but only $3,200,000 is deductible. The remaining $800,000 is **carried forward** indefinitely and can be deducted in future years when the limitation permits.
 
-Note: Titan exceeds $29M in gross receipts, so the small business exception does NOT apply. If Titan were under $29M, the entire $4,000,000 would be deductible.
+Note: Titan exceeds $32M in average gross receipts (the 2026 threshold), so the small business exception does NOT apply. If Titan were at or under $32M, the entire $4,000,000 would be deductible.
 </details>
 
 ---
 
 ### Question 8: AMT and CCM
 
-Greenfield General Contractors (partnership) qualifies for the small contractor exemption and uses CCM for regular tax purposes. In 2024, Greenfield defers $1,500,000 of income on uncompleted contracts under CCM. For AMT purposes, how is this $1,500,000 treated?
+Greenfield General Contractors (a partnership owned by individuals) builds commercial projects, qualifies for the small contractor exemption, and uses CCM for regular tax purposes. In 2026, Greenfield defers $1,500,000 of income on uncompleted contracts that would have been recognized under PCM. For AMT purposes, how is this $1,500,000 treated?
 
 **A.** It is also deferred under CCM for AMT
-**B.** It must be recognized under PCM for AMT, creating an AMT preference item
+**B.** It must be recognized under PCM for AMT, creating an AMT adjustment
 **C.** It is exempt from AMT because of the small contractor exemption
 **D.** AMT does not apply to partnerships
 
@@ -1090,9 +1142,9 @@ Greenfield General Contractors (partnership) qualifies for the small contractor 
 
 **Answer: B -- It must be recognized under PCM for AMT**
 
-Even though Greenfield qualifies for the small contractor exemption and can use CCM for regular tax, **AMT requires the use of PCM**. The difference between CCM income ($0 deferred) and PCM income (the amount that would have been recognized) is an AMT adjustment.
+Even though Greenfield qualifies for the small contractor exemption and can use CCM for regular tax, **AMT requires the use of PCM**. The difference between CCM income ($0 on the uncompleted contracts) and PCM income ($1,500,000) is an AMT adjustment. (Home construction contracts, and residential construction contracts entered into in tax years beginning after July 4, 2025, are excepted.)
 
-This adjustment flows through to the individual partners on their K-1s and may trigger AMT at the individual level. However, post-TCJA, the higher AMT exemption amounts mean many partners will not actually owe AMT despite this adjustment.
+This adjustment flows through to the individual partners on their K-1s and may trigger AMT at the individual level. The AMT exemption ($140,200 MFJ for 2026) keeps many partners from owing AMT, but it now phases out at 50 cents per dollar above $1,000,000 of AMT income (MFJ), so large deferrals deserve a projection.
 
 Answer D is wrong because while partnerships do not pay AMT at the entity level, the AMT adjustments flow through to partners who compute AMT on their individual returns.
 </details>
@@ -1117,6 +1169,8 @@ Positive Section 481(a) adjustments are spread over **4 tax years** (25% each ye
 
 If the adjustment had been **negative** (income decreasing), it would have been taken entirely in Year 1 -- the asymmetric treatment that favors the taxpayer.
 
+(Compare a CCM-to-PCM change, which is made on a cut-off basis with no Section 481(a) adjustment.)
+
 Sterling will include $800,000 of additional income in each of the next 4 years on top of its regular accrual-method income.
 
 **Acceleration rule:** If the business ceases to exist during the 4-year spread period (e.g., dissolution, sale), the remaining adjustment is accelerated into the final year.
@@ -1140,11 +1194,11 @@ Pacific Mechanical, based in Oregon, sends a crew of 5 employees to Idaho for a 
 
 Pacific has created **physical presence nexus** in Idaho by having employees working at a jobsite for 3 months. This triggers several obligations:
 
-1. **Employee withholding:** Pacific must withhold Idaho income tax from the wages of employees working in Idaho (Idaho does not have an income tax reciprocity agreement with Oregon for this purpose)
+1. **Employee withholding:** Pacific must withhold Idaho income tax from wages for [services performed in Idaho](https://tax.idaho.gov/taxes/income-tax/withholding/income-you-must-withhold-on/)
 2. **Income tax filing:** Pacific must file an Idaho income tax return and apportion income to Idaho based on the project revenue (and possibly payroll/property factors)
 3. **Business registration:** Pacific likely needs to register as a foreign entity in Idaho
 
-Answer A is incorrect -- while some states have reciprocity agreements, this applies to employee returns, not employer obligations, and the specific states matter. Answer C is incorrect -- physical presence creates nexus regardless of revenue amount (economic nexus thresholds are for businesses without physical presence). Answer D is incorrect -- multi-state contractors owe tax in states where they perform work, not just their home state.
+Answer A is incorrect -- reciprocity agreements, where states have them, cover tax on employees' wages; they do not remove the company's own income tax filing duty in the state where it works. Answer C is incorrect -- physical presence creates nexus regardless of revenue amount (economic nexus thresholds are for businesses without physical presence). Answer D is incorrect -- multi-state contractors owe tax in states where they perform work, not just their home state.
 
 **Key principle:** Construction activity in a state almost always creates nexus in that state.
 </details>
@@ -1157,20 +1211,20 @@ Before the exam, make sure you can:
 
 - [ ] Define a long-term contract for tax purposes
 - [ ] Explain the difference between PCM and CCM for tax
-- [ ] State the $29M small contractor exemption threshold and what it exempts
+- [ ] State the small contractor gross receipts threshold ($32M for 2026), the 2-year completion test, and what they exempt
 - [ ] Identify the home construction and residential construction exceptions
 - [ ] Walk through a look-back interest calculation (direction and concept)
 - [ ] Complete Form 8697 conceptually
 - [ ] Compare C-Corp, S-Corp, LLC, and partnership for a construction company
 - [ ] Calculate a basic QBI deduction with W-2/UBIA limitations
-- [ ] State the bonus depreciation phase-down schedule (2023-2027)
+- [ ] Apply the bonus depreciation acquisition-date rule (100% after January 19, 2025; phase-down only for older acquisitions)
 - [ ] Explain Section 163(j) and the small business exception
 - [ ] Identify qualifying vs. non-qualifying R&D activities in construction
 - [ ] Explain nexus (physical and economic) for multi-state contractors
 - [ ] Describe the CCM-to-PCM AMT adjustment
-- [ ] Explain the Section 481(a) adjustment and spread periods
+- [ ] Explain the Section 481(a) adjustment and spread periods, and when the cut-off basis applies instead
 - [ ] Navigate K-1 loss limitation rules: basis, at-risk, passive activity (in order)
 
 ---
 
-*Last updated: March 2026. Tax thresholds reflect 2024 inflation-adjusted amounts where applicable. Verify current-year thresholds at IRS.gov before applying to actual tax situations.*
+*Last Updated: December 2026. Tax thresholds are 2026 inflation-adjusted amounts unless labeled. Verify current-year thresholds at IRS.gov before applying to actual tax situations.*

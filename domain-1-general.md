@@ -1,8 +1,10 @@
-# Domain 1: General Construction Industry Knowledge (~12% of Exam)
+# Domain 1: General Construction Industry Knowledge
 
 This domain tests your understanding of the construction industry itself -- how it works, who the players are, and the financial ecosystem that holds it all together. As a CCIFP candidate, you need to think like a construction CFO: someone who understands not just the numbers, but the business context behind them.
 
-**Weight:** ~12% of exam (roughly 12-15 questions out of ~120)
+**Where this fits on the exam:** "General industry knowledge" is this repo's study module, not an official exam domain. The CCIFP exam has 200 questions in 8 domains ([exam content](https://ccifp.cfma.org/examcontent)). The bonding, insurance, and prequalification sections here support mainly **Risk Management (13%, about 26 questions)**; the delivery-method, bond-law, and joint-venture sections also support **Legal (9%, about 18 questions)**. The rest is background for every domain.
+
+*Last Updated: December 2026*
 
 ---
 
@@ -21,7 +23,7 @@ The construction industry is not monolithic. Different sectors carry different r
 - Tract builders carry significant inventory risk (spec homes)
 - Custom builders typically have less working capital risk (progress billing)
 - Warranty obligations are significant (structural warranties of 5-10 years)
-- Revenue recognition differs: custom homes often use percentage-of-completion; spec homes use completed-contract or point-of-sale
+- Revenue recognition differs: custom homes built on the customer's land are usually recognized over time under ASC 606; spec homes are recognized at a point in time (closing). The completed-contract method survives only for tax
 
 ### Commercial Construction
 
@@ -53,9 +55,9 @@ The construction industry is not monolithic. Different sectors carry different r
 **Key financial characteristics:**
 - Work is typically awarded through sealed competitive bidding (low bid wins)
 - Funded by taxpayer dollars -- strict compliance and documentation requirements
-- Davis-Bacon Act (federal) and state prevailing wage laws apply
+- Davis-Bacon prevailing wages apply to federal contracts over $2,000 and, through related acts, to federal-aid highway work; many states add their own prevailing wage laws
 - Payment terms are usually reliable (government funding), but slow
-- Bonding is almost always required (Miller Act for federal projects >$150K)
+- Bonding is almost always required (Miller Act for contracts awarded by federal agencies over $150K; state "Little Miller Acts" for state and local contracts, including most federal-aid highway work)
 - Seasonal work in cold climates creates uneven revenue and cash flow
 
 ### Specialty Trades
@@ -240,9 +242,9 @@ Project delivery methods define the contractual relationships between the owner,
 **Structure:** JVs can be incorporated or unincorporated. Most construction JVs are unincorporated (contractual arrangements, not separate legal entities).
 
 **Accounting implications:**
-- Each JV partner typically reports its proportionate share of revenue, costs, and profit
+- Investors in an **unincorporated** construction JV may report their proportionate share of revenue, costs, and profit (ASC 810-10-45-14); interests in **corporate** JVs use the equity method (see [Domain 2](domain-2-accounting.md))
 - The JV itself may maintain separate books
-- Consolidation vs. equity method depends on the level of control
+- If one partner has a controlling financial interest, that partner consolidates the JV
 - Bonding companies require each partner to report JV work-in-progress (WIP) on their individual financial statements
 - JV partners are typically jointly and severally liable -- each partner is liable for the full JV obligation
 
@@ -279,7 +281,7 @@ Construction is one of the most cyclical industries in the economy. Understandin
 | Driver | Impact |
 |---|---|
 | **Interest rates** | Higher rates = less borrowing = less private construction (especially residential and commercial). The single biggest driver of construction volume. |
-| **Government spending** | Infrastructure bills (e.g., IIJA/Bipartisan Infrastructure Law) drive heavy/highway work. Government spending is counter-cyclical -- often increases when private spending decreases. |
+| **Government spending** | Infrastructure bills (e.g., the IIJA/Bipartisan Infrastructure Law, whose surface-transportation authorization originally ran through September 30, 2026 and has since been [extended short-term, to March 19, 2027](https://www.equipmentworld.com/roadbuilding/article/16581486/trump-extends-federal-transportation-funding-in-2027)) drive heavy/highway work. Government spending is counter-cyclical -- often increases when private spending decreases. |
 | **Housing starts** | Leading indicator for residential construction. Closely tied to mortgage rates, demographics, and household formation. |
 | **GDP growth** | General economic health drives commercial and industrial demand. |
 | **Consumer confidence** | Drives retail and hospitality construction. |
@@ -304,7 +306,7 @@ Construction is one of the most cyclical industries in the economy. Understandin
 - Increased use of prefabrication and modular construction to reduce on-site labor
 - Immigration policy directly affects labor supply
 
-**Prevailing wage:** On public projects, the Davis-Bacon Act (federal) and state "little Davis-Bacon" laws require contractors to pay workers at least the prevailing wage rate for the area. This rate is set by the Department of Labor and often reflects union scale, making public projects more expensive.
+**Prevailing wage:** On public projects, the Davis-Bacon Act (federal contracts over $2,000) and state "little Davis-Bacon" laws require contractors to pay workers at least the prevailing wage rate for the area. This rate is set by the Department of Labor and often reflects union scale, making public projects more expensive.
 
 ### Material Cost Volatility
 
@@ -324,13 +326,13 @@ Construction materials (steel, lumber, concrete, copper, PVC) are commodity-pric
 - Equipment utilization drops, but lease payments continue
 - Seasonal patterns must be factored into cash flow forecasting
 
-> **Exam Alert:** Know the leading indicators: ABI leads construction activity by 9-12 months. Understand that construction is counter-cyclical with government spending -- when the private sector contracts, government stimulus often increases infrastructure investment. Know that interest rates are the single biggest driver of private construction volume.
+> **Exam Alert:** Know the leading indicators: ABI leads construction activity by 9-12 months. Understand that government construction spending tends to be counter-cyclical -- when the private sector contracts, government stimulus often increases infrastructure investment. Know that interest rates are the single biggest driver of private construction volume.
 
 ---
 
 ## 5. Surety Bonding
 
-**This is one of the most heavily tested topics in Domain 1.** Surety bonding is the lifeblood of construction finance, and the CCIFP exam expects you to know it cold.
+**Give this topic the most study time in this guide.** Surety bonding is the lifeblood of construction finance, and it sits squarely in the Risk Management and Legal domains.
 
 ### What Surety Bonding Is (and Is Not)
 
@@ -350,7 +352,7 @@ Construction materials (steel, lumber, concrete, copper, PVC) are commodity-pric
 
 #### Bid Bond
 - **Purpose:** Guarantees that if the contractor is awarded the project, they will enter into the contract at the bid price and provide the required performance and payment bonds
-- **Penalty:** Typically **5-10% of the bid amount** (but can be up to 20% on federal projects)
+- **Penalty:** Typically **5-10% of the bid amount** (federal projects: at least 20% of the bid price, capped at $3 million, under [FAR 28.101-2](https://www.acquisition.gov/far/28.101-2))
 - **Forfeiture conditions:** Contractor refuses to enter into the contract after being awarded, or cannot provide the required performance/payment bonds
 - **Key point:** The bid bond is essentially a "promise to bond" -- it ensures the contractor can get the performance and payment bonds if awarded
 
@@ -369,8 +371,9 @@ Construction materials (steel, lumber, concrete, copper, PVC) are commodity-pric
 - **Purpose:** Guarantees that the contractor will pay its subcontractors, suppliers, and laborers
 - **Amount:** Typically **100% of the contract value**
 - **Protects:** Subcontractors and suppliers (NOT the owner)
-- **Miller Act:** Federal law requiring performance and payment bonds on all federal construction projects **over $150,000** (this threshold is a favorite exam question)
+- **Miller Act:** Federal law requiring performance and payment bonds on construction contracts awarded by federal agencies **over $150,000** ([FAR 28.102-1](https://www.acquisition.gov/far/28.102-1); the statute itself, 40 U.S.C. 3131, says $100,000). It covers contracts with the federal government, not state or local contracts that merely receive federal money
 - **"Little Miller Acts":** State equivalents requiring bonds on state and local public projects (thresholds vary by state)
+- **Who can claim, and when (Miller Act):** Coverage reaches first-tier subs and suppliers and those who contract directly with a first-tier sub. A claimant with no direct contract with the prime must give the prime written notice within **90 days** of its last work or delivery, and suit must be filed within **one year** of that date ([40 U.S.C. 3133](https://www.law.cornell.edu/uscode/text/40/3133)). State acts set their own deadlines. The [Legal Guide](LEGAL-GUIDE.md#miller-act-payment-bond-claims) has a worked date example.
 - **Why payment bonds exist:** On public projects, subcontractors cannot file a mechanic's lien against government property. The payment bond substitutes for lien rights.
 
 #### Maintenance/Warranty Bond
@@ -386,7 +389,7 @@ Bonding capacity is the maximum amount of work a contractor can have under contr
 
 | Factor | What the Surety Looks At |
 |---|---|
-| **Working capital** | Current assets minus current liabilities. The single most important financial metric for bonding. |
+| **Working capital** | Current assets minus current liabilities, usually **adjusted**: sureties discount or exclude old receivables, related-party balances, prepaids, and unsupported underbillings. The single most important financial metric for bonding. |
 | **Net worth / Equity** | Total assets minus total liabilities. Indicates long-term financial strength. |
 | **Profitability** | Consistent profits demonstrate management capability. |
 | **Cash flow** | Ability to fund operations without excessive borrowing. |
@@ -406,10 +409,10 @@ Bonding capacity is the maximum amount of work a contractor can have under contr
 | Metric | Multiplier |
 |---|---|
 | **Single job limit** | Typically 10x working capital (varies) |
-| **Aggregate limit** | Typically 10-20x working capital |
-| **Net worth** | Aggregate program often limited to 10-15x net worth |
+| **Aggregate limit (working capital test)** | Typically 10-20x adjusted working capital |
+| **Aggregate limit (net worth test)** | Often about 10x tangible net worth; some quoted ranges run higher |
 
-*These are rough guidelines -- actual multipliers depend on the surety's confidence in the contractor.*
+*These are rough guidelines, not standards ([example discussion](https://www.procore.com/library/bonding-capacity)). Sureties run both aggregate tests, and the **lower** result usually governs. Actual multipliers depend on the surety's confidence in the contractor.*
 
 **Example:** A contractor with $5M in working capital might have a single job limit of $50M and an aggregate program of $75-100M. But if their WIP shows several troubled projects, the surety might reduce capacity significantly.
 
@@ -428,11 +431,11 @@ The surety relationship is a long-term partnership, not a transactional product.
 
 - Contractors typically work with a single surety (not multiple)
 - The surety agent (broker) represents the contractor to the surety company
-- Annual underwriting reviews include audited financial statements, WIP schedules, and management interviews
+- Annual underwriting reviews include CPA-prepared financial statements (audited for larger programs, often reviewed for smaller ones), WIP schedules, and management interviews
 - Sureties can (and do) withdraw support if the contractor's financial condition deteriorates
 - Losing bonding capacity can be an existential threat to a construction company
 
-> **Exam Alert:** This is the highest-priority topic in Domain 1. Know the three-party relationship and that surety is NOT insurance. Know the Miller Act threshold ($150K federal). Know that working capital is the most important bonding factor. Know the difference between bid, performance, and payment bonds -- especially who each protects. Know that personal indemnity agreements put owners' personal assets at risk.
+> **Exam Alert:** This is the highest-priority topic in Domain 1. Know the three-party relationship and that surety is NOT insurance. Know the Miller Act threshold ($150K for contracts with federal agencies). Know that working capital is the most important bonding factor. Know the difference between bid, performance, and payment bonds -- especially who each protects. Know that personal indemnity agreements put owners' personal assets at risk.
 
 ---
 
@@ -490,7 +493,7 @@ CGL is the foundational insurance policy for construction companies. It covers t
 
 ### Workers' Compensation
 
-**Mandatory in virtually all states.** Provides coverage for employees injured on the job (medical expenses, lost wages, disability benefits, death benefits).
+**Mandatory in nearly every state** (Texas, where most private employers may opt out, is the main exception). Provides coverage for employees injured on the job (medical expenses, lost wages, disability benefits, death benefits).
 
 **Experience Modification Rate (EMR / E-Mod):**
 - A multiplier applied to the base workers' comp premium based on the contractor's safety record
@@ -572,18 +575,18 @@ The type of financial statement required is critically important in prequalifica
 
 | Level | Assurance | CPA Involvement | Cost | When Required |
 |---|---|---|---|---|
-| **Audited** | Highest | Full audit with opinion | $$$ | Bonding, large public projects, most prequalification |
-| **Reviewed** | Moderate | Limited procedures, no opinion | $$ | Smaller projects, some private owners |
+| **Audited** | Reasonable (highest) | Full audit with opinion | $$$ | Larger bond programs, many large public projects and prequalifications |
+| **Reviewed** | Limited | Inquiry and analytical procedures, no opinion | $$ | Smaller bond programs, some lenders and private owners |
 | **Compiled** | None | CPA assembles data, no verification | $ | Very small projects, internal use |
 
 **Key distinctions:**
-- **Audited statements** include a CPA opinion on whether the financials are presented fairly in accordance with GAAP. This is what sureties and most owners require.
+- **Audited statements** include a CPA opinion on whether the financials are presented fairly in accordance with GAAP. Sureties generally require this for larger programs, and many public owners require it for prequalification.
 - **Reviewed statements** include limited assurance -- the CPA is "not aware of any material modifications needed." Much less thorough than an audit.
 - **Compiled statements** provide no assurance. The CPA simply organizes the data the contractor provides. No verification is performed.
 
 ### AIA Prequalification Forms
 
-The American Institute of Architects publishes standard prequalification forms (AIA Document A305) that are widely used. These forms request:
+The American Institute of Architects publishes a widely used prequalification form, AIA Document A305 (Contractor's Qualification Statement). It requests:
 - Company information and ownership structure
 - Financial statements and banking references
 - Bonding capacity and surety information
@@ -602,7 +605,7 @@ The American Institute of Architects publishes standard prequalification forms (
 | **Backlog-to-Equity** | Total Backlog / Equity | Similar to above, but forward-looking | Varies |
 | **Profit Margin** | Net Income / Revenue | Profitability | > 2-3% (thin margins are normal in construction) |
 
-> **Exam Alert:** Know the three levels of financial statement assurance (audited, reviewed, compiled) and when each is required. Know that audited statements are required for bonding and most prequalification. Understand the key financial ratios and what they indicate. The exam may present a scenario and ask which level of assurance is appropriate.
+> **Exam Alert:** Know the three levels of financial statement assurance (audited, reviewed, compiled) and when each is required. Know that audited statements carry the most weight and are commonly required for larger bond programs and prequalifications, while many sureties accept reviewed statements for smaller programs. Understand the key financial ratios and what they indicate. The exam may present a scenario and ask which level of assurance is appropriate.
 
 ---
 
@@ -612,7 +615,7 @@ A construction CFO interacts with many industry associations. The exam expects y
 
 | Association | Full Name | Focus | Why a CFO Cares |
 |---|---|---|---|
-| **CFMA** | Construction Financial Management Association | Financial management in construction | **The CCIFP credentialing body.** Peer networking, education, benchmarking, annual conference. The single most important association for construction CFOs. |
+| **CFMA** | Construction Financial Management Association | Financial management in construction | **Runs the CCIFP credential** (the former credentialing institute, ICCIFP, [combined with CFMA in 2021](https://cfma.org/articles/cfma-and-iccifp-announce-merger)). Peer networking, education, benchmarking, annual conference. The single most important association for construction CFOs. |
 | **AGC** | Associated General Contractors of America | General contractors | Contract documents, advocacy, safety programs, economic data. AGC publishes widely-used contract forms. |
 | **ABC** | Associated Builders and Contractors | Open-shop (non-union) contractors | Merit-shop advocacy, training, safety programs (STEP Safety Program). Opposes project labor agreements. |
 | **DBIA** | Design-Build Institute of America | Design-build delivery | Best practices, certification, advocacy for design-build procurement. |
@@ -622,7 +625,7 @@ A construction CFO interacts with many industry associations. The exam expects y
 | **SMACNA** | Sheet Metal and Air Conditioning Contractors' National Association | Sheet metal and HVAC contractors | Technical standards, labor relations. |
 | **NECA** | National Electrical Contractors Association | Electrical contractors | Technical standards, labor relations, safety. |
 | **NASBP** | National Association of Surety Bond Producers | Surety bond agents/brokers | Surety industry advocacy, education for bond producers. |
-| **SIO** | Surety & Fidelity Association of America (now SFAA) | Surety companies | Industry data, advocacy, education. |
+| **SFAA** | The Surety & Fidelity Association of America | Surety companies | Industry data, advocacy, education. |
 | **ConsensusDocs** | ConsensusDocs | Coalition producing contract documents | Alternative to AIA documents; developed collaboratively by 40+ associations (including AGC, ABC, CFMA). Often considered more balanced than AIA documents. |
 | **ENR** | Engineering News-Record | Construction industry media | Top 400 Contractors list, cost indices, industry news. Not an association but an essential industry publication. |
 
@@ -634,16 +637,16 @@ A construction CFO interacts with many industry associations. The exam expects y
 
 ### Question 1
 
-A general contractor is evaluating whether to pursue a $75 million highway bridge project funded by the Federal Highway Administration. The contractor's working capital is $6 million and its current aggregate bonding capacity is $80 million with $50 million currently committed. Which of the following is the MOST significant concern?
+A general contractor is evaluating whether to pursue a $75 million highway bridge project to be awarded directly by a federal agency. The contractor's working capital is $6 million and its current aggregate bonding capacity is $80 million with $50 million currently committed. Which of the following is the MOST significant concern?
 
-A) The contractor's working capital may be insufficient for the single-job bond required
+A) The project likely exceeds both the single-job limit its working capital supports and its remaining aggregate capacity
 B) The contractor cannot bid because federal projects require design-build delivery
 C) The Miller Act does not apply to highway projects
 D) Payment bonds are not required on federal bridge projects
 
 **Answer: A**
 
-**Explanation:** The single-job bond would need to be $75M (100% of contract value for performance and payment bonds). Using the 10x working capital rule of thumb, the contractor's single-job limit would be approximately $60M ($6M x 10). At $75M, this project likely exceeds the contractor's single-job bonding limit. Option B is wrong -- federal highway projects commonly use design-bid-build. Option C is wrong -- the Miller Act applies to all federal construction over $150K. Option D is wrong -- payment bonds are required under the Miller Act.
+**Explanation:** The single-job bond would need to be $75M (100% of contract value for performance and payment bonds). Using the 10x working capital rule of thumb, the contractor's single-job limit would be approximately $60M ($6M x 10). At $75M, this project likely exceeds the contractor's single-job bonding limit. It also exceeds the remaining aggregate capacity: $80M - $50M committed = $30M. Option B is wrong -- federal projects commonly use design-bid-build. Options C and D are wrong -- the Miller Act requires performance and payment bonds on construction contracts awarded by federal agencies over $150K, bridges included. (If a **state** DOT awarded the contract using federal-aid funds, the state's own bonding law would apply instead, and it would normally also require bonds.)
 
 ---
 
@@ -718,7 +721,7 @@ D) The contractor's overhead rate is 25% above the industry benchmark
 
 **Answer: B**
 
-**Explanation:** An EMR of 1.0 represents the industry average. An EMR of 1.25 means the contractor's workers' comp losses are 25% worse than average, resulting in a 25% surcharge on workers' comp premiums. More importantly, many owners set maximum EMR thresholds for prequalification (often 1.0 or lower). A 1.25 EMR would disqualify this contractor from many projects. Option A is backward -- a better safety record would be below 1.0 (e.g., 0.75). EMR has no direct connection to bonding capacity or overhead rates.
+**Explanation:** An EMR of 1.0 represents the industry average. An EMR of 1.25 means the contractor's loss experience is worse than expected for its class, and its workers' comp premium is multiplied by 1.25, a 25% surcharge. More importantly, many owners set maximum EMR thresholds for prequalification (often 1.0 or lower). A 1.25 EMR would disqualify this contractor from many projects. Option A is backward -- a better safety record would be below 1.0 (e.g., 0.75). EMR has no direct connection to bonding capacity or overhead rates.
 
 ---
 
@@ -739,7 +742,7 @@ D) The owner bears all cost overruns since the owner controls the design
 
 ### Question 8
 
-A contractor submits the low bid on a public project but then discovers a significant estimating error that would result in a $400,000 loss. The contractor has submitted a bid bond equal to 5% of its $3 million bid ($150,000). What is the contractor's best financial outcome?
+A contractor submits the low bid on a public project but then discovers that it misjudged labor productivity (an error of judgment, not a clerical mistake), which would result in a $400,000 loss. The contractor has submitted a bid bond equal to 5% of its $3 million bid ($150,000). What is the contractor's best financial outcome?
 
 A) Withdraw the bid and forfeit the $150,000 bid bond
 B) Enter into the contract and absorb the $400,000 loss
@@ -748,7 +751,7 @@ D) Request that the owner increase the contract price by $400,000
 
 **Answer: A**
 
-**Explanation:** This is a classic risk-analysis question. If the contractor enters the contract, it faces a $400,000 loss. If it withdraws, it forfeits only the bid bond of $150,000 -- a $250,000 better outcome. Option C is wrong -- estimating errors are generally NOT grounds for bid withdrawal without penalty (unilateral mistakes are rarely excused unless the error was clerical and obvious). Option D is unrealistic on a competitive public bid. Note: forfeiting a bid bond damages the contractor's reputation with the surety and may affect future bonding, but financially, $150,000 < $400,000.
+**Explanation:** This is a classic risk-analysis question. If the contractor enters the contract, it faces a $400,000 loss. If it withdraws, its exposure is limited to the $150,000 bid bond (often the owner actually recovers the difference to the next bidder, up to that amount) -- at least a $250,000 better outcome. Option C is wrong -- errors of **judgment** are generally NOT grounds for bid withdrawal without penalty. Many states and federal agencies do allow relief for a prompt, well-documented **clerical or mathematical** mistake, so a real contractor should call counsel and its surety at once. Option D is unrealistic on a competitive public bid. Note: forfeiting a bid bond damages the contractor's reputation with the surety and may affect future bonding, but financially, $150,000 < $400,000.
 
 ---
 
@@ -786,11 +789,11 @@ D) No, because contractors with less than $10 million in current assets cannot o
 
 1. **Surety is NOT insurance.** Three parties, expects zero losses, contractor indemnifies the surety.
 2. **Working capital is king** for bonding capacity. Know how to calculate it and apply the multiplier.
-3. **Miller Act** requires performance and payment bonds on federal projects over $150,000.
+3. **Miller Act** requires performance and payment bonds on construction contracts with federal agencies over $150,000; state Little Miller Acts cover state and local contracts.
 4. **Project delivery methods** differ primarily in who bears design risk, when the contractor gets involved, and how price is determined.
 5. **CM at Risk vs. CM as Agent** -- the exam loves this distinction. At Risk = holds contracts, bears risk, provides GMP. Agent = advisor only.
 6. **EMR** affects both insurance cost and prequalification eligibility.
-7. **Audited financials** are required for bonding and most prequalification. Know audited vs. reviewed vs. compiled.
+7. **Audited financials** are commonly required for larger bond programs and prequalifications; reviewed statements often suffice for smaller ones. Know audited vs. reviewed vs. compiled.
 8. **Construction is cyclical.** Interest rates drive private construction; government spending is counter-cyclical.
 9. **CGL excludes** the contractor's own work, professional services, and pollution.
 10. **Payment bonds** protect subs and suppliers on public projects where mechanic's liens are unavailable.

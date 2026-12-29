@@ -1,6 +1,8 @@
 # CCIFP Glossary: Complete Terminology Reference
 
-> **Every term a CCIFP candidate needs to know**, organized alphabetically with plain English and technical definitions. Cross-referenced to relevant domains.
+> **Key terms for a CCIFP candidate**, organized alphabetically with plain English and technical definitions.
+>
+> "Domain" tags refer to this repo's 7 study modules (domain-1 to domain-7), not the exam's 8 official content areas. For the official areas and weights, see the [Study Plan](STUDY-PLAN.md) or the [CCIFP exam content page](https://ccifp.cfma.org/examcontent).
 
 ---
 
@@ -12,19 +14,19 @@
 
 **Additional Insured** — *Domain 1, 5* — A party added to another's insurance policy, gaining coverage under that policy. Owners commonly require GCs to list them as additional insured on CGL policies.
 
-**Aggregate Bonding Capacity** — *Domain 5* — The total dollar value of all uncompleted bonded contracts a surety will support for a contractor at any one time. Rule of thumb: ~10× net worth.
+**Aggregate Bonding Capacity** — *Domain 5* — The total dollar value of all uncompleted bonded contracts a surety will support for a contractor at any one time. Rules of thumb: 10-20× adjusted working capital, also tested at about 10× net worth; the lesser governs.
 
 **Allowance** — *Domain 1* — A dollar amount included in a contract for items not yet fully specified. The actual cost replaces the allowance when the item is selected.
 
-**Alternative Minimum Tax (AMT)** — *Domain 4* — A parallel tax calculation that ensures taxpayers pay at least a minimum amount of tax. For C-corps, replaced by Corporate AMT (CAMT) for large corporations post-Inflation Reduction Act.
+**Alternative Minimum Tax (AMT)** — *Domain 4* — A parallel tax calculation that ensures taxpayers pay at least a minimum amount of tax. The regular corporate AMT was repealed after 2017; a separate Corporate AMT (CAMT) applies to very large corporations from 2023. Individual owners of pass-through contractors can still owe AMT, and PCM is required for AMT on most long-term contracts even when CCM is allowed for regular tax (home and qualifying residential contracts excepted).
 
-**ASC 326 (CECL)** — *Domain 2* — Current Expected Credit Losses. Requires estimation of lifetime expected losses on financial assets (including retention receivables) at inception.
+**ASC 326 (CECL)** — *Domain 2* — Current Expected Credit Losses. Requires an allowance for lifetime expected credit losses on trade receivables and contract assets (including retainage). Private companies: fiscal years beginning after December 15, 2022. [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) lets companies assume current conditions will not change when estimating losses on *current* receivables and contract assets, and lets non-public entities that elect it also consider cash collected after year-end (annual periods beginning after December 15, 2025; early adoption allowed). Long-term retainage is outside that relief.
 
-**ASC 606** — *Domain 2* — Revenue from Contracts with Customers. The current GAAP standard for revenue recognition, replacing ASC 605 and SOP 81-1. Uses a 5-step model. The most tested standard on the CCIFP exam.
+**ASC 606** — *Domain 2* — Revenue from Contracts with Customers. The current GAAP standard for revenue recognition, replacing most of ASC 605 (including SOP 81-1); only the ASC 605-35 loss provision guidance remains. Uses a 5-step model. Central to the Income Recognition area, which is 21% of the exam.
 
 **ASC 842** — *Domain 2* — Leases. Requires lessees to recognize right-of-use assets and lease liabilities for virtually all leases. Significant impact on construction equipment leases.
 
-**ASU 2014-09** — *Domain 2* — The Accounting Standards Update that established ASC 606. Effective for public entities in 2018, private entities in 2019.
+**ASU 2014-09** — *Domain 2* — The Accounting Standards Update that established ASC 606. Effective for calendar-year public entities in 2018 and private entities in 2019, with an optional extra year (2020) under ASU 2020-05 for private entities that had not yet issued statements.
 
 ---
 
@@ -34,13 +36,13 @@
 
 **Backlog** — *Domain 7* — The total value of work under contract but not yet completed. A key indicator of future revenue. Backlog-to-revenue ratio of 1.0-2.0 is typical.
 
-**Bid Bond** — *Domain 1* — A surety bond guaranteeing that a contractor who wins a bid will enter into the contract. Typically 5-10% of bid amount. Forfeited if contractor refuses to sign.
+**Bid Bond** — *Domain 1* — A surety bond guaranteeing that a contractor who wins a bid will enter into the contract and furnish the required bonds. Typically 5-10% of bid amount; federal bid guarantees are at least 20% of the bid, up to $3 million ([FAR 28.101-2](https://www.ecfr.gov/current/title-48/chapter-1/subchapter-E/part-28/subpart-28.1/section-28.101-2)). If the contractor refuses to sign, the surety owes the owner's loss up to the bond amount (or the full amount, if the bond is a forfeiture type).
 
 **Billings in Excess of Costs and Estimated Earnings** — *Domain 2* — See Over-Billing. A current liability on the balance sheet indicating the contractor has billed more than earned.
 
 **BIM (Building Information Modeling)** — *Domain 6* — A digital 3D model-based process for planning, designing, constructing, and managing buildings. 4D adds scheduling; 5D adds cost estimation.
 
-**Bonus Depreciation** — *Domain 4* — Under Section 168(k), allows immediate expensing of a percentage of qualified asset costs. Phasing down from 100% (2022) to 0% (2027+).
+**Bonus Depreciation** — *Domain 4* — Under Section 168(k), allows immediate expensing of a percentage of qualified asset costs. **100%, permanently, for property acquired after January 19, 2025** ([Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf)). The old phase-down (40% in 2025, 20% in 2026, 0% after) applies only to property acquired before January 20, 2025.
 
 **Borrowing Base** — *Domain 7* — The amount a lender will advance on a line of credit, typically calculated as a percentage of eligible receivables (often 75-80%) minus over-billings.
 
@@ -54,7 +56,7 @@
 
 **CCIP (Contractor-Controlled Insurance Program)** — *Domain 1, 5* — A wrap-up insurance program purchased and managed by the general contractor, covering all subs on a project. Compare to OCIP.
 
-**CCM (Completed Contract Method)** — *Domain 4* — A tax accounting method where revenue and costs are recognized only when the contract is complete. Available to small contractors (under $29M threshold) for exempt contracts.
+**CCM (Completed Contract Method)** — *Domain 4* — A tax accounting method where revenue and costs are recognized only when the contract is complete. Available for small contractors' contracts expected to finish within 2 years (gross receipts test: $32M for 2026) and for home and qualifying residential construction contracts of any contractor. Not a GAAP method under ASC 606. A contract is complete at the earlier of (1) customer use **plus** 95% of costs incurred, or (2) final completion and acceptance.
 
 **Certificate of Insurance (COI)** — *Domain 1, 5* — A document proving that a party has insurance coverage. Does not convey additional insured status — that requires an endorsement.
 
@@ -66,17 +68,17 @@
 
 **CM at Risk (Construction Manager at Risk)** — *Domain 1* — A project delivery method where the CM provides pre-construction services and then assumes financial risk by guaranteeing a GMP (Guaranteed Maximum Price).
 
-**Combining Contracts** — *Domain 2* — Under ASC 606, treating multiple contracts as one when negotiated as a package, consideration in one depends on the other, or they represent a single performance obligation.
+**Combining Contracts** — *Domain 2* — Under ASC 606, treating multiple contracts as one when they are entered into at or near the same time with the same customer (or related parties) and any one of these is true: they are negotiated as a package, consideration in one depends on the other, or they represent a single performance obligation.
 
 **Completed Contract Method** — See CCM.
 
-**Constraint (Variable Consideration)** — *Domain 2* — Under ASC 606, variable consideration should only be included in the transaction price when it is "highly probable" that a significant reversal will not occur.
+**Constraint (Variable Consideration)** — *Domain 2* — Under ASC 606, variable consideration is included in the transaction price only to the extent it is **probable** that a significant reversal of cumulative revenue will not occur (606-10-32-11). "Highly probable" is the IFRS 15 wording; US GAAP sets no fixed percentage.
 
-**Contract Asset** — *Domain 2* — Under ASC 606, the right to consideration for goods or services transferred to a customer when that right is conditional on something other than the passage of time. Essentially, under-billings.
+**Contract Asset** — *Domain 2* — Under ASC 606, the right to consideration for goods or services transferred to a customer when that right is conditional on something other than the passage of time. In practice, under-billings plus conditional retainage, presented net with any contract liability on the same contract.
 
 **Contract Liability** — *Domain 2* — Under ASC 606, an obligation to transfer goods or services to a customer for which the entity has received consideration. Essentially, over-billings.
 
-**Contract Modification** — *Domain 2* — A change to an existing contract's scope, price, or both. Under ASC 606, treated either prospectively (new PO) or as cumulative catch-up (no new PO).
+**Contract Modification** — *Domain 2* — A change to an existing contract's scope, price, or both. Under ASC 606: (1) a **separate contract** if it adds distinct goods or services at standalone price, (2) **prospective** treatment if the remaining work is distinct from work done but not priced that way, or (3) **cumulative catch-up** if the remaining work is not distinct (most construction change orders).
 
 **COSO Framework** — *Domain 5* — Committee of Sponsoring Organizations of the Treadway Commission. The standard internal control framework with 5 components: Control Environment, Risk Assessment, Control Activities, Information & Communication, and Monitoring.
 
@@ -94,7 +96,7 @@
 
 ## D
 
-**Davis-Bacon Act** — *Domain 7* — Federal law requiring contractors on federally funded construction projects to pay prevailing wages. Sets minimum wage rates by trade and location.
+**Davis-Bacon Act** — *Domain 7* — Federal law requiring contractors on federal construction contracts over $2,000 to pay prevailing wages set by trade and location. The Davis-Bacon Related Acts extend it to many federally assisted projects. In June 2026 a federal court vacated parts of the 2023 rule update nationwide ([AGC summary](https://www.agc.org/news/2026/06/24/biden-era-effort-expand-davis-bacon-rules-beyond-construction-vacated-federal-court-after-agc-and)).
 
 **DBIA** — *Domain 1* — Design-Build Institute of America. Professional association promoting design-build project delivery.
 
@@ -114,7 +116,7 @@
 
 **Equipment Pool** — *Domain 3* — An internal accounting system where equipment is tracked as a pool with costs charged out to jobs via internal rental rates, creating an internal "profit center."
 
-**ERP (Enterprise Resource Planning)** — *Domain 6* — Integrated business software managing accounting, job costing, project management, HR, and other functions. Construction-specific ERPs: Sage 300 CRE, Viewpoint, CMiC, Procore, Foundation.
+**ERP (Enterprise Resource Planning)** — *Domain 6* — Integrated business software managing accounting, job costing, project management, HR, and other functions. Construction-specific accounting/ERP examples: Sage 300 Construction and Real Estate, Viewpoint (Trimble), CMiC, Foundation. Procore is mainly a project management platform that integrates with these.
 
 **Estimate at Completion (EAC)** — *Domain 3* — In EVM, the projected total cost of the project at completion. Basic formula: BAC / CPI.
 
@@ -124,9 +126,7 @@
 
 ## F
 
-**Fade** — *Domain 2* — The change in estimated gross profit on a contract from period to period. Positive fade = profit improving. Negative fade = profit eroding. A key indicator of estimating accuracy.
-
-**Fluid Compute** — *Domain 6* — A Vercel computing model (not construction-related; included for completeness if encountered in tech contexts).
+**Fade** — *Domain 2* — The change in estimated gross profit on a contract from period to period. **Profit fade** = estimated profit has shrunk. **Profit gain** (or pick-up) = estimated profit has grown. Sign conventions for "positive" and "negative" fade vary, so read the direction from the numbers. A key indicator of estimating accuracy. See [WIP Mastery](WIP-MASTERY.md#9-fade-analysis).
 
 **Form 3115** — *Domain 4* — Application for Change in Accounting Method. Filed when a contractor changes between tax methods (e.g., CCM to PCM, cash to accrual).
 
@@ -140,17 +140,17 @@
 
 **General Conditions** — *Domain 1, 3* — Field overhead costs for a project: superintendent salary, temporary facilities, utilities, site security, cleanup, permits, etc. Not direct labor/materials but directly associated with a specific project.
 
-**GMP (Guaranteed Maximum Price)** — *Domain 1* — A contract type where the contractor guarantees the project will not exceed a stated maximum. Savings may be shared. Common in CM at Risk delivery.
+**GMP (Guaranteed Maximum Price)** — *Domain 1* — A contract type, usually cost-plus with a cap, where the owner pays no more than a stated maximum unless the scope changes; the contractor absorbs the overrun. Savings may be shared. Common in CM at Risk delivery.
 
 **Going Concern** — *Domain 2* — An assumption that the company will continue operating for the foreseeable future. Auditors assess going concern risk, particularly important for construction companies with erratic cash flows.
 
-**Gross Receipts Test** — *Domain 4* — The 3-year average annual gross receipts test determining whether a contractor is "large" or "small" for tax purposes. Threshold: $29M for 2024 (inflation-adjusted).
+**Gross Receipts Test** — *Domain 4* — Average annual gross receipts for the **3 tax years before the current year**, with related entities combined, compared with an indexed amount: $30M (2024), $31M (2025), **$32M (2026)**, **$33M (2027)**. At or under the amount passes. Older study material may show $29M, the 2023 figure.
 
 ---
 
 ## H
 
-**Home Construction Contract** — *Domain 4* — A contract to build a dwelling containing 4 or fewer units. Eligible for CCM regardless of contractor size under Section 460 exception.
+**Home Construction Contract** — *Domain 4* — A contract where 80% or more of estimated total costs are for dwelling units in buildings with 4 or fewer units. Eligible for CCM regardless of contractor size under the Section 460(e) exception. See also Residential Construction Contract.
 
 ---
 
@@ -190,13 +190,13 @@
 
 **Lien Waiver** — *Domain 1, 5* — A document from a contractor, sub, or supplier waiving the right to file a mechanic's lien. Conditional (waives upon payment) or unconditional (waives immediately).
 
-**Liquidated Damages** — *Domain 1, 2* — A predetermined dollar amount per day (or per event) that the contractor owes the owner for late completion. Under ASC 606, treated as variable consideration reducing the transaction price.
+**Liquidated Damages** — *Domain 1, 2* — A predetermined amount per day (or per event) that the contractor owes the owner for late completion. It must be a reasonable estimate of loss, not a penalty. Under ASC 606, treated as variable consideration reducing the transaction price.
 
 **Long-Term Contract** — *Domain 4* — For tax purposes, a contract for the manufacture, building, installation, or construction of property that is not completed within the tax year it's entered into.
 
-**Look-Back Method** — *Domain 4* — Section 460 requirement to recalculate tax on completed PCM contracts using actual (instead of estimated) results and pay/receive interest on the difference. Filed on Form 8697.
+**Look-Back Method** — *Domain 4* — Section 460 requirement to recompute prior-year tax on completed PCM contracts using actual (instead of estimated) results and pay or receive **interest** on the difference, at the IRS overpayment rate in both directions. Filed on Form 8697. Not required for contracts finished within 2 years whose price is no more than the lesser of $1,000,000 or 1% of average gross receipts.
 
-**Loss Contract** — *Domain 2* — A contract where total estimated costs exceed the contract price. Under GAAP, the ENTIRE estimated loss must be recognized immediately when identified — not just the proportional amount.
+**Loss Contract** — *Domain 2* — A contract where total estimated costs exceed the contract price. Under GAAP, the ENTIRE estimated loss must be recognized as soon as it is evident — not just the proportional amount. For tax there is no loss provision; losses are recognized only as costs are incurred.
 
 **Lump Sum Contract** — *Domain 1, 3* — A contract with a fixed total price for the entire scope of work. Risk of cost overruns falls on the contractor.
 
@@ -206,21 +206,23 @@
 
 **Mechanic's Lien** — *Domain 1, 5* — A legal claim against real property by contractors, subs, or suppliers who have not been paid. Laws vary by state. A powerful remedy but requires strict compliance with notice and filing deadlines.
 
-**Miller Act** — *Domain 1* — Federal law requiring performance and payment bonds on federal construction projects over $150,000.
+**Miller Act** — *Domain 1* — Federal law requiring performance and payment bonds on federal construction contracts over $150,000 (the FAR threshold; the statute itself says $100,000). Contracts from $35,000 to $150,000 need alternative payment protection.
 
-**Mobilization** — *Domain 2, 3* — Costs to set up a job site before construction begins: moving equipment, establishing temporary facilities, permits, site preparation. May be capitalized under ASC 340-40 if criteria met.
+**Mobilization** — *Domain 2, 3* — Costs to set up a job site before construction begins: moving equipment, establishing temporary facilities, permits, site preparation. Set-up costs that do not transfer a service to the customer may be capitalized under ASC 340-40 if its three criteria are met.
 
 ---
 
 ## N
 
-**Net Worth** — *Domain 5, 7* — Total equity (assets minus liabilities). The primary driver of bonding capacity. Rule of thumb: bonding capacity ≈ 10× net worth.
+**Net Worth** — *Domain 5, 7* — Total equity (assets minus liabilities). With adjusted working capital, one of the two main measures of bonding capacity. Rule of thumb: about 10× net worth, tested alongside the working capital multiple.
 
 **Nexus** — *Domain 4* — Sufficient connection to a state to require filing tax returns and paying taxes there. Construction job sites create physical nexus. Multi-state contractors face complex nexus issues.
 
 ---
 
 ## O
+
+**OBBBA (One Big Beautiful Bill Act)** — *Domain 4* — P.L. 119-21, signed July 4, 2025. For contractors: permanent 100% bonus depreciation and QBI deduction, higher Section 179 limits, an EBITDA-style Section 163(j) base from 2025, and the residential construction contract exception to PCM.
 
 **OCIP (Owner-Controlled Insurance Program)** — *Domain 1, 5* — A wrap-up insurance program purchased by the project owner covering all contractors. Common on large projects. Also called "wrap-up."
 
@@ -236,7 +238,7 @@
 
 **Payment Bond** — *Domain 1* — A surety bond protecting subcontractors and suppliers by guaranteeing the bonded contractor will pay for labor and materials. Required by the Miller Act on federal projects.
 
-**PCM (Percentage-of-Completion Method)** — *Domain 2, 4* — For GAAP: the legacy method under SOP 81-1 (now ASC 606 input method). For tax: the required method for large contractors (>$29M) on long-term contracts under Section 460.
+**PCM (Percentage-of-Completion Method)** — *Domain 2, 4* — For GAAP: the legacy method under SOP 81-1 (now ASC 606 over-time recognition with an input method). For tax: the method Section 460 requires for long-term contracts unless an exception applies (small contractor with a contract of 2 years or less, or home/residential construction).
 
 **Performance Bond** — *Domain 1* — A surety bond guaranteeing the contractor will complete the work according to the contract. Typically 100% of contract value. Protects the owner.
 
@@ -246,13 +248,13 @@
 
 **Planned Value (PV)** — *Domain 3* — In EVM, the budgeted cost of work scheduled. Also called Budgeted Cost of Work Scheduled (BCWS).
 
-**Pre-Contract Costs** — *Domain 2* — Costs incurred before a contract is awarded. Bid preparation costs are typically expensed. Costs to fulfill a contract may be capitalized under ASC 340-40.
+**Pre-Contract Costs** — *Domain 2* — Costs incurred before a contract is awarded. Bid preparation costs that would be incurred win or lose are expensed. Costs to fulfill a specific anticipated contract may be capitalized under ASC 340-40 if its criteria are met.
 
 **Prequalification** — *Domain 1* — The process by which an owner evaluates potential contractors before allowing them to bid. Considers financial strength, experience, safety record, and bonding capacity.
 
 **Prevailing Wage** — *Domain 7* — Wage rates set by the Department of Labor for specific trades and geographic areas. Required on federally funded projects under the Davis-Bacon Act.
 
-**Provision for Loss** — *Domain 2* — The accounting entry to recognize the full estimated loss on a loss contract. Total Estimated Costs − Contract Price = Total Loss (recognized immediately).
+**Provision for Loss** — *Domain 2* — The entry that brings the loss recognized to date up to the full estimated loss. Provision = (Total Estimated Costs − Contract Price) − loss already recognized through percentage of completion. Reported as a liability.
 
 **P3 (Public-Private Partnership)** — *Domain 1* — A contractual arrangement between a public agency and private sector for financing, building, and/or operating infrastructure. Variations: DBFOM (Design-Build-Finance-Operate-Maintain).
 
@@ -260,7 +262,7 @@
 
 ## Q
 
-**QBI (Qualified Business Income)** — *Domain 4* — Under Section 199A, income from qualified trades or businesses eligible for the 20% pass-through deduction. Construction income generally qualifies (not an SSTB).
+**QBI (Qualified Business Income)** — *Domain 4* — Under Section 199A, income from qualified trades or businesses eligible for the 20% pass-through deduction (now permanent). Construction income generally qualifies (not an SSTB). W-2 wages and guaranteed payments for services are not QBI.
 
 **Quantity Takeoff** — *Domain 3* — The process of measuring quantities of materials, labor, and equipment needed from construction drawings. The foundation of estimating.
 
@@ -268,9 +270,11 @@
 
 ## R
 
-**Retention (Retainage)** — *Domain 1, 2* — A percentage of each progress payment (typically 5-10%) withheld by the owner until project completion. Serves as security for completion. Classified as a receivable; consider CECL impairment.
+**Residential Construction Contract** — *Domain 4* — A contract where 80% or more of estimated costs are for dwelling units, without the 4-unit limit (apartments, condominiums). Exempt from required PCM for contracts entered into in tax years beginning after July 4, 2025, whatever the contractor's size ([Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf)).
 
-**Revenue per Employee** — *Domain 7* — Annual revenue divided by number of employees. A key productivity KPI. CFMA benchmarks vary by contractor type ($200K-$500K+ typical).
+**Retention (Retainage)** — *Domain 1, 2* — A percentage of each progress payment (typically 5-10%; many states cap it) withheld by the owner until a completion milestone. If payment still depends on completing or having work accepted, it is part of the contract asset or liability; it is a **receivable** only when nothing but the passage of time remains ([FASB staff paper, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf)). Either way it is subject to CECL.
+
+**Revenue per Employee** — *Domain 7* — Annual revenue divided by number of employees. A key productivity KPI. Varies widely with how much work is subcontracted; compare with CFMA benchmark data for your contractor type.
 
 ---
 
@@ -278,25 +282,25 @@
 
 **Schedule Performance Index (SPI)** — *Domain 3* — In EVM, EV / PV. Measures schedule efficiency. SPI < 1.0 means behind schedule.
 
-**Section 163(j)** — *Domain 4* — Limits business interest deductions to 30% of ATI. Small business exception for contractors under $29M.
+**Section 163(j)** — *Domain 4* — Limits business interest deductions to business interest income plus 30% of ATI (plus floor plan interest). ATI adds back depreciation and amortization again from 2025. Exempt if the gross receipts test is met ($32M for 2026).
 
-**Section 179** — *Domain 4* — Allows immediate expensing of qualified asset purchases up to an annual limit ($1,160,000 for 2023). Often combined with bonus depreciation.
+**Section 179** — *Domain 4* — Allows immediate expensing of qualified asset purchases up to an annual limit: $2,500,000 (2025), **$2,560,000 (2026)**, $2,640,000 (2027). Phases out dollar for dollar above $4,090,000 of purchases in 2026. Cannot create a loss.
 
-**Section 199A** — *Domain 4* — QBI deduction. 20% of qualified business income from pass-through entities. Subject to W-2 wages and UBIA limitations above income thresholds.
+**Section 199A** — *Domain 4* — QBI deduction. 20% of qualified business income from pass-through entities and sole proprietorships. Permanent since 2025. Subject to W-2 wages and UBIA limitations above income thresholds.
 
-**Section 460** — *Domain 4* — The IRC section governing tax accounting for long-term construction contracts. Requires PCM for large contractors, provides exemptions for small contractors and home construction.
+**Section 460** — *Domain 4* — The IRC section governing tax accounting for long-term contracts. Requires PCM unless an exception applies: small contractors with contracts of 2 years or less, home construction, and (for newer contracts) residential construction.
 
-**Section 481(a) Adjustment** — *Domain 4* — The cumulative adjustment to income when changing accounting methods. Positive adjustments spread over 4 years; negative adjustments taken in year of change.
+**Section 481(a) Adjustment** — *Domain 4* — The cumulative adjustment to income when changing most accounting methods (for example, cash to accrual). Positive adjustments spread over 4 years; negative adjustments taken in year of change. **Changes in long-term contract methods, such as CCM to PCM, are made on a cut-off basis with no Section 481(a) adjustment** (Reg. 1.460-4(g)).
 
 **Segregation of Duties** — *Domain 5* — Internal control principle separating authorization, custody, and record-keeping functions to prevent fraud. Challenging in small construction companies.
 
-**Single Job Limit** — *Domain 5* — The maximum dollar value of any single bonded project a surety will support. Typically 30-50% of aggregate bonding capacity.
+**Single Job Limit** — *Domain 5* — The maximum dollar value of any single bonded project a surety will support. Rule of thumb: about 10× adjusted working capital (range 10-15×), and also judged against the largest job completed successfully.
 
-**Small Contractor Exemption** — *Domain 4* — Contractors with average annual gross receipts of $29M or less (2024, inflation-adjusted) are exempt from mandatory PCM, UNICAP, and certain inventory rules.
+**Small Contractor Exemption** — *Domain 4* — Contractors that pass the gross receipts test ($32M average for 2026, $33M for 2027) are exempt from UNICAP, certain inventory rules, and Section 163(j), and from mandatory PCM on contracts expected to finish within 2 years.
 
 **SOP 81-1** — *Domain 2* — Statement of Position 81-1, "Accounting for Performance of Construction-Type and Certain Production-Type Contracts." The legacy standard superseded by ASC 606. Established percentage-of-completion and completed contract methods.
 
-**SSTB (Specified Service Trade or Business)** — *Domain 4* — Categories of businesses subject to limitations on the QBI deduction (medical, law, accounting, consulting, financial services, etc.). Construction is generally NOT an SSTB.
+**SSTB (Specified Service Trade or Business)** — *Domain 4* — Categories of businesses subject to limitations on the QBI deduction (medical, law, accounting, consulting, financial services, etc.). Construction is NOT an SSTB; engineering and architecture are excluded by statute.
 
 **Subcontractor Default Insurance (SDI)** — *Domain 5* — Insurance that reimburses the GC for costs incurred when a subcontractor defaults. Alternative to requiring sub bonds. Controlled by the GC.
 
@@ -308,9 +312,9 @@
 
 **T&M (Time and Materials)** — *Domain 1, 3* — A contract type where the owner pays for actual labor time (at agreed rates) plus materials cost (plus markup). Often used for small or undefined scope work.
 
-**TCJA (Tax Cuts and Jobs Act)** — *Domain 4* — The 2017 tax reform legislation that significantly impacted construction taxation: raised small contractor threshold, created 199A QBI deduction, expanded bonus depreciation, added 163(j) interest limitation.
+**TCJA (Tax Cuts and Jobs Act)** — *Domain 4* — The 2017 tax reform legislation that significantly impacted construction taxation: raised small contractor threshold, created 199A QBI deduction, expanded bonus depreciation, added 163(j) interest limitation. OBBBA (2025) made most of these permanent.
 
-**10% Method** — *Domain 4* — A simplified long-term contract method where income is deferred until 10% of estimated costs are incurred, then PCM is used for the remainder.
+**10% Method** — *Domain 4* — An elective version of PCM under Section 460(b)(5) where income and costs are deferred until the first year in which at least 10% of estimated total costs have been incurred; that year picks up the cumulative amounts, and PCM applies from then on.
 
 **Transaction Price** — *Domain 2* — Under ASC 606, the amount of consideration a contractor expects to receive in exchange for transferring goods or services. Includes fixed and variable consideration.
 
@@ -322,9 +326,9 @@
 
 **Under-Billing** — *Domain 2* — When earned revenue to date exceeds billings to date. Appears as a **current asset** on the balance sheet (Costs and Estimated Earnings in Excess of Billings). Can indicate cash flow stress.
 
-**UNICAP (Uniform Capitalization Rules)** — *Domain 4* — Section 263A rules requiring capitalization of certain indirect costs to inventory and self-constructed assets. Small contractors (under $29M) are exempt.
+**UNICAP (Uniform Capitalization Rules)** — *Domain 4* — Section 263A rules requiring capitalization of certain indirect costs to inventory and self-constructed assets. Small contractors (at or under $32M average receipts for 2026) are exempt. Long-term contracts on PCM use the similar cost allocation rules of Section 460(c) instead.
 
-**Uninstalled Materials** — *Domain 2* — Materials purchased for a project but not yet incorporated into the work. Generally excluded from the % complete calculation to avoid inflating revenue.
+**Uninstalled Materials** — *Domain 2* — Materials purchased for a project but not yet incorporated into the work. If the customer controls them and the four conditions in ASC 606-10-55-21(b) are met, revenue is recognized equal to their cost (zero margin) and they are left out of the % complete calculation. If the contractor still controls them, they are inventory. Not every uninstalled material qualifies.
 
 **Unit Price Contract** — *Domain 1, 3* — A contract with prices set per unit of work (e.g., $/cubic yard, $/linear foot). Total price varies with actual quantities. Common in heavy/highway construction.
 
@@ -332,7 +336,7 @@
 
 ## V
 
-**Variable Consideration** — *Domain 2* — Under ASC 606, components of the transaction price that are uncertain: incentive payments, claims, change orders, liquidated damages, penalties, bonuses. Subject to constraint.
+**Variable Consideration** — *Domain 2* — Under ASC 606, components of the transaction price that are uncertain: incentive payments, claims, unpriced change orders, liquidated damages, penalties, bonuses. Subject to constraint.
 
 **Variance at Completion (VAC)** — *Domain 3* — In EVM, BAC − EAC. Positive = under budget projection. Negative = over budget projection.
 
@@ -344,7 +348,7 @@
 
 **WIP (Work-in-Progress)** — *Domain 2* — A schedule showing the status of all open contracts: costs, billings, earned revenue, and over/under billing. The single most important financial document in construction accounting.
 
-**Working Capital** — *Domain 5, 7* — Current assets minus current liabilities. A key measure of liquidity and the primary driver of bonding capacity (along with net worth).
+**Working Capital** — *Domain 5, 7* — Current assets minus current liabilities. A key measure of liquidity and, after the surety's adjustments, usually the first driver of bonding capacity (along with net worth).
 
 **Wrap-Up Insurance** — See OCIP/CCIP.
 
@@ -366,7 +370,7 @@
 
 **Zero-Based Budgeting** — *Domain 3, 7* — A budgeting method where every expense must be justified from zero each period, rather than basing the budget on prior-year amounts plus incremental changes. Useful for controlling G&A overhead during revenue declines.
 
-**Zero-Profit Method** — *Domain 2* — Under ASC 606, when the outcome of a contract cannot be reliably estimated, revenue is recognized only to the extent of costs incurred (zero margin). No profit is recognized until the outcome becomes more certain.
+**Zero-Profit Method** — *Domain 2* — Under ASC 606 (606-10-25-37), when progress cannot be reasonably measured but costs are expected to be recovered, revenue is recognized only to the extent of costs incurred (zero margin) until a reasonable measure is available. If a loss is expected, the full loss is recognized.
 
 ---
 
@@ -376,7 +380,7 @@
 
 **Apprenticeship Program** — *Domain 7* — A structured training program combining classroom instruction with on-the-job training for construction craft workers. May be registered with the Department of Labor. Important for addressing the skilled labor shortage.
 
-**Backlog-to-Revenue Ratio** — *Domain 7* — Backlog divided by annual revenue. Indicates how many years of work are under contract. Typical range: 1.0-2.0. Below 1.0 signals a need to win more work; above 2.0 may indicate capacity constraints.
+**Backlog-to-Revenue Ratio** — *Domain 7* — Backlog divided by annual revenue. Indicates how many years of work are under contract. A range of 1.0-2.0 is often quoted, but it varies by trade. Below 1.0 may signal a need to win more work; above 2.0 may indicate capacity constraints.
 
 **Benford's Law** — *Domain 5* — A statistical principle that in naturally occurring number sets, the leading digit "1" appears about 30% of the time, "2" about 17.6%, etc. Used in fraud detection to identify fabricated invoices or journal entries where digit distribution is unnatural.
 
@@ -386,7 +390,7 @@
 
 **Cash Conversion Cycle** — *Domain 7* — The time between paying for materials/labor and collecting payment from the owner. In construction: (days of WIP) + (days of receivables) − (days of payables). Shorter = better cash flow.
 
-**Certified Payroll** — *Domain 7* — A payroll report required on federal (Davis-Bacon) and many state prevailing wage projects. Certifies that workers were paid at or above the prevailing wage rate. Filed weekly with WH-347 form.
+**Certified Payroll** — *Domain 7* — A weekly payroll report and signed statement of compliance required on federal (Davis-Bacon) and many state prevailing wage projects. Certifies that workers were paid at or above the prevailing wage rate. [Form WH-347](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/wh347.pdf) (revised January 2025) is optional; the weekly information is not.
 
 **Contingency** — *Domain 3* — A dollar amount added to a cost estimate to cover unknown risks. Typically 2-10% of estimated direct costs. Should be explicitly tracked and released only as specific risks materialize — not used as a slush fund.
 
@@ -418,19 +422,26 @@
 
 ---
 
-## Numbers & Thresholds (2024-2025)
+## Numbers & Thresholds (2025-2027)
 
-| Threshold | Amount | Significance |
-|-----------|--------|-------------|
-| Small Contractor Gross Receipts | $29M (2024, indexed) | Exemption from PCM, UNICAP |
-| Miller Act Bond Requirement | $150,000 | Federal projects require bonds above this |
-| Section 179 Limit | $1,160,000 (2023) | Maximum immediate expensing |
-| QBI Phase-In (Single) | $191,950 (2024) | W-2/UBIA limitation begins |
-| QBI Phase-In (MFJ) | $383,900 (2024) | W-2/UBIA limitation begins |
-| Section 163(j) ATI Limit | 30% | Business interest deduction cap |
-| Bonus Depreciation (2024) | 60% | Phase-down from 100% |
-| Bonus Depreciation (2025) | 40% | Continuing phase-down |
+| Threshold | 2025 | 2026 | 2027 | Significance |
+|-----------|------|------|------|-------------|
+| Gross Receipts Test | $31M | **$32M** | **$33M** | Exemption from PCM (contracts of 2 years or less), UNICAP, Section 163(j) |
+| Section 179 Limit | $2,500,000 | **$2,560,000** | $2,640,000 | Maximum immediate expensing |
+| Section 179 Phase-Out Start | $4,000,000 | $4,090,000 | $4,230,000 | Reduces the limit dollar for dollar |
+| Bonus Depreciation (acquired after 1/19/2025) | 100% | **100%** | 100% | Permanent |
+| Bonus Depreciation (acquired before 1/20/2025) | 40% | 20% | 0% | By year placed in service |
+| QBI Phase-In (Single) | $197,300 | $201,750 | $208,300 | W-2/UBIA limitation begins |
+| QBI Phase-In (MFJ) | $394,600 | $403,500 | $416,600 | W-2/UBIA limitation begins |
+| Section 163(j) ATI Limit | 30% | 30% | 30% | Business interest deduction cap |
+| Social Security Wage Base | $176,100 | $184,500 | $192,300 | Payroll tax |
+| 1099-NEC/MISC Threshold (payments made in the year) | $600 | **$2,000** | $2,100 | Subcontractor reporting |
+| Miller Act Bond Requirement | $150,000 | $150,000 | Confirm in the FAR | Performance and payment bonds on federal contracts above this |
+
+Sources: [Rev. Proc. 2024-40](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf) and [P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027), [SSA](https://www.ssa.gov/oact/cola/cbb.html), [IRS Pub. 15](https://www.irs.gov/publications/p15). Older exam material may use $29M (2023) or 60% bonus (2024).
 
 ---
 
-*This glossary covers every term referenced across all 7 domain guides. Use it as a quick reference when you encounter unfamiliar terms during study.*
+*This glossary covers terms used across the 7 study modules. Use it as a quick reference when you encounter unfamiliar terms during study.*
+
+*Last Updated: December 2026*

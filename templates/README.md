@@ -6,18 +6,18 @@
 
 ## 1. Personal Study Tracker
 
-Copy this table and update it weekly. Be honest with your scores.
+Copy this table and update it weekly. Be honest with your scores. "Module" means the study files in this repo (`domain-1` to `domain-7`), which are not the same as the 8 official exam domains. The [main README](../README.md#the-8-exam-domains) shows how they line up.
 
-| Week | Dates | Domain Focus | Hours Studied | Flash Cards Reviewed | Practice Q Score | Confidence (1-5) | Notes |
+| Week | Dates | Module Focus | Hours Studied | Flash Cards Reviewed | Practice Q Score | Confidence (1-5) | Notes |
 |------|-------|-------------|---------------|---------------------|-----------------|-------------------|-------|
-| 1 | ___/___–___/___ | Domain 1: General Construction | | | | | |
-| 2 | ___/___–___/___ | Domain 6: IT | | | | | |
-| 3 | ___/___–___/___ | Domain 2: Accounting (Part 1) | | | | | |
-| 4 | ___/___–___/___ | Domain 2: Accounting (Part 2) | | | | | |
-| 5 | ___/___–___/___ | Domain 3: Cost Accounting | | | | | |
-| 6 | ___/___–___/___ | Domain 4: Taxation | | | | | |
-| 7 | ___/___–___/___ | Domain 5: Internal Controls | | | | | |
-| 8 | ___/___–___/___ | Domain 7: Management | | | | | |
+| 1 | ___/___–___/___ | Module 1: General Construction | | | | | |
+| 2 | ___/___–___/___ | Module 6: IT | | | | | |
+| 3 | ___/___–___/___ | Module 2: Accounting (Part 1) | | | | | |
+| 4 | ___/___–___/___ | Module 2: Accounting (Part 2) | | | | | |
+| 5 | ___/___–___/___ | Module 3: Cost Accounting | | | | | |
+| 6 | ___/___–___/___ | Module 4: Taxation + [Legal Guide](../LEGAL-GUIDE.md) | | | | | |
+| 7 | ___/___–___/___ | Module 5: Internal Controls | | | | | |
+| 8 | ___/___–___/___ | Module 7: Management | | | | | |
 | 9 | ___/___–___/___ | Cross-Domain Review | | | | | |
 | 10 | ___/___–___/___ | Practice Exams 1 & 2 | | | | | |
 | 11 | ___/___–___/___ | Practice Exam 3 + Weak Areas | | | | | |
@@ -67,9 +67,9 @@ Use this template to practice WIP calculations. Fill in the calculated columns y
 | Restaurant | 34.78% | $695,652 | $4,348 Over | **($300,000) LOSS** | **($104,348)** * |
 | Warehouse | 80.00% | $6,400,000 | ($200,000) Under | $1,000,000 | $800,000 |
 
-*Restaurant is a loss contract. Recognize the ENTIRE $300,000 loss immediately. Loss to date = costs $800,000 − earned revenue $695,652 = $104,348 recognized, plus additional provision of $195,652 to cover the remaining loss.
+\*Restaurant is a loss contract. Recognize the ENTIRE $300,000 loss immediately, so gross profit to date on the books is ($300,000), not just the ($104,348) from percent complete. Loss to date = costs $800,000 − earned revenue $695,652 = $104,348 recognized, plus additional provision of $195,652 to cover the remaining loss.
 
-**Net over/(under) billing: ($345,652) net under-billed**
+**Net over/(under) billing: ($345,652) net under-billed.** On the balance sheet, do not net between contracts: show under-billings of $850,000 as contract assets and over-billings of $504,348 as contract liabilities.
 
 </details>
 
@@ -91,7 +91,9 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 | 4 | Comfortable — just need review |
 | 5 | Could teach this topic — minimal review needed |
 
-### Domain 1: General Construction Knowledge (~12%)
+### Module 1: General Construction Knowledge
+*Official exam domains: supports Legal 9% and Risk Management 13%*
+
 - [ ] Types of construction (residential, commercial, industrial, heavy/highway): ___/5
 - [ ] Project delivery methods (DBB, DB, CM at Risk, IPD, P3): ___/5
 - [ ] Contractor types and organizational structures: ___/5
@@ -101,9 +103,11 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] Prequalification process: ___/5
 - [ ] Industry associations: ___/5
 
-**Domain 1 Average: ___/5**
+**Module 1 Average: ___/5**
 
-### Domain 2: Accounting & Financial Reporting (~25%)
+### Module 2: Accounting & Financial Reporting
+*Official exam domains: Accounting and Reporting 23% + Income Recognition 21%*
+
 - [ ] ASC 606 — 5-step model: ___/5
 - [ ] ASC 606 — Variable consideration and constraint: ___/5
 - [ ] ASC 606 — Contract modifications: ___/5
@@ -113,6 +117,7 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] Loss contract recognition: ___/5
 - [ ] Fade analysis: ___/5
 - [ ] Joint venture accounting: ___/5
+- [ ] Contract assets and liabilities, including conditional retainage: ___/5
 - [ ] Uninstalled materials: ___/5
 - [ ] Retention accounting: ___/5
 - [ ] Financial statement presentation: ___/5
@@ -120,9 +125,11 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] ASC 326 (CECL): ___/5
 - [ ] Key journal entries: ___/5
 
-**Domain 2 Average: ___/5**
+**Module 2 Average: ___/5**
 
-### Domain 3: Cost Accounting & Budgeting (~15%)
+### Module 3: Cost Accounting & Budgeting
+*Official exam domains: Budgeting and Planning 14%*
+
 - [ ] Job costing systems: ___/5
 - [ ] Direct vs indirect costs: ___/5
 - [ ] Equipment costing (ownership vs operating): ___/5
@@ -133,24 +140,28 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] Overhead allocation: ___/5
 - [ ] Change order management: ___/5
 
-**Domain 3 Average: ___/5**
+**Module 3 Average: ___/5**
 
-### Domain 4: Taxation (~15%)
+### Module 4: Taxation
+*Official exam domains: Taxes 6%*
+
 - [ ] Long-term contract methods (PCM, CCM, 10%): ___/5
-- [ ] Small contractor exemption ($29M threshold): ___/5
+- [ ] Small contractor exemption (3-prior-year average receipts; $32M for 2026, $33M for 2027): ___/5
 - [ ] Look-back interest computation: ___/5
 - [ ] Tax entity selection: ___/5
 - [ ] Section 199A QBI deduction: ___/5
-- [ ] Bonus depreciation phase-down: ___/5
-- [ ] Section 163(j) interest limitation: ___/5
+- [ ] Bonus depreciation (100%, permanent, for property acquired after January 19, 2025) and Section 179: ___/5
+- [ ] Section 163(j) interest limitation (depreciation added back again from 2025): ___/5
 - [ ] Multi-state tax issues (nexus): ___/5
 - [ ] R&D credits in construction: ___/5
 - [ ] Form 3115 method changes: ___/5
 - [ ] K-1 issues for JVs: ___/5
 
-**Domain 4 Average: ___/5**
+**Module 4 Average: ___/5**
 
-### Domain 5: Internal Controls & Risk Management (~12%)
+### Module 5: Internal Controls & Risk Management
+*Official exam domains: Risk Management 13%*
+
 - [ ] COSO framework (5 components): ___/5
 - [ ] Common construction fraud schemes: ___/5
 - [ ] Cash management: ___/5
@@ -160,9 +171,11 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] Cybersecurity threats: ___/5
 - [ ] Segregation of duties: ___/5
 
-**Domain 5 Average: ___/5**
+**Module 5 Average: ___/5**
 
-### Domain 6: Information Technology (~8%)
+### Module 6: Information Technology
+*Official exam domains: Information Technology 7%*
+
 - [ ] Construction ERP systems: ___/5
 - [ ] Estimating software: ___/5
 - [ ] Project management platforms: ___/5
@@ -172,9 +185,11 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] Technology security: ___/5
 - [ ] System integration: ___/5
 
-**Domain 6 Average: ___/5**
+**Module 6 Average: ___/5**
 
-### Domain 7: Management & Organization (~13%)
+### Module 7: Management & Organization
+*Official exam domains: Human Resources 7%; parts of Budgeting and Planning, Legal*
+
 - [ ] Strategic planning: ___/5
 - [ ] Succession planning: ___/5
 - [ ] HR (prevailing wage, unions, labor): ___/5
@@ -184,40 +199,60 @@ Rate yourself 1-5 on each sub-topic. **Focus your study time on 1s and 2s.**
 - [ ] Growth management: ___/5
 - [ ] Exit strategies: ___/5
 
-**Domain 7 Average: ___/5**
+**Module 7 Average: ___/5**
+
+### Legal (official domain, 9%)
+*Study it in the [Legal Guide](../LEGAL-GUIDE.md). Rate it separately so that it is not missed.*
+
+- [ ] Contract types and key clauses (changes, delay, notice, indemnity, pay-if-paid): ___/5
+- [ ] Liens, lien waivers, and payment bond claims (Miller Act and state versions): ___/5
+- [ ] Claims and dispute resolution (negotiation, mediation, arbitration, litigation): ___/5
+- [ ] Prompt payment and retainage rules: ___/5
+- [ ] Employment and wage law (FLSA, Davis-Bacon, worker classification): ___/5
+
+**Legal Average: ___/5**
 
 ### Overall Assessment
 
-| Domain | Weight | My Score | Weighted Score |
-|--------|--------|----------|---------------|
-| 1. General Construction | 12% | ___/5 | ___ |
-| 2. Accounting | 25% | ___/5 | ___ |
-| 3. Cost Accounting | 15% | ___/5 | ___ |
-| 4. Taxation | 15% | ___/5 | ___ |
-| 5. Internal Controls | 12% | ___/5 | ___ |
-| 6. IT | 8% | ___/5 | ___ |
-| 7. Management | 13% | ___/5 | ___ |
-| **Weighted Average** | **100%** | | **___/5** |
+Score yourself on the **official** domains, using the checklist averages above. Weighted score = weight x score.
 
-**Target: 4.0+ weighted average before taking the exam**
+| Official domain | Weight | Use the average from | My Score | Weighted Score |
+|-----------------|--------|----------------------|----------|---------------|
+| Accounting and Reporting | 23% | Module 2 (financial statement, lease, CECL, JV items) | ___/5 | ___ |
+| Income (Revenue) Recognition Methods | 21% | Module 2 (ASC 606 and WIP items) | ___/5 | ___ |
+| Budgeting and Planning | 14% | Module 3; Module 7 (planning, KPIs) | ___/5 | ___ |
+| Risk Management | 13% | Module 5; Module 1 (bonding, insurance) | ___/5 | ___ |
+| Legal | 9% | Legal checklist | ___/5 | ___ |
+| Human Resources | 7% | Module 7 (HR item) | ___/5 | ___ |
+| Information Technology | 7% | Module 6 | ___/5 | ___ |
+| Taxes | 6% | Module 4 | ___/5 | ___ |
+| **Weighted Average** | **100%** | | | **___/5** |
+
+Weights: [ICCIFP exam content](https://ccifp.cfma.org/examcontent), as of December 2026.
+
+**Suggested target: 4.0+ weighted average before taking the exam** (a study goal, not a pass prediction)
 
 ---
 
 ## 4. Practice Exam Score Tracker
 
-| Exam | Date | Domain 1 | Domain 2 | Domain 3 | Domain 4 | Domain 5 | Domain 6 | Domain 7 | Overall | Pass? (≥70%) |
+| Exam | Date | Module 1 | Module 2 | Module 3 | Module 4 | Module 5 | Module 6 | Module 7 | Overall | Met my target? |
 |------|------|----------|----------|----------|----------|----------|----------|----------|---------|-------------|
 | Practice 1 | | ___% | ___% | ___% | ___% | ___% | ___% | ___% | ___% | Y/N |
 | Practice 2 | | ___% | ___% | ___% | ___% | ___% | ___% | ___% | ___% | Y/N |
 | Practice 3 | | ___% | ___% | ___% | ___% | ___% | ___% | ___% | ___% | Y/N |
 
+The practice exams are grouped by module. ICCIFP does not publish a passing percentage, so pick your own target and do not read it as a pass or fail prediction.
+
 **After each practice exam:**
-1. Identify your 3 weakest domains
+1. Identify your 3 weakest modules, and give priority to the ones with the most official weight
 2. Review every question you got wrong — understand WHY
-3. Go back to the domain guide for weak topics
+3. Go back to the study guide for weak topics
 4. Re-study relevant flash cards
 5. Track improvement across attempts
 
 ---
 
-*Print these templates or copy them into your study notebook. Active tracking dramatically improves exam outcomes.*
+*Print these templates or copy them into your study notebook. Tracking your scores shows you where to spend your next hour.*
+
+*Last Updated: December 2026*
