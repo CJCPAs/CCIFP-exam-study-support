@@ -1393,7 +1393,7 @@ A: Year-by-year recalculation: Each prior year's % complete is recalculated usin
 
 **Card 332**
 Q: What is the "de minimis" exception to the look-back method?
-A: No look-back is required for a contract that meets BOTH tests: (1) completed within 2 years of starting, AND (2) gross price not over the LESSER of $1,000,000 or 1% of average annual gross receipts for the 3 prior years. The $1M is not indexed. (IRS instructions use 3 years for contracts entered into after July 4, 2025; sources differ, so check the [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf).) There is also an elective exception when each year's income is within 10% of the look-back amount.
+A: No look-back is required for a contract that meets BOTH tests: (1) completed within 2 years of starting, AND (2) gross price not over the LESSER of $1,000,000 or 1% of average annual gross receipts for the 3 prior years. The $1M is not indexed. (The IRS's December 2025 instructions use 3 years for contracts entered into after July 4, 2025; see the [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf).) There is also an elective exception when each year's income is within 10% of the look-back amount.
 
 **Card 333**
 Q: A contractor buys and places in service a $500K excavator in 2026. What depreciation options are available?

@@ -519,7 +519,7 @@ The taxpayer files Form 8697 for the Year 3 completion year and claims $3,103 in
 
 **1. Small contract exception (mandatory).** Look-back does not apply if **both** are true:
 
-- The contract is completed within 2 years of the contract commencement date (the December 2025 form instructions say 3 years for contracts entered into after July 4, 2025), **and**
+- The contract is completed within 2 years of the contract commencement date (3 years for contracts entered into after July 4, 2025, per the December 2025 [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf)), **and**
 - The gross contract price does not exceed the **lesser of** $1,000,000 **or** 1% of the contractor's average annual gross receipts for the 3 prior tax years
 
 The $1,000,000 figure is **not** indexed for inflation.
