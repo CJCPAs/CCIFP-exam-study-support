@@ -1,5 +1,7 @@
 # Practice Exam 1: Full-Length CCIFP Simulation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 *Last Updated: December 2026. Tax answers use 2026 federal law unless a question says otherwise.*
 
 **Time: 2 hours 15 minutes for 100 questions (the same pace as the actual exam: 200 questions in 4.5 hours). Suggested practice target: 70+ correct.** The 70 is a study goal, not a predicted pass mark: CCIFP does not publish a numeric passing score ([scoring procedure](https://ccifp.cfma.org/procedure-scoring)).

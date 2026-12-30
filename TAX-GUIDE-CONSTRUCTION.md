@@ -1,5 +1,7 @@
 # Tax Guide for Construction Contractors: Complete CCIFP Reference
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > A study reference covering long-term contract accounting for tax, entity selection, federal tax law changes, multi-state issues, and more. Thresholds are shown by tax year; examples use **2026** figures unless they say otherwise. See the Quick Reference table at the end for all key thresholds with sources.
 >
 > **What changed since older editions of this guide:** the One Big Beautiful Bill Act ([P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf), July 4, 2025, "OBBBA") made 100% bonus depreciation and the 20% QBI deduction permanent, restored the EBITDA-style Section 163(j) base, raised Section 179 limits, and widened the Section 460 home construction exception to residential construction. The gross receipts threshold is **$32M for 2026** and **$33M for 2027**. Exam items can lag the law: older study material may still use $29M (the 2023 figure) or 60% bonus (2024).

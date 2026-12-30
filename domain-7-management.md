@@ -1,5 +1,7 @@
 # Domain 7: Management & Organization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 *Last Updated: December 2026*
 
 > **Exam weight:** "Domain 7" is this repo's module number. In the current [CCIFP exam content outline](https://ccifp.cfma.org/examcontent), this material maps mainly to **Budgeting and Planning (14%, about 28 of 200 questions)** and **Human Resources (7%, about 14 questions)**, with the banking and surety parts supporting **Risk Management (13%)**. The "Exam Alert" boxes below are this guide's study suggestions, not statements about actual exam questions. Benchmark ranges are rules of thumb unless a source is linked.

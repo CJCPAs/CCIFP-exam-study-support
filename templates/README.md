@@ -1,5 +1,7 @@
 # Study Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 > **Track your progress, practice WIP calculations, and assess your confidence.** Print these or copy into your own notes.
 
 ---

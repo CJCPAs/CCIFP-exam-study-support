@@ -1,5 +1,7 @@
 # CCIFP Flash Cards: 530 Study Cards
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **Organized by domain, tiered by difficulty.** Format is Q/A for easy import into Anki, Quizlet, or any spaced-repetition app.
 >
 > **Three Tiers:**

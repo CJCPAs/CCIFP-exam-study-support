@@ -1,5 +1,7 @@
 # Practice Exam 3: Final Exam Simulation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 **Last Updated: December 2026**
 
 **Time: 2 hours 15 minutes. Study target: 70+ correct. That target is this guide's own benchmark; CFMA does not publish a passing score.**

@@ -1,5 +1,7 @@
 # CCIFP Formulas Cheat Sheet
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **The calculations most worth knowing for the CCIFP exam.** Print this out, memorize it, and keep it next to you during study sessions.
 >
 > "Domain" numbers here refer to this repo's 7 study modules (domain-1 to domain-7), not the exam's 8 official content areas. For the official areas and weights, see the [Study Plan](STUDY-PLAN.md) or the [CCIFP exam content page](https://ccifp.cfma.org/examcontent). Tax figures are for 2026 unless noted.

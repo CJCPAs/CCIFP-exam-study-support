@@ -1,5 +1,7 @@
 # Domain 5: Internal Controls & Risk Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 *Last Updated: December 2026*
 
 > **Exam weight:** "Domain 5" is this repo's module number. In the current [CCIFP exam content outline](https://ccifp.cfma.org/examcontent), this material maps mainly to **Risk Management (13%, about 26 of 200 questions)**. The contract-term sections also support **Legal (9%)**, and the control sections support **Accounting and Reporting (23%)**. The "Exam Alert" boxes below are this guide's study suggestions, not statements about actual exam questions.

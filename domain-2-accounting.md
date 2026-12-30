@@ -1,5 +1,7 @@
 # Domain 2: Accounting & Financial Reporting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **This guide covers the two highest-weighted official domains on the CCIFP exam:** Accounting and Reporting (23%, about 46 of 200 questions) and Income (Revenue) Recognition Methods (21%, about 42 questions). Together they are **44%** of the exam ([exam content](https://ccifp.cfma.org/examcontent)). "Domain 2" is this repo's module number, not an official domain number. Give this guide the largest share of your study time.
 
 > **Bottom line**: You must know ASC 606's five-step model cold, be able to calculate WIP schedules in your sleep, and understand how construction accounting differs from every other industry.

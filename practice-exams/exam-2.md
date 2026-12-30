@@ -1,5 +1,7 @@
 # Practice Exam 2: Full-Length CCIFP Simulation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 **Last Updated: December 2026**
 
 **Time: 2 hours 15 minutes. This set is meant to be somewhat harder than Exam 1. Study target: 65+ correct. That target is this guide's own benchmark; CFMA does not publish a passing score.**

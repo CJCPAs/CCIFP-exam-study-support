@@ -1,5 +1,7 @@
 # WIP Mastery: A Core CCIFP Topic
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 **If you have time to master only one topic for the CCIFP exam, make it WIP.**
 
 The Work-in-Progress (WIP) schedule is the most important management schedule in construction accounting. It sits inside the two heaviest exam areas, Accounting and Reporting (23%) and Income Recognition (21%), and it also touches risk management, budgeting, and tax ([exam content](https://ccifp.cfma.org/examcontent)). The CCIFP program does not publish question counts by topic, so the "Exam Alert" notes here are study judgments, not official statements.

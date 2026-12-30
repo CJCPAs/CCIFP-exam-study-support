@@ -1,5 +1,7 @@
 # CCIFP 12-Week Study Plan
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **For working professionals.** 1-2 hours per day, 5-6 days per week. Organized by this repo's 7 study modules ("domains" below) and prioritized by the exam's 8 official content areas. Open this on Day 1 and follow it straight through to exam day.
 >
 > **Exam facts (December 2026):** 200 multiple-choice questions in one 4.5-hour session, with questions mixed rather than grouped by topic. No passing percentage is published, so the 70-75% targets below are study goals, not the pass mark. Confirm details in the current Candidate Information Bulletin at [ccifp.cfma.org](https://ccifp.cfma.org/journey-map).

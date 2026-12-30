@@ -1,5 +1,7 @@
 # ASC 606 Revenue Recognition for Construction: Complete Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 ## Table of Contents
 
 1. [Background and Transition](#1-background-and-transition)

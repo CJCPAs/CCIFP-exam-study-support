@@ -1,5 +1,7 @@
 # Domain 4: Taxation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **Bottom line up front:** Taxation for construction contractors is unlike any other industry. The combination of long-term contract methods, look-back interest, multi-state nexus, and entity selection creates a web of interrelated rules that the CCIFP exam tests thoroughly. Official exam weight: **Taxes is 6%, about 12 of 200 questions** ([exam content](https://ccifp.cfma.org/examcontent)). Learn the decision tree and the core calculations here, then put more time into accounting, revenue recognition, budgeting, and risk. ("Domain 4" is this repo's module number, not an official domain number.)
 
 > **Which year?** Figures here are for **tax year 2026** unless labeled, per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). The exam can lag the law. If a question gives a year or a threshold, use what it gives. Older study material may show $25M or $29M receipts limits, bonus depreciation at 60%, or a QBI sunset; all are out of date for 2026.

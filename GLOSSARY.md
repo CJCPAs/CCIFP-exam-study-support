@@ -1,5 +1,7 @@
 # CCIFP Glossary: Complete Terminology Reference
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **Key terms for a CCIFP candidate**, organized alphabetically with plain English and technical definitions.
 >
 > "Domain" tags refer to this repo's 7 study modules (domain-1 to domain-7), not the exam's 8 official content areas. For the official areas and weights, see the [Study Plan](STUDY-PLAN.md) or the [CCIFP exam content page](https://ccifp.cfma.org/examcontent).

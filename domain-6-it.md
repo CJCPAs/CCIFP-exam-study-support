@@ -1,5 +1,7 @@
 # Domain 6: Information Technology
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 *Last Updated: December 2026*
 
 > **Exam weight:** **Information Technology is 7% of the current exam, about 14 of 200 questions** ([exam content outline](https://ccifp.cfma.org/examcontent)). It is one of the smaller domains (Human Resources is also 7% and Taxes is 6%), so limit your study time here. The "Exam Alert" boxes below are this guide's study suggestions, not statements about actual exam questions.

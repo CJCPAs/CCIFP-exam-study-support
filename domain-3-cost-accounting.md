@@ -1,5 +1,7 @@
 # Domain 3: Cost Accounting & Budgeting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **The bridge between estimating and financial reporting.** Domain 3 tests your ability to track costs at the job level, allocate overhead fairly, evaluate equipment decisions, and use variance analysis to predict project outcomes. If Domain 2 is about *reporting* construction financials, Domain 3 is about *generating* the data that makes those reports meaningful.
 
 **Exam weight**: This guide supports mainly the official **Budgeting and Planning** domain (**14%**, about 28 of 200 questions). Job costing and estimates at completion also feed **Accounting and Reporting (23%)** and **Income Recognition (21%)** ([exam content](https://ccifp.cfma.org/examcontent)). "Domain 3" is this repo's module number, not an official domain number.

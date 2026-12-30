@@ -1,5 +1,7 @@
 # Domain 1: General Construction Industry Knowledge
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 This domain tests your understanding of the construction industry itself -- how it works, who the players are, and the financial ecosystem that holds it all together. As a CCIFP candidate, you need to think like a construction CFO: someone who understands not just the numbers, but the business context behind them.
 
 **Where this fits on the exam:** "General industry knowledge" is this repo's study module, not an official exam domain. The CCIFP exam has 200 questions in 8 domains ([exam content](https://ccifp.cfma.org/examcontent)). The bonding, insurance, and prequalification sections here support mainly **Risk Management (13%, about 26 questions)**; the delivery-method, bond-law, and joint-venture sections also support **Legal (9%, about 18 questions)**. The rest is background for every domain.

@@ -1,5 +1,7 @@
 # CCIFP Exam Strategy: Test-Taking Tactics
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 > **The difference between passing and failing isn't just what you know — it's how you take the test.** This guide covers time management, question strategies, and mental models for exam day.
 
 ---
