@@ -1,8 +1,14 @@
-# Domain 7: Management & Organization (~13% of Exam)
+# Domain 7: Management & Organization
 
-> **Construction companies don't fail because they can't build things. They fail because they can't manage growth, plan succession, or maintain banking relationships.** This domain tests the business acumen that separates a contractor who builds well from a contractor who builds a sustainable company.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
 
-Domain 7 is the "everything else" domain — strategy, HR, finance, M&A, and leadership. It's broadly scoped, but the exam questions tend to be practical: What KPIs should management monitor? How does a contractor plan for succession? What covenants does the bank require? If you've worked in construction finance, much of this will feel intuitive.
+*Last Updated: December 2026*
+
+> **Exam weight:** "Domain 7" is this repo's module number. In the current [CCIFP exam content outline](https://ccifp.cfma.org/examcontent), this material maps mainly to **Budgeting and Planning (14%, about 28 of 200 questions)** and **Human Resources (7%, about 14 questions)**, with the banking and surety parts supporting **Risk Management (13%)**. The "Exam Alert" boxes below are this guide's study suggestions, not statements about actual exam questions. Benchmark ranges are rules of thumb unless a source is linked.
+
+> **Construction companies don't fail because they can't build things. They fail because they can't manage growth, plan succession, or maintain banking relationships.** This module covers the business acumen that separates a contractor who builds well from a contractor who builds a sustainable company.
+
+Domain 7 is this repo's "everything else" module — strategy, HR, finance, M&A, and leadership. It's broadly scoped, but study it through practical questions: What KPIs should management monitor? How does a contractor plan for succession? What covenants does the bank require? If you've worked in construction finance, much of this will feel intuitive.
 
 ---
 
@@ -57,7 +63,7 @@ Most contractors are operationally excellent and strategically weak. They're gre
 | **Backlog quality** | Estimated margins on backlog projects | Not all backlog is good backlog |
 | **Book-to-burn ratio** | New contracts won / revenue recognized | >1.0 = growing backlog; <1.0 = shrinking |
 
-> **Exam Alert**: The exam tests backlog as both a strategic metric and a bonding concept. A contractor with 18+ months of backlog may seem healthy, but if they don't have the workforce, bonding capacity, or cash flow to execute it, that backlog becomes a liability.
+> **Exam Alert**: Study backlog as both a strategic metric and a bonding concept. A contractor with 18+ months of backlog may seem healthy, but if they don't have the workforce, bonding capacity, or cash flow to execute it, that backlog becomes a liability.
 
 **Why This Matters**: A contractor with a 6-month backlog and no bids pending is in trouble — even if current projects are profitable. Strategic planning must include backlog development (business development, marketing, estimating capacity) as a core function.
 
@@ -65,7 +71,7 @@ Most contractors are operationally excellent and strategically weak. They're gre
 
 ## 2. Organizational Development
 
-As construction companies grow, their organizational structure must evolve. The exam tests your understanding of common structures and the challenges of organizational growth.
+As construction companies grow, their organizational structure must evolve. Know the common structures and the challenges of organizational growth.
 
 ### Organizational Structures
 
@@ -102,7 +108,7 @@ The most common growth barrier in construction is the **founder who can't delega
 
 ## 3. Succession Planning
 
-Succession planning is one of the most important — and most neglected — topics in construction. The average age of a construction company owner is well over 55, and many have no formal succession plan.
+Succession planning is one of the most important — and most neglected — topics in construction. Many construction company owners are near retirement age without a formal succession plan.
 
 ### Why Succession Planning Is Critical in Construction
 
@@ -110,7 +116,7 @@ Succession planning is one of the most important — and most neglected — topi
 - **Banking relationships** are often personally guaranteed by the owner
 - **Client relationships** may be owner-dependent
 - **Key-person risk** can destroy company value overnight
-- **Timeline**: Effective succession takes **5-10 years** to execute properly
+- **Timeline**: Effective succession often takes **5-10 years** to execute properly (a planning rule of thumb)
 
 ### Succession Options
 
@@ -144,17 +150,17 @@ Construction company valuation for succession purposes must consider:
 - **Earnings sustainability** — Are current earnings representative of future performance?
 - **Working capital needs** — The buyer needs working capital from day one
 
-> **Exam Alert**: ESOP is a heavily tested succession topic. Know that: (1) the selling shareholder can defer capital gains tax by reinvesting in qualified replacement securities (Section 1042 rollover), (2) the company's contributions to the ESOP are tax-deductible, and (3) if the company is an S-corp ESOP, the ESOP's share of income is tax-exempt. These tax benefits make ESOPs attractive for construction companies.
+> **Exam Alert**: Know the ESOP basics: (1) a selling shareholder of a C corporation can defer capital gains tax by reinvesting in qualified replacement property (Section 1042 rollover), (2) the company's contributions to the ESOP are tax-deductible within limits, and (3) if the company is an S-corp ESOP, the ESOP's share of income is exempt from federal income tax (subject to the Section 409(p) anti-abuse rules). Sellers of S corporation stock generally cannot use Section 1042 today; for sales after December 31, 2027, SECURE 2.0 Section 114 lets them defer gain on up to 10% of the sale ([Foley summary](https://www.foley.com/insights/publications/2023/11/secure-2-important-esop-updates/)). These tax benefits make ESOPs attractive for construction companies.
 
 ---
 
 ## 4. Human Resources
 
-Construction is the most labor-intensive major industry. HR challenges directly impact project profitability, safety, and company sustainability.
+Construction is a labor-intensive industry. HR challenges directly impact project profitability, safety, and company sustainability.
 
 ### Craft Labor Recruitment and Retention
 
-The construction labor shortage is the industry's #1 operational challenge. Strategies:
+Finding and keeping skilled craft labor is one of the industry's biggest operational challenges. Strategies:
 
 | Strategy | Description |
 |----------|-------------|
@@ -168,7 +174,7 @@ The construction labor shortage is the industry's #1 operational challenge. Stra
 
 ### Prevailing Wage (Davis-Bacon)
 
-The **Davis-Bacon Act** requires contractors on federal construction projects (over $2,000) to pay workers no less than the locally prevailing wage and fringe benefits.
+The **Davis-Bacon Act** requires contractors on federal construction contracts over $2,000 to pay laborers and mechanics no less than the locally prevailing wage and fringe benefits. The Davis-Bacon *Related Acts* extend this to many federally assisted projects, such as federal-aid highways.
 
 **Key financial implications:**
 
@@ -176,11 +182,27 @@ The **Davis-Bacon Act** requires contractors on federal construction projects (o
 |--------|--------|
 | **Wage determination** | DOL publishes wage rates by trade and geographic area |
 | **Fringe benefits** | Can be paid as cash or bona fide benefits (health insurance, retirement) |
-| **Certified payroll** | Weekly certified payroll reports required (WH-347 form) |
-| **Penalties** | Contract termination, debarment, back-pay liability |
-| **State prevailing wage** | Many states have their own prevailing wage laws (some more stringent) |
+| **Certified payroll** | Weekly certified payroll reports required. [Form WH-347](https://www.dol.gov/agencies/whd/forms/wh347) is optional, but its information is not. Do not show full Social Security numbers |
+| **Penalties** | Withheld payments, contract termination, debarment, back-pay liability; false certifications can bring civil and criminal penalties |
+| **State prevailing wage** | Many states have their own prevailing wage laws (some more stringent, with different dollar thresholds); see the [DOL state list](https://www.dol.gov/agencies/whd/state/prevailing-wages) |
+| **2026 rule change** | On June 24, 2026 a federal court vacated parts of DOL's 2023 rule nationwide: automatic incorporation of omitted clauses, coverage of contractor-operated material suppliers, and some delivery truck drivers. The rest of the rule stands ([AGC summary](https://www.agc.org/news/2026/06/24/biden-era-effort-expand-davis-bacon-rules-beyond-construction-vacated-federal-court-after-agc-and)) |
 
 **Common mistake**: Misclassifying workers at lower-paid classifications to reduce costs. This is a compliance violation with significant financial penalties.
+
+### Payroll Figures and Rules to Know
+
+| Item | 2026 | 2027 |
+|------|------|------|
+| **Social Security wage base** | $184,500 | $192,300 |
+| **1099-NEC/MISC reporting threshold** | $2,000 for NEC and most 1099-MISC payments, such as rents (was $600 for 2025). Royalties stay at $10; attorney gross proceeds at $600 | $2,100 (same exceptions) |
+| **FUTA** | 6.0% on the first $7,000 of wages, usually 0.6% after the state credit; California employers pay a net 2.1% for 2026 because of a credit reduction | Same base and rate; credit-reduction states are set late in the year |
+
+- **FLSA white-collar exemption**: the federal salary floor is $684 per week ($35,568 a year). The higher 2024 levels were vacated in court. States can require more, and the duties test must also be met.
+- **FLSA overtime**: non-exempt workers are due 1.5x their regular rate for hours over 40 in a week. Some states also require daily overtime.
+- **Employee or independent contractor**: DOL announced a new FLSA rule on November 19, 2026. See the [Legal Guide](LEGAL-GUIDE.md#10-employment-and-wage-law); the tax-law test is separate.
+- **"No tax on overtime"** (2025-2028): this is an income tax *deduction* for the employee on the FLSA premium half only, not a payroll tax exemption. For 2026, employers must report the qualified amount in Form W-2, box 12, code TT.
+
+Sources: [SSA contribution and benefit base](https://www.ssa.gov/oact/cola/cbb.html), [IRS Publication 15](https://www.irs.gov/publications/p15), [2026 Schedule A (Form 940)](https://www.irs.gov/pub/irs-pdf/f940sa.pdf), [W-2/W-3 instructions](https://www.irs.gov/pub/irs-pdf/iw2w3.pdf), [FLSA threshold summary](https://www.genovaburns.com/news/labor-law/2026-06-08-2026-changes-to-flsa-overtime-exemption-rules-what-employers-should-know-about-revised-salary-requirements).
 
 ### Union vs. Open Shop
 
@@ -197,7 +219,7 @@ The **Davis-Bacon Act** requires contractors on federal construction projects (o
 ### Immigration and E-Verify
 
 - **E-Verify** is an electronic system to verify employment eligibility
-- Required for federal contractors and in some states for all employers
+- Required on federal contracts that contain the FAR E-Verify clause ([FAR 52.222-54](https://www.acquisition.gov/far/52.222-54)), and by some states for some or all employers
 - **I-9 compliance** is mandatory for all employers — documentation of work authorization
 - Construction is heavily scrutinized due to high immigrant workforce participation
 - Non-compliance penalties include fines and debarment
@@ -219,7 +241,7 @@ The **Davis-Bacon Act** requires contractors on federal construction projects (o
 
 ## 5. Mergers, Acquisitions & Business Valuation
 
-M&A activity in construction is increasing as aging owners seek exits and well-capitalized firms seek growth. The CCIFP exam tests your understanding of valuation methods and due diligence considerations specific to construction.
+M&A activity in construction is increasing as aging owners seek exits and well-capitalized firms seek growth. Know the valuation methods and the due diligence considerations specific to construction.
 
 ### Reasons for M&A in Construction
 
@@ -236,10 +258,10 @@ M&A activity in construction is increasing as aging owners seek exits and well-c
 
 | Method | Approach | Best For | Construction Considerations |
 |--------|----------|----------|---------------------------|
-| **Asset-based (book value)** | Net assets = assets - liabilities | Companies with significant tangible assets; liquidation scenarios | Adjust for under/over-stated assets; equipment FMV vs. book; WIP adjustments; exclude intangibles |
+| **Asset-based (adjusted net assets)** | Net assets at fair value = assets - liabilities | Companies with significant tangible assets; liquidation scenarios | Adjust for under/over-stated assets; equipment FMV vs. book; WIP adjustments; exclude intangibles |
 | **Income approach (capitalization of earnings)** | Value = normalized earnings / capitalization rate | Going-concern valuation; profitable companies | Normalize for owner compensation, one-time items, related-party transactions; use multi-year average |
 | **Income approach (discounted cash flow)** | Present value of projected future cash flows | Companies with predictable cash flow growth | Difficult in construction due to project-based, cyclical nature; backlog provides some visibility |
-| **Market approach (comparable transactions)** | Value based on multiples from similar company sales | When comparable data is available | Limited public comparables; CFMA and industry data help; typical multiples: 3-6x EBITDA for profitable contractors |
+| **Market approach (comparable transactions)** | Value based on multiples from similar company sales | When comparable data is available | Limited public comparables; CFMA and industry data help; multiples vary widely with size, trade, and market (3-6x EBITDA is sometimes quoted, but it is an unverified rule of thumb) |
 
 ### Construction-Specific Due Diligence
 
@@ -344,16 +366,16 @@ Almost every private contractor signs a personal guarantee for their bank line. 
 - **Full recourse** — Guarantor is liable for the entire loan balance
 - **Limited guarantee** — Liability capped at a specific dollar amount
 - **Reducing guarantee** — Guarantee decreases as company equity increases
-- **Joint and several** — If multiple owners guarantee, each is liable for the full amount
-- **Spousal guarantee** — Banks often require the spouse to sign (to prevent asset transfers)
+- **Joint and several** — If multiple owners guarantee this way, each is liable for the full amount
+- **Spousal signature** — A bank generally may *not* require a spouse to sign just because the owner is married. Under Regulation B (Equal Credit Opportunity Act), if the owner qualifies alone, the spouse's signature cannot be required; limited exceptions apply, such as when jointly owned property is relied on or the spouse is also an owner or officer ([12 CFR 1002.7(d)](https://www.consumerfinance.gov/rules-policy/regulations/1002/7/)). Ask counsel before a spouse signs
 
-> **Exam Alert**: Know the common financial covenants (current ratio, debt-to-equity, tangible net worth) and how construction-specific items affect them. For example, over-billings increase current liabilities, which *hurts* both current ratio and working capital. Underbillings increase current assets, which *helps* current ratio but may not be eligible for the borrowing base. Understanding these dynamics is frequently tested.
+> **Exam Alert**: Know the common financial covenants (current ratio, debt-to-equity, tangible net worth) and how construction-specific items affect them. For example, billing ahead adds the same amount to current assets (receivable or cash) and current liabilities (billings in excess), so working capital does not change, but a current ratio above 1.0 falls. $12M / $10M = 1.20 becomes $13M / $11M = 1.18 after $1M of over-billing. If the cash is then used to pay down current liabilities, the ratio recovers; if it is spent on long-term assets, both measures drop. Underbillings count as current assets, but banks often exclude them from the borrowing base and sureties discount them.
 
 ---
 
 ## 7. KPI Development & Benchmarking
 
-Key Performance Indicators (KPIs) translate financial data into actionable management information. The exam tests your knowledge of construction-specific KPIs and how to benchmark them.
+Key Performance Indicators (KPIs) translate financial data into actionable management information. Know the construction-specific KPIs and how to benchmark them.
 
 ### Financial KPIs
 
@@ -373,7 +395,7 @@ Key Performance Indicators (KPIs) translate financial data into actionable manag
 
 | KPI | Calculation | What It Tells You |
 |-----|-------------|------------------|
-| **Backlog ratio** | Backlog / annual revenue | Months of future work |
+| **Backlog ratio** | Backlog / annual revenue | Years of future work (multiply by 12 for months) |
 | **Book-to-burn** | New contracts / revenue recognized | >1.0 = growing; <1.0 = shrinking |
 | **Profit fade** | Current estimated margin - original estimated margin (when negative) | How much margin has eroded from bid |
 | **Profit gain** | Current estimated margin - original estimated margin (when positive) | Margin improvement over bid |
@@ -385,7 +407,7 @@ Key Performance Indicators (KPIs) translate financial data into actionable manag
 
 | KPI | Calculation | Target |
 |-----|-------------|--------|
-| **Experience Modification Rate (EMR)** | Calculated by NCCI from 3-year claims history | <1.00 (below industry average) |
+| **Experience Modification Rate (EMR)** | Calculated by NCCI or a state rating bureau, generally from 3 years of payroll and claims, excluding the most recent year | <1.00 (below industry average) |
 | **Total Recordable Incident Rate (TRIR)** | (Total recordable incidents x 200,000) / total hours worked | Below industry average (varies by trade) |
 | **Days Away, Restricted, or Transferred (DART)** | (DART cases x 200,000) / total hours worked | Below industry average |
 | **Near-miss frequency** | Near-misses reported per period | Higher is better (means people are reporting) |
@@ -403,14 +425,14 @@ Key Performance Indicators (KPIs) translate financial data into actionable manag
 
 ### CFMA Annual Financial Survey
 
-The **CFMA Annual Financial Survey** (now called the Financial Survey of the Construction Industry) is the premier benchmarking resource for construction companies. Published annually by CFMA, it provides:
+CFMA's **Construction Financial Benchmarker** ([cfma.org/benchmarker](https://cfma.org/benchmarker)) is a widely used benchmarking resource built for construction companies. It began in 1989 as the *Annual Financial Survey* and was renamed in 2013. It provides:
 
 - Financial ratios by contractor type (GC, mechanical, electrical, civil, etc.)
 - Revenue-size breakdowns
 - Regional comparisons
 - Trend data over multiple years
 
-**Key benchmarks from the CFMA survey** (approximate, varies by year and type):
+**Illustrative ranges for discussion** (rules of thumb, *not* figures taken from the CFMA survey; pull current numbers for your trade and size from the Benchmarker itself):
 
 | Metric | Typical Range |
 |--------|--------------|
@@ -421,13 +443,13 @@ The **CFMA Annual Financial Survey** (now called the Financial Survey of the Con
 | Revenue per employee | $180K-$450K |
 | Overhead rate | 8-15% |
 
-> **Exam Alert**: The CFMA Financial Survey is specifically referenced in CCIFP study materials. Know that it exists, what it contains, and how contractors use it for benchmarking. You won't need to memorize specific numbers, but you should understand the general ranges for key ratios.
+> **Exam Alert**: Know that the CFMA Benchmarker exists, what it contains, and how contractors use it for benchmarking. Focus on how to compute and interpret each ratio rather than memorizing specific numbers.
 
 ---
 
 ## 8. Growth Management
 
-Growth is good — unmanaged growth kills construction companies. The exam tests your understanding of the constraints and challenges of scaling a construction business.
+Growth is good — unmanaged growth kills construction companies. Know the constraints and challenges of scaling a construction business.
 
 ### Growth Constraints
 
@@ -486,7 +508,7 @@ Every owner will eventually exit the business — the question is whether it's p
 | **External sale (third party)** | Highest | Varies (structure-dependent) | Lower (cultural risk) | 1-3 years |
 | **ESOP** | Moderate-high | Highest (Section 1042 rollover) | High (gradual transition) | 2-5 years |
 | **Management buyout** | Moderate | Moderate | High | 3-5 years |
-| **Liquidation** | Lowest | Lowest (ordinary income on asset sales) | N/A | 1-2 years |
+| **Liquidation** | Lowest | Lowest (depreciation recapture at ordinary rates; possible double tax for a C corporation) | N/A | 1-2 years |
 | **Family transfer** | Gift/estate value | Gift/estate tax planning needed | Variable (depends on family) | 5-10 years |
 
 ### Tax Implications by Exit Method
@@ -494,10 +516,10 @@ Every owner will eventually exit the business — the question is whether it's p
 | Method | Key Tax Considerations |
 |--------|----------------------|
 | **Asset sale** | Seller: ordinary income on recaptured depreciation, capital gains on goodwill. Buyer: step-up in asset basis (good for buyer). |
-| **Stock sale** | Seller: capital gains on entire proceeds (lower rate). Buyer: no step-up in basis (less favorable for buyer). Section 338(h)(10) election can convert stock sale to deemed asset sale. |
-| **ESOP** | Seller: Section 1042 rollover defers capital gains. Company: ESOP contributions are tax-deductible. S-corp ESOP: ESOP's share of S-corp income is exempt from income tax. |
-| **Installment sale** | Seller: spreads gain recognition over payment period (Section 453). Interest income on deferred payments. |
-| **Gift/estate transfer** | Valuation discounts for minority interests and lack of marketability. Gift tax exclusions and lifetime exemption. Generation-skipping transfer tax considerations. |
+| **Stock sale** | Seller: generally capital gain on the excess of proceeds over stock basis (lower rate). Buyer: no step-up in basis (less favorable for buyer). A joint Section 338(h)(10) election can treat the stock sale as an asset sale, but only when a corporation buys at least 80% of an S corporation or of a subsidiary of a consolidated or affiliated group. |
+| **ESOP** | Seller: Section 1042 rollover defers capital gains (C corporation stock). Company: ESOP contributions are tax-deductible. S-corp ESOP: ESOP's share of S-corp income is exempt from income tax. |
+| **Installment sale** | Seller: spreads gain recognition over payment period (Section 453), but depreciation recapture is taxed in the year of sale even if the cash comes later. Interest income on deferred payments. Large balances can trigger an interest charge (Section 453A). |
+| **Gift/estate transfer** | Valuation discounts for minority interests and lack of marketability. Annual gift exclusion ($19,000 per recipient for 2026, $20,000 for 2027) and lifetime estate and gift exemption ($15,000,000 for 2026, $15,480,000 for 2027, with no scheduled sunset; [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). Generation-skipping transfer tax considerations. |
 | **Liquidation** | Ordinary income on depreciation recapture. Capital gains on real estate. Loss of going-concern value. Double taxation for C-corps. |
 
 ### Pre-Sale Optimization
@@ -515,7 +537,7 @@ Steps to maximize company value before an exit:
 | **Invest in systems** | Modern ERP, documented processes, clean data — buyers discount for operational chaos |
 | **Optimize working capital** | Efficient use of capital improves returns and cash flow available to a buyer |
 
-> **Exam Alert**: ESOPs are a favorite exam topic in both Domain 7 (management) and Domain 4 (taxation). Know the Section 1042 rollover requirements: (1) C-corporation stock, (2) ESOP must own 30%+ after sale, (3) seller must reinvest in qualified replacement property within 12 months, (4) seller must have held stock for at least 3 years.
+> **Exam Alert**: ESOPs connect management and taxation, so review them in both modules. Know the main Section 1042 rollover requirements: (1) C-corporation stock that is not publicly traded, (2) ESOP must own 30%+ after sale, (3) seller must reinvest in qualified replacement property in the window from 3 months before to 12 months after the sale, (4) seller must have held stock for at least 3 years.
 
 ---
 
@@ -576,7 +598,7 @@ Effective cash flow communication includes:
 
 **Common mistake**: Project managers who don't understand that "profitable" and "cash-generating" are different things. A project can be very profitable on the WIP schedule while consuming enormous amounts of cash due to retainage, slow payments, and front-loaded costs.
 
-**Why This Matters**: The financial professional who can translate complex financial data into clear, actionable information for operators is invaluable. The exam tests whether you can bridge the gap between accounting data and management decisions.
+**Why This Matters**: The financial professional who can translate complex financial data into clear, actionable information for operators is invaluable. Practice bridging the gap between accounting data and management decisions.
 
 ---
 
@@ -587,12 +609,12 @@ Effective cash flow communication includes:
 | **Strategy** | Backlog is the key strategic metric; monitor book-to-burn ratio |
 | **Organization** | Growth requires delegation; most contractors plateau because the owner can't let go |
 | **Succession** | Takes 5-10 years; ESOP has significant tax advantages; surety/banking transition is critical |
-| **HR** | Labor shortage is #1 challenge; know Davis-Bacon; EMR affects bid eligibility |
+| **HR** | Labor supply is a leading challenge; know Davis-Bacon and the current payroll thresholds; EMR affects bid eligibility |
 | **M&A** | Income approach is primary valuation method; earnouts are common; WIP due diligence is critical |
-| **Banking** | Know common covenants; over-billings hurt current ratio; never surprise your banker |
-| **KPIs** | CFMA Financial Survey is the benchmark source; know key ratios and ranges |
+| **Banking** | Know common covenants; over-billing lowers a current ratio above 1.0 but does not change working capital by itself; never surprise your banker |
+| **KPIs** | The CFMA Construction Financial Benchmarker is the industry benchmark source; know how to compute and read key ratios |
 | **Growth** | Bonding capacity and management depth are the binding constraints |
-| **Exit** | ESOP Section 1042 rollover is heavily tested; asset vs. stock sale has different tax implications |
+| **Exit** | Know the ESOP Section 1042 rollover; asset vs. stock sale has different tax implications |
 | **Leadership** | Monthly WIP review is the most important management meeting |
 
 ---
@@ -613,7 +635,7 @@ D) Gift to family members using lifetime exemption
 
 **B) ESOP with Section 1042 rollover**
 
-An ESOP offers the best combination of tax efficiency and operational continuity for this scenario. The Section 1042 rollover allows the seller to defer capital gains tax by reinvesting in qualified replacement property. The ESOP provides a gradual ownership transition that maintains continuity — existing employees become owners, management stays in place, and the surety and banking relationships continue. The 7-year timeline is adequate for an ESOP implementation. Note that Section 1042 is only available for C-corporation stock. Third-party sale (A) may yield a higher price but is less tax-efficient and creates transition risk. Liquidation (C) destroys going-concern value and creates immediate tax liability. Gifting (D) can be tax-efficient but doesn't generate cash for the owner's retirement.
+An ESOP offers the best combination of tax efficiency and operational continuity for this scenario. The Section 1042 rollover allows the seller to defer capital gains tax by reinvesting in qualified replacement property. The ESOP provides a gradual ownership transition that maintains continuity — existing employees become owners, management stays in place, and the surety and banking relationships continue. The 7-year timeline is adequate for an ESOP implementation. Note that full Section 1042 deferral is available only for C-corporation stock. Third-party sale (A) may yield a higher price but is less tax-efficient and creates transition risk. Liquidation (C) destroys going-concern value and creates immediate tax liability. Gifting (D) can be tax-efficient but doesn't generate cash for the owner's retirement.
 </details>
 
 ### Question 2
@@ -630,24 +652,24 @@ D) Increasing the owner's salary
 
 **B) Converting short-term debt to long-term debt**
 
-Converting short-term debt to long-term reduces current liabilities without affecting current assets, directly improving the current ratio. If $2M of short-term debt is converted to long-term, current liabilities drop to $8M, and the current ratio becomes $12M/$8M = 1.50:1. Option A (aggressive billing) would increase cash (current asset) but also increase over-billings (current liability), potentially having a neutral or negative effect on the ratio depending on collection timing. Option C (equipment purchase) increases a fixed asset (not current) and adds current portion of debt (current liability), likely hurting the ratio. Option D (salary increase) increases expenses and reduces equity but doesn't directly improve current ratio.
+Converting short-term debt to long-term reduces current liabilities without affecting current assets, directly improving the current ratio. If $2M of short-term debt is converted to long-term, current liabilities drop to $8M, and the current ratio becomes $12M/$8M = 1.50:1. Option A (aggressive billing) adds the same amount to current assets (receivables or cash) and current liabilities (over-billings), so a ratio already above 1.0 falls: for example, $13M/$11M = 1.18:1. Option C (equipment purchase) increases a fixed asset (not current) and adds current portion of debt (current liability), likely hurting the ratio. Option D (salary increase) uses cash and makes the ratio worse.
 </details>
 
 ### Question 3
 
 Which of the following is the MOST important benchmarking resource specifically designed for construction companies?
 
-A) Robert Morris Associates Annual Statement Studies
-B) CFMA Annual Financial Survey
+A) RMA Annual Statement Studies
+B) CFMA Construction Financial Benchmarker (formerly the Annual Financial Survey)
 C) Dun & Bradstreet Industry Norms
 D) Bureau of Labor Statistics Occupational Data
 
 <details>
 <summary>Answer</summary>
 
-**B) CFMA Annual Financial Survey**
+**B) CFMA Construction Financial Benchmarker (formerly the Annual Financial Survey)**
 
-The CFMA Annual Financial Survey (Financial Survey of the Construction Industry) is the premier benchmarking resource specifically designed for construction companies. It provides financial ratios, benchmarks, and trend data segmented by contractor type, revenue size, and region. While RMA (A) and D&B (C) provide general industry data that includes construction, the CFMA survey is purpose-built for the construction industry and is specifically referenced in CCIFP study materials. BLS data (D) focuses on labor statistics, not financial benchmarks.
+CFMA's Construction Financial Benchmarker is a benchmarking resource specifically designed for construction companies. It provides financial ratios, benchmarks, and trend data segmented by contractor type, revenue size, and region. While RMA (A) and D&B (C) provide general industry data that includes construction, the CFMA survey is purpose-built for the construction industry. BLS data (D) focuses on labor statistics, not financial benchmarks.
 </details>
 
 ### Question 4
@@ -681,7 +703,7 @@ D) Marketing budget limitations
 
 **C) Management depth — not enough experienced project managers and superintendents to execute the backlog**
 
-The #1 cause of failure in rapidly growing construction companies is taking on more work than the management team can execute. When a company grows from $30M to $75M in three years, it needs roughly 2.5x the project management capacity. Developing experienced PMs takes years — you can't hire your way out of this quickly because new PMs don't know your systems, subcontractors, or company culture. The result: projects are under-managed, costs overrun, quality suffers, safety incidents increase, and client relationships deteriorate. Office space (A) and software (B) are solvable with money. Marketing (D) isn't a constraint when you're growing too fast.
+A leading cause of failure in rapidly growing construction companies is taking on more work than the management team can execute. When a company grows from $30M to $75M in three years, it needs roughly 2.5x the project management capacity. Developing experienced PMs takes years — you can't hire your way out of this quickly because new PMs don't know your systems, subcontractors, or company culture. The result: projects are under-managed, costs overrun, quality suffers, safety incidents increase, and client relationships deteriorate. Office space (A) and software (B) are solvable with money. Marketing (D) isn't a constraint when you're growing too fast.
 </details>
 
 ### Question 6
@@ -715,7 +737,7 @@ D) OSHA violation — apprentice/journeyman classification is a safety issue
 
 **C) Prevailing wage violation — workers were misclassified on the certified payroll, creating a false certification**
 
-Wait — read this carefully. The subcontractor is paying apprentices at apprentice rates (correct payment) but certifying them as journeymen on the certified payroll (false certification). This is a Davis-Bacon violation because the certified payroll is a legal document (WH-347) that must accurately reflect the classification, hours, and rates of all workers. Filing a false certified payroll is a federal offense, regardless of whether workers were actually paid correctly. The subcontractor may be doing this to meet journeyman staffing ratio requirements. The GC is also at risk because GCs are responsible for subcontractor compliance.
+The certified payroll is signed under a statement of compliance and must accurately show the classification, hours, and rates of every worker. Reporting apprentices as journeymen makes that statement false, and it can hide two problems: workers reported as journeymen but not paid the journeyman rate, and a crew that exceeds the allowed apprentice-to-journeyman ratio. Apprentice rates are allowed only for workers individually registered in an approved apprenticeship program and only within that ratio; anyone outside those limits is owed the full rate for the work performed. Falsifying a certified payroll can bring civil or criminal prosecution, whatever the workers were paid, so B is wrong. The prime contractor is also at risk because it is responsible for its subcontractors' compliance ([29 CFR 5.5](https://www.ecfr.gov/current/title-29/subtitle-A/part-5/subpart-A/section-5.5)).
 </details>
 
 ### Question 8
@@ -771,4 +793,4 @@ A 40% increase in the overhead rate (10% to 14%) with flat revenue most commonly
 
 ---
 
-*This study guide covers the major topics in Domain 7. Many of these topics overlap with other domains — banking relationships connect to Domain 5 (internal controls), valuation connects to Domain 2 (accounting), and ESOPs connect to Domain 4 (taxation). On the exam, expect questions that cross domain boundaries.*
+*This study guide covers the major topics in this repo's Domain 7 module. Many of these topics overlap with other domains — banking relationships connect to Domain 5 (internal controls), valuation connects to Domain 2 (accounting), and ESOPs connect to Domain 4 (taxation). The real exam mixes topics rather than grouping them, so practice questions that cross these boundaries.*

@@ -1,5 +1,7 @@
 # ASC 606 Revenue Recognition for Construction: Complete Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
 ## Table of Contents
 
 1. [Background and Transition](#1-background-and-transition)
@@ -18,7 +20,7 @@
 
 ### What ASC 606 Replaced
 
-ASC 606, *Revenue from Contracts with Customers*, replaced a patchwork of industry-specific revenue recognition guidance:
+ASC 606, *Revenue from Contracts with Customers*, replaced a patchwork of industry-specific revenue recognition guidance (IAS 11 is shown for comparison; it was replaced by IFRS 15, not by ASC 606):
 
 | Legacy Standard | Scope | Key Approach |
 |---|---|---|
@@ -48,7 +50,7 @@ The old framework had several problems:
 | Entity Type | Effective Date |
 |---|---|
 | Public business entities | Fiscal years beginning after December 15, 2017 |
-| All other entities (private companies) | Fiscal years beginning after December 15, 2018 |
+| All other entities (private companies) | Fiscal years beginning after December 15, 2018 (optional one-year deferral under ASU 2020-05, to years beginning after December 15, 2019, for entities that had not yet issued financial statements by June 3, 2020) |
 
 **Transition methods available:**
 
@@ -66,8 +68,8 @@ The good news: **less changed than the industry feared.** The fundamental outcom
 | Over-time recognition | Low | Construction still qualifies for over-time recognition in nearly all cases |
 | Cost-to-cost method | Low | Still the most common input method |
 | Completed-contract method | **High** | Eliminated — no longer permitted |
-| Change orders | **Medium** | Now treated as variable consideration with constraint |
-| Claims | **Medium-High** | More restrictive recognition threshold ("highly probable") |
+| Change orders | **Medium** | Approved changes follow the contract modification rules. If the price is not agreed, estimate it as variable consideration subject to the constraint. Unapproved changes first need an enforceable right |
+| Claims | **Medium-High** | Variable consideration; include only to the extent it is probable that a significant reversal will not occur |
 | Combining/segmenting contracts | Medium | New criteria; different from SOP 81-1 |
 | Disclosures | **High** | Significantly expanded requirements |
 | Terminology | Medium | New terms (performance obligation, contract asset/liability) |
@@ -81,7 +83,13 @@ The good news: **less changed than the industry feared.** The fundamental outcom
 | ASU 2016-08 | Principal vs. Agent | Relevant for GC/subcontractor relationships |
 | ASU 2016-10 | Identifying Performance Obligations and Licensing | Clarified when promises are "distinct" |
 | ASU 2016-12 | Narrow-Scope Improvements and Practical Expedients | Transition relief |
-| ASU 2016-20 | Technical Corrections and Improvements | Clarifications |
+| ASU 2016-20 | Technical Corrections and Improvements | Clarifications, including provisions for losses on construction-type contracts (ASC 605-35) |
+| [ASU 2020-05](https://www.wipfli.com/insights/articles/aa-covid-19-summarizing-the-fasb-2020-accounting-standard-updates) | Optional effective date deferral | Extra year for certain private companies |
+| ASU 2021-08 | Contract assets and liabilities acquired in a business combination | The acquirer measures them under ASC 606, not at fair value |
+| [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) | Credit losses on current receivables and current contract assets | Optional CECL relief; effective for annual periods beginning after December 15, 2025 |
+| ASU 2025-07 | Derivative scope refinements; share-based noncash consideration from a customer | Limited relevance; annual periods beginning after December 15, 2026 |
+
+Also read the [FASB Staff Educational Paper on contractor retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf). It does not change GAAP, but it explains when retainage is a receivable and when it is part of the contract asset or liability.
 
 ---
 
@@ -130,7 +138,7 @@ A **contract** exists when ALL five criteria are met:
 
 #### Combining Contracts
 
-Multiple contracts with the same customer (or related parties) must be **combined** and treated as a single contract if ANY of the following are met:
+Multiple contracts entered into at or near the same time with the same customer (or related parties) must be **combined** and treated as a single contract if ANY of the following are met:
 
 1. **Negotiated as a package** with a single commercial objective
 2. **Consideration in one contract depends** on the price or performance of the other contract
@@ -206,14 +214,15 @@ This is where construction gets complex. Variable consideration includes ANY amo
 
 | Type | Description | Example |
 |---|---|---|
-| **Approved change orders** | Scope changes agreed to by owner in writing | Owner approves adding a conference room — $150,000 |
+| **Approved but unpriced change orders** | Scope agreed, price still open. This is a contract modification, and its *price* is estimated as variable consideration. If the price is also agreed, there is nothing variable to estimate (see Section 3) | Owner directs a conference room to be added, price to follow |
 | **Pending change orders** | Scope changes submitted but not yet approved | Contractor submitted change order, owner reviewing |
 | **Unapproved change orders/claims** | Disputes over additional work or changed conditions | Contractor claims differing site conditions entitled it to extra compensation |
 | **Incentive/bonus payments** | Bonuses for early completion or performance targets | $500,000 bonus for completing 30 days early |
 | **Liquidated damages** | Penalties for late completion | $5,000/day penalty for each day past the deadline |
 | **Award fees** | Government contracts with subjective performance evaluations | CPAF contract with fee determination board |
 | **Claims against owner** | Formal claims for additional compensation | Claim for owner-caused delays or acceleration costs |
-| **Retainage** | Amounts withheld pending satisfactory completion | 10% retainage released at substantial completion |
+
+*Retainage is not normally variable consideration.* It is part of the fixed price whose payment is withheld, so it affects balance sheet classification and timing of cash, not the transaction price.
 
 #### Estimating Variable Consideration
 
@@ -228,7 +237,7 @@ For construction, the **most likely amount** is typically used because outcomes 
 
 #### Constraining Variable Consideration
 
-This is a critical concept. Variable consideration is included in the transaction price ONLY to the extent that it is **highly probable** (GAAP) / **highly probable** (IFRS) that a **significant reversal** of cumulative revenue recognized will NOT occur when the uncertainty is resolved.
+This is a critical concept. Variable consideration is included in the transaction price ONLY to the extent that it is **probable** (US GAAP, ASC 606-10-32-11) that a **significant reversal** of cumulative revenue recognized will NOT occur when the uncertainty is resolved. IFRS 15 uses the words "highly probable" for the same test. Under US GAAP, "probable" means *likely to occur*, and [Deloitte's roadmap](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-1-overview/1-6-step-3-determine-transaction) treats the two terms as having the same meaning. Neither standard gives a percentage.
 
 Factors that increase the risk of reversal (and thus call for MORE constraint):
 
@@ -238,7 +247,7 @@ Factors that increase the risk of reversal (and thus call for MORE constraint):
 - Broad range of possible outcomes
 - Practice of offering concessions or changing payment terms
 
-> **Exam Alert:** "Highly probable that a significant reversal will not occur" is a DOUBLE NEGATIVE. In plain English: you must be very confident you will actually receive the money. When in doubt, constrain (exclude) the variable consideration.
+> **Exam Alert:** "Probable that a significant reversal will not occur" is a DOUBLE NEGATIVE. In plain English: it must be likely that you will not have to take the revenue back later. The test is about reversal of *revenue*, not about whether the customer can pay. Include the amount that passes the test, which can be part of the total. Older study material may say "highly probable"; that is the IFRS 15 wording.
 
 *Example:* A contractor submits a $2 million claim for differing site conditions. The owner has not acknowledged the claim. Even if the contractor believes the claim is meritorious, it should likely be **constrained** (excluded from the transaction price) until there is stronger evidence the owner will pay — such as ongoing negotiations, partial agreement, or legal opinion.
 
@@ -247,12 +256,12 @@ Factors that increase the risk of reversal (and thus call for MORE constraint):
 If the time between payment and performance transfer is more than one year AND the financing component is significant, adjust the transaction price. In construction, this is **rarely applicable** because:
 
 - Progress billings typically follow the work schedule
-- Retainage is usually released within a few months of completion
+- Retainage withheld to protect the owner against non-performance, rather than to provide financing, does not create a significant financing component
 - ASC 606 provides a practical expedient: if the period between transfer and payment is one year or less, no adjustment is needed
 
 #### Non-Cash Consideration
 
-Owner-provided materials (e.g., owner purchases and furnishes steel to the GC) should be measured at **fair value** at contract inception and included in the transaction price.
+Owner-provided materials (e.g., owner purchases and furnishes steel to the GC) are included in the transaction price at **fair value** at contract inception **only if the contractor obtains control of them**. If the owner keeps control, leave them out of both the price and the costs.
 
 ---
 
@@ -327,14 +336,14 @@ Current Period Revenue = Revenue to Date − Revenue Previously Recognized
 
 | Exclusion | Reason |
 |---|---|
-| **Uninstalled materials** | Purchasing materials does not represent progress; they must be installed |
-| **Wasted materials** | Abnormal waste is not progress |
-| **Learning curve inefficiencies** | Early-period cost overruns that don't represent proportionate progress |
+| **Uninstalled materials that meet the ASC 606-10-55-21(b) conditions** (Section 4) | Their cost is not proportionate to progress. Take them out of costs incurred, total estimated costs, *and* the price used for the percentage; recognize their revenue at cost |
+| **Wasted materials** | Unexpected waste not reflected in the price is not progress |
+| **Unexpected inefficiencies** | Labor or other cost overruns not reflected in the contract price (ASC 606-10-55-21(a)). Start-up inefficiency that was planned and priced is a normal contract cost |
 | **Subcontractor mobilization payments** | Advance payments before work is performed |
 
-> **Exam Alert:** This is a favorite exam topic. If a contractor buys $1 million of structural steel and stores it on site but has not yet installed it, that $1 million should generally be **excluded** from the cost-to-cost calculation. Including it would artificially inflate the percentage of completion and front-load revenue recognition.
+> **Exam Alert:** This is a favorite exam topic. If a contractor buys $1 million of off-the-shelf equipment and has not yet installed it, including that $1 million in cost-to-cost can inflate the percentage of completion and front-load profit. When the conditions in Section 4 are met, **exclude** it from the percentage and recognize revenue on it equal to its cost.
 
-**The uninstalled materials exception:** If materials are significant and the entity cannot reasonably distinguish costs that contribute to progress, revenue may be recognized equal to the cost of materials (zero-margin approach) — see Section 4.
+**One method, not two:** excluding the materials from the percentage and recognizing revenue on them at cost (zero margin) are two halves of the same method — see Section 4.
 
 #### Measuring Progress: Output Method
 
@@ -414,7 +423,7 @@ The $20,000 catch-up is recognized in the current period.
 Under ASC 606, unapproved change orders are treated as **variable consideration**:
 
 1. Estimate the amount using expected value or most likely amount
-2. Apply the **constraint** — include only if it is highly probable that a significant reversal will not occur
+2. Apply the **constraint** — include only to the extent it is probable that a significant reversal will not occur
 3. Reassess each reporting period
 
 This differs from SOP 81-1, which had separate guidance for "priced" vs. "unpriced" change orders and generally allowed recognition of costs but not profit on unapproved changes if recovery was probable.
@@ -425,7 +434,7 @@ This differs from SOP 81-1, which had separate guidance for "priced" vs. "unpric
 
 ### Loss Contracts
 
-When total estimated costs exceed the transaction price, a loss is expected. Under ASC 606 (consistent with legacy guidance):
+When total estimated costs exceed the transaction price, a loss is expected. The loss provision rules in **ASC 605-35-25-45 to -47** survived ASC 606 and still apply:
 
 > **The ENTIRE estimated loss must be recognized IMMEDIATELY in the period it is identified — not just the proportionate share earned to date.**
 
@@ -452,6 +461,8 @@ Provision for Loss = Expected Loss − Loss Already Recognized Through Normal Re
 | Loss recognized through normal method | ($480,000) (costs $3,680K − revenue $3,200K) |
 | **Additional loss provision needed** | **($720,000)** ($1,200K − $480K) |
 
+The provision also equals Expected Loss × (1 − % Complete): $1,200,000 × 60% = $720,000.
+
 **Journal entry for loss provision:**
 
 ```
@@ -459,43 +470,52 @@ Dr. Loss on Construction Contracts          $720,000
     Cr. Estimated Liability on Contracts (or Provision for Losses)    $720,000
 ```
 
-> **Exam Alert:** This is one of the most commonly tested topics. You MUST recognize the FULL loss immediately. The additional provision equals the total expected loss MINUS the loss already flowing through the normal cost-to-cost calculation.
+> **Exam Alert:** This is one of the most commonly tested topics. You MUST recognize the FULL loss immediately. The additional provision equals the total expected loss MINUS the loss already flowing through the normal cost-to-cost calculation. When you measure the loss, estimate the consideration *without* applying the variable consideration constraint (ASC 605-35-25-46A). An entity may choose, and must apply consistently, whether to test at the contract or the performance obligation level (25-47).
 
 ### Uninstalled Materials
 
-**Default rule:** Exclude uninstalled materials from the cost-to-cost calculation because purchasing materials does not represent meaningful progress toward satisfying the performance obligation.
+**Rule (ASC 606-10-55-21(b)):** when the cost of a good is not proportionate to progress, the best depiction may be to leave it out of the measure of progress and recognize revenue on it only up to its cost (zero margin). This applies when, at contract inception, **all four** conditions are expected to be met:
 
-**Practical application approaches:**
+1. The good is not distinct
+2. The customer is expected to obtain **control** of the good significantly before receiving the related services
+3. Its cost is **significant** relative to total expected costs
+4. The contractor buys it from a **third party** and is not significantly involved in designing and manufacturing it
 
-| Approach | Treatment | When to Use |
-|---|---|---|
-| **Exclude from numerator and denominator** | Remove uninstalled material costs from both costs incurred and estimated total costs | Ideal when material costs are tracked separately |
-| **Zero-margin recognition** | Recognize revenue equal to cost of uninstalled materials (no profit) | When materials are significant and cannot be easily excluded |
+**It is not a blanket exclusion.** Sort uninstalled materials like this:
 
-*Example of zero-margin approach:*
+| Situation | Treatment |
+|---|---|
+| All four conditions met (e.g., elevators delivered to the owner's site) | Remove the cost from the numerator, the denominator, **and** the transaction price; add revenue equal to that cost |
+| Customer controls the material but the conditions are not met (e.g., small or custom-fabricated items) | Ordinary contract cost; include in cost-to-cost |
+| Control has **not** passed (e.g., stock in the contractor's own warehouse that could go to another job) | **Inventory**; no cost of revenue and no revenue yet |
 
-A contractor purchases $2 million of HVAC equipment and stores it on site. The equipment is not yet installed.
+*Example (all four conditions met):* $10,000,000 contract; total estimated costs $8,000,000, including $2,000,000 of HVAC equipment. The equipment has been delivered to the owner's site but not installed. Other costs incurred: $1,500,000.
 
-- Recognize $2 million of revenue (matching the cost) — zero profit margin
-- This prevents the cost from inflating the % complete calculation
-- When the equipment is installed, normal cost-to-cost resumes
+```
+% Complete = 1,500,000 / (8,000,000 - 2,000,000)              = 25%
+Revenue    = 25% x (10,000,000 - 2,000,000) + 2,000,000       = 4,000,000
+Cost       = 1,500,000 + 2,000,000                            = 3,500,000
+Gross profit                                                  =   500,000
+```
 
-> **Exam Alert:** On the exam, if you see a scenario where a contractor purchased expensive materials that are sitting in a warehouse or on site but not yet incorporated into the work, your default should be to EXCLUDE those materials from the % complete calculation.
+The equipment stays at zero margin after installation; the profit is earned on the rest of the work. This follows the FASB's own example (ASC 606-10-55-187 to -192). See [Grant Thornton](https://www.grantthornton.com/content/dam/grantthornton/website/assets/content-page-files/audit/pdfs/2022/revenue-from-contracts-with-customers-updated-220124.pdf) and [Baker Tilly](https://www.bakertilly.com/insights/revenue-recognition-uninstalled-materials) for discussion.
+
+> **Exam Alert:** If the question says significant purchased materials are on site but not installed and should not drive progress, exclude them from **both** the numerator and the denominator, take their cost out of the price before applying the percentage, then add revenue equal to their cost.
 
 ### Claims
 
 Under ASC 606, claims against the owner (for differing site conditions, delays, acceleration, etc.) are treated as **variable consideration**:
 
 1. **Estimate** the claim amount
-2. **Constrain** — include in the transaction price only to the extent it is highly probable that a significant reversal will not occur
+2. **Constrain** — include in the transaction price only to the extent it is probable that a significant reversal will not occur
 3. **Reassess** each reporting period
 
 **Comparison with SOP 81-1:**
 
 | Factor | SOP 81-1 | ASC 606 |
 |---|---|---|
-| Recognition threshold | "Probable" that the claim will result in additional revenue and amount can be reliably estimated | "Highly probable" that a significant reversal will not occur |
-| Practical effect | Lower threshold — claims could be recognized earlier | **Higher threshold** — claims are often constrained longer |
+| Question asked | Is it "probable" that the claim will result in additional revenue, and can the amount be reliably estimated? | Do we have an enforceable basis for the claim, and is it "probable" that a significant reversal of cumulative revenue will not occur? |
+| Practical effect | Focus on recovery of the claim | Focus on **reversal** of revenue. Some or all of a claim can be included; disputed claims are often still constrained |
 | Documentation | Required | Required (and more scrutiny expected) |
 
 **When claims can typically be included (constraint lifted):**
@@ -538,17 +558,19 @@ ASC 606 distinguishes between two types:
 | Bid preparation costs | **Expense as incurred** | Incurred regardless of whether contract is won |
 | Estimating costs | **Expense as incurred** | Not incremental to winning the contract |
 | Sales commissions on won contract | **Capitalize** (if incremental) | Would not have been incurred if contract was not obtained |
-| Legal fees to negotiate contract terms | **Capitalize** (if incremental) | Directly attributable to winning the contract |
+| Legal fees to negotiate or draft the contract | **Expense as incurred** | Normally incurred whether or not the contract is signed, so not incremental. A fee payable *only* on award would be incremental |
 
-**Practical expedient:** If amortization period would be one year or less, the entity may expense incremental costs to obtain a contract as incurred.
+**Practical expedient:** If amortization period would be one year or less, the entity may expense incremental costs to obtain a contract as incurred. The expedient covers costs to *obtain* only, not costs to fulfill.
 
 #### Costs to Fulfill a Contract (ASC 340-40-25)
 
 Capitalize costs to fulfill a contract if ALL three criteria are met:
 
 1. Costs relate **directly** to the contract (or a specific anticipated contract)
-2. Costs generate or enhance **resources** that will be used to satisfy performance obligations
+2. Costs generate or enhance **resources** that will be used to satisfy **future** performance obligations
 3. Costs are expected to be **recovered**
+
+Ordinary labor, material, and subcontract cost for work already performed on an over-time contract is expensed as cost of revenue, not capitalized.
 
 *Examples in construction:*
 
@@ -599,7 +621,7 @@ Dr. Construction Cost of Revenue          $3,400,000
     Cr. Construction in Progress (CIP)                    $3,400,000
 ```
 
-*Alternatively, many contractors use a single entry approach where CIP accumulates costs and recognized profit:*
+*Alternatively, many contractors skip the CIP account and post job costs directly to the income statement:*
 
 ```
 Dr. Construction Costs                    $3,400,000
@@ -669,9 +691,13 @@ Current Assets:
 
 | Term | Definition | Condition |
 |---|---|---|
-| **Accounts Receivable** | Right to consideration that is **unconditional** | Only the passage of time is required before payment is due |
+| **Accounts Receivable** (billed amounts, and retainage where only time remains) | Right to consideration that is **unconditional** | Only the passage of time is required before payment is due |
 | **Contract Asset** | Right to consideration in exchange for goods/services transferred, but right is **conditional** | Something other than the passage of time must occur (e.g., further performance, billing milestone) |
 | **Contract Liability** | Obligation to transfer goods/services for which consideration has been received | Billings exceed revenue earned |
+
+**Retainage** (FASB staff paper, April 2025): if release depends on further performance, completion, or acceptance, it belongs in the contract's **net contract asset or contract liability** even though it has been billed. If only the passage of time remains, it is a **receivable**.
+
+**Presentation:** each contract is shown *net* as one contract asset or one contract liability (ASC 606-10-45-1). Do not offset one contract against a different contract.
 
 ### Loss Contract Provision
 
@@ -712,7 +738,7 @@ Recalculate % complete and recognize cumulative catch-up adjustment
 
 **Contractor believes it is entitled to $500,000 for differing site conditions. The claim is not yet acknowledged by the owner.**
 
-- **If constrained (highly probable criterion NOT met):** Do not include in transaction price. No revenue entry. Continue to recognize costs as incurred.
+- **If constrained (not probable that a significant reversal will be avoided):** Do not include in transaction price. No revenue entry. Continue to recognize costs as incurred.
 - **If constraint is partially lifted** (e.g., owner acknowledges $200,000 is reasonable): Include $200,000 in the transaction price and recalculate.
 
 ### Contract Completion and Final Settlement
@@ -740,7 +766,7 @@ Dr. Cash                                  $XXX
     Cr. Retainage Receivable                          $XXX
 ```
 
-**Close out CIP and Billings (if using those accounts):**
+**Close out CIP and Billings (only under the traditional method in which CIP is *not* relieved each period but accumulates costs *plus* recognized gross profit, so that it equals the contract price at completion):**
 
 ```
 Dr. Billings on Construction              $10,000,000
@@ -751,7 +777,9 @@ Dr. Billings on Construction              $10,000,000
 
 ## 6. ASC 606 Disclosures for Construction
 
-ASC 606 significantly expanded disclosure requirements compared to SOP 81-1. Construction contractors must disclose:
+ASC 606 significantly expanded disclosure requirements compared to SOP 81-1. The full (public company) requirements are below.
+
+> **Nonpublic contractors** may elect to leave much of this out: remaining performance obligations entirely (ASC 606-10-50-16), quantitative disaggregation if revenue is still split by timing of transfer with an explanation of economic factors (50-7), most contract balance detail as long as opening and closing receivables, contract assets, and contract liabilities are given (50-11), some judgments (50-21), and contract cost disclosures (340-40-50-4). See [Deloitte's summary](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-16-nonpublic-entity-elections/16-2-disclosure-elections).
 
 ### Disaggregation of Revenue
 
@@ -811,12 +839,12 @@ Disclose information about judgments and changes in judgments that significantly
 | **Combining contracts** | Combine if "essentially the same as a single project" | Combine if negotiated as package, consideration depends on other, or single PO |
 | **Segmenting contracts** | Segment if separable phases with separate proposals/pricing | Identify distinct performance obligations |
 | **Change orders (approved)** | Add to contract price | Add to transaction price |
-| **Change orders (unapproved)** | Include costs, include revenue only if recovery probable and amount estimable | Treat as variable consideration; include in transaction price only if "highly probable" no significant reversal |
-| **Claims** | Recognize if probable and estimable (lower threshold) | Variable consideration with constraint ("highly probable" — higher threshold) |
-| **Loss contracts** | Recognize entire loss immediately | Same — recognize entire loss immediately |
-| **Uninstalled materials** | Generally included in % complete | Generally excluded from % complete (new default) |
+| **Change orders (unapproved)** | Include costs, include revenue only if recovery probable and amount estimable | Treat as variable consideration; include in transaction price only to the extent it is "probable" that no significant reversal will occur |
+| **Claims** | Recognize if recovery is probable and the amount is reliably estimable | Variable consideration with constraint (probable that no significant reversal will occur) |
+| **Loss contracts** | Recognize entire loss immediately | Same — ASC 605-35 loss guidance was retained |
+| **Uninstalled materials** | Costs not reflecting progress, such as standard materials not yet installed, could be disregarded | Specific four-condition test; if met, excluded from % complete with revenue recognized at cost |
 | **Warranties** | Accrue costs | Distinguish assurance-type (accrue costs) vs. service-type (separate PO) |
-| **Pre-contract costs** | Generally expensed | Capitalize if incremental and meet ASC 340-40 criteria |
+| **Pre-contract costs** | Generally expensed | Capitalize only incremental costs of obtaining a contract, or fulfillment costs meeting all three ASC 340-40 criteria |
 | **Disclosures** | Relatively limited | **Significantly expanded** — disaggregation, contract balances, remaining POs, judgments |
 | **Balance sheet presentation** | "Costs and estimated earnings in excess of billings" / "Billings in excess of costs and estimated earnings" | "Contract assets" / "Contract liabilities" |
 
@@ -830,8 +858,8 @@ GAAP (ASC 606) and tax (IRC Section 460) are **completely separate** frameworks:
 
 | | GAAP (ASC 606) | Tax (IRC § 460) |
 |---|---|---|
-| Method | Over-time (cost-to-cost) or point-in-time | Percentage-of-completion (mandatory for large contracts) or completed-contract (small contractors) |
-| Small contractor exception | None — ASC 606 applies to all entities | Exemption for contracts completed within 2 years by contractors with ≤$29M average annual gross receipts (2024, indexed) |
+| Method | Over-time (cost-to-cost) or point-in-time | Percentage-of-completion (mandatory for larger contractors' non-exempt contracts) or completed-contract and other methods for exempt contracts |
+| Small contractor exception | None — ASC 606 applies to all entities | Exemption for contracts expected to be completed within 2 years by contractors whose average gross receipts for the 3 **prior** tax years are at or under the § 448(c) amount: $31M (2025), **$32M (2026)**, $33M (2027), per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) and [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf). Home construction contracts, and residential construction contracts entered into in tax years beginning after July 4, 2025, are exempt at any contractor size |
 | Completed-contract | **Not available** | Available for exempt contracts |
 
 > **Exam Alert:** The exam may describe a scenario using language that sounds like the completed-contract method. Remember: under GAAP/ASC 606, if the over-time criteria are met, you MUST recognize revenue over time.
@@ -847,13 +875,14 @@ When a project becomes a loss contract, candidates often make one of two errors:
 
 If the exam describes a scenario where significant materials have been purchased but not yet installed:
 
-- **Do NOT include** those materials in the numerator of cost-to-cost
-- The default under ASC 606 is to exclude uninstalled materials
-- This is a change from SOP 81-1, which generally included them
+- Check the four conditions in ASC 606-10-55-21(b), including whether the customer controls the materials
+- If they are met, remove the cost from the numerator, the denominator, **and** the transaction price, then add revenue equal to the cost
+- Removing it from the numerator only is a mistake: it understates progress on the work actually being measured
+- If the contractor still controls the materials, they are inventory, not contract cost
 
 ### Trap 4: Not Constraining Variable Consideration Properly
 
-The constraint requires the entity to be "highly probable" that a significant reversal will NOT occur. Common mistakes:
+The constraint requires that it be **probable** that a significant reversal will NOT occur. Common mistakes:
 
 - Including disputed claims in the transaction price because the contractor "believes" the claim is valid
 - Including bonus/incentive payments before the milestones are likely to be achieved
@@ -874,8 +903,10 @@ Just because a construction project has many activities (excavation, foundation,
 
 ### Trap 7: Confusing "Probable" with "Highly Probable"
 
-- Under SOP 81-1, claims were recognized if recovery was "**probable**" (GAAP probable = likely to occur, generally interpreted as >75%)
-- Under ASC 606, variable consideration is included only if it is "**highly probable**" that a significant reversal will not occur — this is a **higher threshold**
+- US GAAP (ASC 606-10-32-11) says **"probable"**; IFRS 15 says **"highly probable."** They are treated as having the same meaning, because US GAAP "probable" already means *likely to occur*
+- Neither standard sets a percentage, so "more than 75%" is a house policy at best, not a rule
+- What changed from SOP 81-1 is the **question**: from "is recovery of the claim probable?" to "is it probable that recognized revenue will not have to be reversed?"
+- On a US GAAP question, do not reject an amount merely because the facts say "probable" rather than "highly probable"
 
 ### Trap 8: Forgetting the Completed-Contract Method Is Gone
 
@@ -1036,7 +1067,7 @@ Option A would apply only if the modification added distinct goods/services at s
 
 ### Question 6: Uninstalled Materials
 
-*Parker Construction has a $15,000,000 contract. Costs incurred to date are $6,000,000, which includes $1,500,000 of structural steel purchased and stored at the job site but not yet installed. Total estimated costs are $12,000,000.*
+*Parker Construction has a $15,000,000 contract. Costs incurred to date are $6,000,000, which includes $1,500,000 of structural steel purchased and stored at the job site but not yet installed. The steel was bought from a third-party fabricator with no design involvement by Parker, the owner already controls it, and its cost is significant to the contract. Total estimated costs are $12,000,000 (including the steel).*
 
 **What % complete should Parker use for revenue recognition?**
 
@@ -1048,21 +1079,19 @@ D) 57.1%
 <details>
 <summary><strong>Answer</strong></summary>
 
-**A) 37.5%**
+**B) 42.9%**
 
-Under ASC 606, uninstalled materials should generally be excluded from the cost-to-cost calculation.
+The steel meets the ASC 606-10-55-21(b) conditions, so it is removed from **both** sides of the fraction:
 
-Adjusted costs incurred = $6,000,000 − $1,500,000 = $4,500,000
-Adjusted total estimated costs = $12,000,000 − $1,500,000 = $10,500,000 (also remove from denominator since materials have not been installed)
-
-Wait — more precisely, the uninstalled materials are removed from the numerator (costs incurred). The denominator (total estimated costs) still includes the $1,500,000 because those materials WILL eventually be installed and become a cost.
-
-Correct calculation:
 - Costs contributing to progress: $6,000,000 − $1,500,000 = $4,500,000
-- Total estimated costs: $12,000,000
-- % Complete: $4,500,000 / $12,000,000 = **37.5%**
+- Total estimated costs excluding the steel: $12,000,000 − $1,500,000 = $10,500,000
+- % Complete: $4,500,000 / $10,500,000 = **42.9%**
 
-Without excluding uninstalled materials: $6,000,000 / $12,000,000 = 50% — which would overstate progress.
+**Revenue to date:** 42.857% × ($15,000,000 − $1,500,000) + $1,500,000 = **$7,285,714**. Costs to date are $6,000,000, so gross profit is $1,285,714.
+
+- **A (37.5%)** removes the steel from the numerator only ($4.5M / $12M).
+- **C (50.0%)** ignores the issue ($6M / $12M) and overstates progress.
+- **D (57.1%)** removes the steel from the denominator only ($6M / $10.5M).
 
 </details>
 
@@ -1084,7 +1113,7 @@ D) Yes — but only if the contract is profitable
 
 **C) No — the bonus should be constrained due to uncertainty**
 
-Even though the project is currently on schedule, the constraint analysis requires the entity to consider whether it is "highly probable" that a significant reversal will not occur. Key factors supporting constraint:
+Even though the project is currently on schedule, the constraint analysis requires the entity to consider whether it is "probable" that a significant reversal will not occur. Key factors supporting constraint:
 
 - Limited experience with this type of project
 - Weather delays are common in the region (factor outside the entity's influence)
@@ -1204,7 +1233,7 @@ D) Only contracts 1 and 2 should be combined
 
 **B) Yes — they were negotiated as a package with interdependent pricing**
 
-Under ASC 606, contracts with the same customer (or related parties) must be combined if ANY of these criteria are met:
+Under ASC 606, contracts entered into at or near the same time with the same customer (or related parties) must be combined if ANY of these criteria are met:
 - Negotiated as a package with a single commercial objective (**met here**)
 - Consideration in one contract depends on the other (**met here** — pricing reflects concessions)
 - A single performance obligation spans contracts
@@ -1323,7 +1352,7 @@ The completed-contract method (Option C) does not exist under ASC 606. Option A 
 - *Liquidated damages of $10,000/day for delays beyond June 30 (Sterling expects to finish by May 15)*
 - *A standard 1-year workmanship warranty*
 
-*At year-end, Sterling has incurred $18,000,000 of costs. Total estimated costs are $42,000,000. Included in the $18,000,000 is $3,000,000 of curtain wall materials stored on site but not yet installed.*
+*At year-end, Sterling has incurred $18,000,000 of costs. Total estimated costs are $42,000,000. Included in both amounts is $3,000,000 of curtain wall materials, bought from a third party without Sterling's involvement in design or manufacture, controlled by the owner, and stored on site but not yet installed. Assume the ASC 606-10-55-21(b) conditions are met.*
 
 **Determine: (a) the transaction price, (b) the % complete, and (c) the revenue to recognize.**
 
@@ -1333,45 +1362,31 @@ The completed-contract method (Option C) does not exist under ASC 606. Option A 
 **(a) Transaction Price: $50,000,000**
 
 - Base contract: $50,000,000
-- Early completion bonus: **$0** — Sterling believes it is unlikely to be achieved, so it does NOT meet the "highly probable no significant reversal" threshold. Constrained/excluded.
-- Liquidated damages: **$0 adjustment** — Sterling expects to finish by May 15, well before the June 30 deadline. It is highly probable that no liquidated damages will be incurred, so no reduction to the transaction price is needed. (If there were risk of delay, the estimated damages would REDUCE the transaction price.)
+- Early completion bonus: **$0** — Sterling believes it is unlikely to be achieved, so it is not probable that a significant reversal would be avoided. Constrained/excluded.
+- Liquidated damages: **$0 adjustment** — Sterling expects to finish by May 15, well before the June 30 deadline. It is probable that no significant reversal from liquidated damages will occur, so no reduction to the transaction price is needed. (If there were risk of delay, the estimated damages would REDUCE the transaction price.)
 - Warranty: Standard assurance-type — NOT a separate performance obligation. Accrue estimated warranty costs as an expense.
 
 **Transaction price = $50,000,000**
 
 **(b) % Complete: 38.46%**
 
-Must exclude uninstalled materials:
+Remove the uninstalled materials from both numerator and denominator:
 - Adjusted costs incurred: $18,000,000 − $3,000,000 = $15,000,000
-- Total estimated costs (denominator remains $42,000,000 — the materials will eventually be installed and are included in total estimated costs)
-- % Complete: $15,000,000 / $42,000,000 = **35.71%**
-
-Note: An alternative acceptable approach adjusts both numerator and denominator:
-- Adjusted costs incurred: $15,000,000
 - Adjusted total estimated costs: $42,000,000 − $3,000,000 = $39,000,000
 - % Complete: $15,000,000 / $39,000,000 = **38.46%**
 
-The more common exam approach is to remove from the numerator only, keeping the denominator at $42,000,000 (35.71%). However, both methods are defensible. **We will use 35.71% for the revenue calculation below** (the more conservative approach, removing only from the numerator).
+**(c) Revenue to Recognize: $21,076,923**
 
-**(c) Revenue to Recognize**
+- Revenue from progress: 38.4615% × ($50,000,000 − $3,000,000) = $18,076,923
+- Revenue on the curtain wall at cost (zero margin): $3,000,000
+- **Total revenue to date: $21,076,923**
 
-**Using the zero-margin approach for uninstalled materials:**
+**Gross profit to date:**
+- Revenue: $21,076,923
+- Costs recognized: $18,000,000 (including the $3,000,000 of materials)
+- Gross profit: **$3,076,923**
 
-Revenue from progress: 35.71% × $50,000,000 = $17,857,143
-Revenue from uninstalled materials (at cost, zero margin): $3,000,000
-
-**Total revenue to date: $20,857,143**
-
-**Alternatively, using simple exclusion from numerator only (no zero-margin add-back):**
-
-Revenue to date: 35.71% × $50,000,000 = **$17,857,143**
-
-The approach used depends on the entity's policy and what the exam question asks for. If the question says to "exclude uninstalled materials from the % complete calculation" without mentioning zero-margin recognition, use $17,857,143.
-
-**Gross profit to date (using $17,857,143 revenue):**
-Revenue: $17,857,143
-Costs recognized: $15,000,000 (excluding uninstalled materials)
-Gross profit: $2,857,143
+*Common mistakes:* dividing $15,000,000 by the full $42,000,000 (35.71%), or applying the 38.46% to the full $50,000,000 price and then adding $3,000,000 as well, which counts the materials' revenue twice.
 
 </details>
 
@@ -1382,14 +1397,14 @@ Gross profit: $2,857,143
 1. **ASC 606 uses a single 5-step model** — know each step and how it applies to construction
 2. **Construction almost always qualifies for over-time recognition** — the completed-contract method is gone
 3. **Cost-to-cost is the dominant method** — know how to calculate % complete and current period revenue
-4. **Variable consideration must be constrained** — "highly probable no significant reversal" is a high bar
+4. **Variable consideration must be constrained** — include only what is probable not to reverse; watch for the IFRS wording "highly probable"
 5. **Loss contracts require FULL immediate recognition** — not just the proportionate share
-6. **Uninstalled materials are excluded** from % complete by default
+6. **Uninstalled materials** that meet the four conditions come out of the numerator, the denominator, and the price, with revenue recognized at cost
 7. **Terminology changed** — contract asset, contract liability, performance obligation
 8. **Disclosures expanded dramatically** — disaggregation, contract balances, remaining POs, judgments
-9. **Claims are harder to recognize** under ASC 606 than under SOP 81-1
+9. **Claims are variable consideration** — the question is now whether recognized revenue would have to be reversed
 10. **Contract modifications** — learn the decision tree (separate contract vs. cumulative catch-up)
 
 ---
 
-*This guide covers ASC 606 as codified in FASB Accounting Standards Codification Topic 606, Revenue from Contracts with Customers, including subsequent ASU amendments through ASU 2016-20. For the most current guidance, consult the FASB Codification directly.*
+*This guide covers ASC 606 as codified in FASB Accounting Standards Codification Topic 606, Revenue from Contracts with Customers, and the later updates listed in Section 1, as of December 2026. Codification references come from published summaries and firm guidance. For the most current guidance, consult the FASB Codification directly.*

@@ -1,19 +1,29 @@
 # Practice Exam 3: Final Exam Simulation
 
-**Time: 2 hours. This final simulation matches actual exam difficulty. Target: 70+ correct to confirm exam readiness.**
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
 
-This exam is designed to replicate the feel and rigor of the actual CCIFP examination. It includes standalone questions, integrated scenario sets, and calculation-heavy problems. Domain distribution matches the real exam weighting.
+**Last Updated: December 2026**
 
-**Domain Distribution:**
+**Time: 2 hours 15 minutes. Study target: 70+ correct. That target is this guide's own benchmark; CFMA does not publish a passing score.**
+
+This practice exam mixes standalone questions, integrated scenario sets, and calculation problems. All questions are original study questions, not actual exam questions, and nobody outside CFMA can confirm how their difficulty compares with the real exam.
+
+The real exam has 200 questions in 4.5 hours over **eight** domains, mixed rather than grouped by topic. Per the [CCIFP exam content page](https://ccifp.cfma.org/examcontent), the weights are: Accounting and Reporting 23%, Income (Revenue) Recognition Methods 21%, Budgeting and Planning 14%, Risk Management 13%, Legal 9%, Human Resources 7%, Information Technology 7%, Taxes 6%. This set over-weights tax and under-weights revenue recognition, legal, and human resources, so do not read your total as a predicted exam score.
+
+Tax questions use tax year 2026 figures unless the question says otherwise.
+
+**Question distribution (by this repo's seven study modules, not the official outline):**
 - Domain 1 — General Construction: 12 questions
-- Domain 2 — Accounting & Financial Reporting: 25 questions
-- Domain 3 — Cost Accounting & Budgeting: 15 questions
-- Domain 4 — Taxation: 15 questions
-- Domain 5 — Internal Controls & Risk Management: 12 questions
+- Domain 2 — Accounting & Financial Reporting: 26 questions
+- Domain 3 — Cost Accounting & Budgeting: 16 questions
+- Domain 4 — Taxation: 16 questions
+- Domain 5 — Internal Controls & Risk Management: 13 questions
 - Domain 6 — Information Technology: 8 questions
-- Domain 7 — Management: 13 questions
+- Domain 7 — Management: 9 questions
 
-**Difficulty Mix:** ~30 Easy / ~50 Medium / ~20 Hard
+Scenario Set C (Questions 92-95) sits in the Management section but tests Domains 2, 5, 4, and 3, which is why the counts above differ from the section headings.
+
+**Difficulty Mix (our estimate):** ~30 Easy / ~50 Medium / ~20 Hard
 
 ---
 
@@ -22,8 +32,8 @@ This exam is designed to replicate the feel and rigor of the actual CCIFP examin
 **Question 1. [Domain 1]**
 A general contractor enters into a contract where the owner agrees to reimburse all documented project costs plus a fixed fee of $250,000. Which type of contract is this?
 
-A) Lump-sum contract
-B) Cost-plus with a fixed fee
+A) Cost-plus with a fixed fee
+B) Lump-sum contract
 C) Guaranteed maximum price (GMP)
 D) Unit-price contract
 
@@ -31,9 +41,9 @@ D) Unit-price contract
 In the Design-Build delivery method, what is the PRIMARY advantage to the owner?
 
 A) The owner retains full control over design decisions throughout construction
-B) A single entity is responsible for both design and construction, reducing coordination risk
+B) The owner can select the lowest bidder for each trade separately
 C) The total project cost is always lower than other delivery methods
-D) The owner can select the lowest bidder for each trade separately
+D) A single entity is responsible for both design and construction, reducing coordination risk
 
 **Question 3. [Domain 1]**
 A surety bond that guarantees the contractor will pay all subcontractors, laborers, and material suppliers is called a:
@@ -55,9 +65,9 @@ D) The contractor must reduce the GMP to $8.2 million
 What does the term "substantial completion" mean in construction?
 
 A) The project is 100% finished with no remaining punch list items
-B) The project is sufficiently complete for the owner to occupy or use it for its intended purpose
+B) The architect has issued the final certificate of payment
 C) The contractor has incurred at least 95% of total estimated costs
-D) The architect has issued the final certificate of payment
+D) The project is sufficiently complete for the owner to occupy or use it for its intended purpose
 
 **Question 6. [Domain 1]**
 A project manager notices that productivity on a concrete pour is 30% below the estimated rate. The project is currently 40% complete. What is the MOST appropriate first response?
@@ -70,8 +80,8 @@ D) Add additional labor crews to make up lost time
 **Question 7. [Domain 1]**
 Which scheduling method uses a network diagram to identify the longest path through a project and determine the minimum project duration?
 
-A) Gantt chart
-B) Critical Path Method (CPM)
+A) Critical Path Method (CPM)
+B) Gantt chart
 C) Last Planner System
 D) Earned Value Management
 
@@ -79,15 +89,15 @@ D) Earned Value Management
 On a federal project subject to the Davis-Bacon Act, a contractor must:
 
 A) Use only union labor
-B) Pay no less than the locally prevailing wages and fringe benefits
+B) Provide health insurance to all workers
 C) Hire a minimum percentage of local workers
-D) Provide health insurance to all workers
+D) Pay no less than the locally prevailing wages and fringe benefits
 
 **Question 9. [Domain 1]**
 A contractor self-performs 35% of the work on a project and subcontracts the remaining 65%. From a risk management perspective, what is the contractor's PRIMARY exposure on the subcontracted work?
 
-A) The contractor has no exposure because subcontractors carry their own insurance
-B) The contractor remains fully responsible to the owner for the subcontractors' work
+A) The contractor remains fully responsible to the owner for the subcontractors' work
+B) The contractor has no exposure because subcontractors carry their own insurance
 C) The contractor is only liable if the subcontractor is uninsured
 D) Risk transfers entirely to the subcontractor upon signing the subcontract agreement
 
@@ -122,8 +132,8 @@ D) Funds held in escrow by the surety company
 **Question 13. [Domain 2]**
 Under ASC 606, what is the FIRST step in the five-step revenue recognition model?
 
-A) Determine the transaction price
-B) Identify the contract with a customer
+A) Identify the contract with a customer
+B) Determine the transaction price
 C) Identify the performance obligations in the contract
 D) Allocate the transaction price to performance obligations
 
@@ -172,9 +182,9 @@ D) When the contractor elects the over-time method in its accounting policy
 An unapproved change order for $300,000 has been submitted on a project. The contractor believes approval is probable and the amount can be reliably estimated. Under ASC 606, how should this be treated?
 
 A) Ignore it entirely until formal approval is received
-B) Include it as variable consideration if it is probable that a significant reversal will not occur
+B) Record it as a receivable and debit accounts receivable
 C) Recognize the full $300,000 immediately as revenue
-D) Record it as a receivable and debit accounts receivable
+D) Include it as variable consideration if it is probable that a significant reversal will not occur
 
 **Question 19. [Domain 2]**
 A contractor identifies that a single construction contract contains two distinct performance obligations: building construction and ongoing maintenance for 3 years. Under ASC 606, the transaction price should be:
@@ -188,25 +198,25 @@ D) Split 50/50 between the two obligations
 Which of the following is a contract asset under ASC 606?
 
 A) Billings in excess of costs and estimated earnings
-B) Recognized revenue in excess of billings (under-billings)
-C) Cash received in advance of work performed
+B) Cash received in advance of work performed
+C) Recognized revenue in excess of billings (under-billings)
 D) Retainage payable to subcontractors
 
 **Question 21. [Domain 2]**
-A contractor discovers that total estimated costs on a contract will exceed the contract price by $150,000. Under ASC 606, how should this anticipated loss be handled?
+A contractor discovers that total estimated costs on a contract will exceed the contract price by $150,000. Under US GAAP, how should this anticipated loss be handled?
 
 A) The loss is recognized only when the contract is complete
-B) The full amount of the anticipated loss must be recognized immediately in the current period
+B) The loss is reported as an extraordinary item on the income statement
 C) The loss is spread proportionally over the remaining life of the contract
-D) The loss is reported as an extraordinary item on the income statement
+D) The full amount of the anticipated loss must be recognized immediately in the current period
 
 **Question 22. [Domain 2]**
 On a WIP schedule, "profit fade" occurs when:
 
 A) A project's estimated gross profit increases over time
-B) A project's estimated gross profit decreases from one reporting period to the next
+B) The contractor changes from PCM to completed-contract method
 C) Billings consistently exceed costs incurred
-D) The contractor changes from PCM to completed-contract method
+D) A project's estimated gross profit decreases from one reporting period to the next
 
 **Question 23. [Domain 2]**
 A contractor has the following aggregate WIP position across all open projects:
@@ -219,15 +229,15 @@ A contractor has the following aggregate WIP position across all open projects:
 How should these amounts be presented on the balance sheet?
 
 A) Net the amounts and report a single asset of $400,000
-B) Report under-billings as a current asset and over-billings as a current liability separately
-C) Report the net amount in retained earnings
+B) Report the net amount in retained earnings
+C) Report under-billings as a current asset and over-billings as a current liability separately
 D) Report both amounts in a single "WIP" line item
 
 **Question 24. [Domain 2]**
-Which financial statement ratio is MOST important to a surety evaluating a contractor for bonding capacity?
+Which financial measure do sureties MOST commonly use as the starting point for setting a contractor's bonding capacity?
 
 A) Current ratio
-B) Working capital turnover
+B) Working capital, as adjusted by the surety
 C) Debt-to-equity ratio
 D) Accounts receivable turnover
 
@@ -235,9 +245,9 @@ D) Accounts receivable turnover
 A subcontractor bills the general contractor $500,000 for work in place. The general contractor withholds 10% retainage. What journal entry does the general contractor record?
 
 A) Debit Job Cost $500,000; Credit Accounts Payable $500,000
-B) Debit Job Cost $500,000; Credit Accounts Payable $450,000; Credit Retainage Payable $50,000
+B) Debit Job Cost $500,000; Credit Cash $450,000; Credit Retainage Payable $50,000
 C) Debit Job Cost $450,000; Credit Accounts Payable $450,000
-D) Debit Job Cost $500,000; Credit Cash $450,000; Credit Retainage Payable $50,000
+D) Debit Job Cost $500,000; Credit Accounts Payable $450,000; Credit Retainage Payable $50,000
 
 **Question 26. [Domain 2]**
 Under ASC 606, pre-contract costs such as bid preparation and proposal development costs should be:
@@ -259,9 +269,9 @@ A contractor has three open projects with the following gross profit (loss) reco
 What is the net gross profit from contracts on the income statement?
 
 A) $420,000
-B) $645,000
+B) $310,000
 C) $730,000
-D) $310,000
+D) $645,000
 
 **Question 28. [Domain 2]**
 What is the purpose of a "cost-to-complete" review in the context of WIP preparation?
@@ -272,7 +282,7 @@ C) To reconcile bank statements to job cost reports
 D) To calculate retainage receivable on each open project
 
 **Question 29. [Domain 2]**
-A construction joint venture (JV) is formed between two contractors who each own 50%. The JV is a separate legal entity. Under GAAP, how does each venturer typically report its interest?
+A construction joint venture (JV) is formed between two contractors who each own 50%. The JV is a corporation, and neither venturer controls it. Under US GAAP, how does each venturer typically report its interest?
 
 A) Full consolidation of the JV's financial statements
 B) Proportionate consolidation of the JV's assets and liabilities
@@ -346,10 +356,10 @@ C) No impact on working capital
 D) Net asset of $3,500,000 from WIP
 
 **Question 36. [Domain 2]**
-A contractor modifies an existing contract by adding a new wing to a building for an additional $2.5 million. The new wing requires significantly different construction techniques and materials from the original building. Under ASC 606, how should this modification be treated?
+A contractor modifies an existing contract by adding a new wing to a building for an additional $2.5 million. The new wing is distinct from the work in the original contract, and the price reflects its standalone selling price. Under ASC 606, how should this modification be treated?
 
-A) As a cumulative catch-up adjustment to the original contract
-B) As a separate contract (separate performance obligation)
+A) As a separate contract (separate performance obligation)
+B) As a cumulative catch-up adjustment to the original contract
 C) By combining with the original contract and recalculating percentage complete
 D) By deferring all revenue recognition until the modification is completed
 
@@ -357,9 +367,9 @@ D) By deferring all revenue recognition until the modification is completed
 Which of the following BEST describes the "input method" of measuring progress toward completion under ASC 606?
 
 A) Measuring progress based on surveys of work performed or milestones achieved
-B) Measuring progress based on costs incurred, labor hours expended, or resources consumed relative to total expected inputs
+B) Measuring progress based on the ratio of billings to contract price
 C) Measuring progress based on units delivered or installed
-D) Measuring progress based on the ratio of billings to contract price
+D) Measuring progress based on costs incurred, labor hours expended, or resources consumed relative to total expected inputs
 
 ---
 
@@ -377,9 +387,9 @@ D) 1.10
 Using the data from Question 38, what is the Schedule Performance Index (SPI)?
 
 A) 0.91
-B) 0.95
+B) 0.93
 C) 1.05
-D) 0.93
+D) 0.95
 
 **Question 40. [Domain 3]**
 Using the data from Question 38, if the total project budget (BAC) is $2,000,000, what is the Estimate at Completion (EAC) using the CPI-based formula?
@@ -393,25 +403,25 @@ D) $1,900,000
 Which of the following costs would be classified as a DIRECT cost on a construction project?
 
 A) Home office rent
-B) Concrete materials installed on the project
+B) Company-wide accounting software subscription
 C) CEO salary
-D) Company-wide accounting software subscription
+D) Concrete materials installed on the project
 
 **Question 42. [Domain 3]**
 A cost code system in construction accounting is PRIMARILY used to:
 
 A) Calculate the contractor's income tax liability
-B) Track and categorize costs by project, phase, and type of work for job costing purposes
+B) Allocate overhead costs to the home office
 C) Determine the billing schedule for each project
-D) Allocate overhead costs to the home office
+D) Track and categorize costs by project, phase, and type of work for job costing purposes
 
 **Question 43. [Domain 3]**
 A project has a budget of $1,200,000 for structural steel. After 60% of the steel is installed, $780,000 has been spent. What is the projected cost at completion for the steel scope using the simple ratio method?
 
 A) $1,200,000
-B) $1,300,000
+B) $1,350,000
 C) $1,170,000
-D) $1,350,000
+D) $1,300,000
 
 **Question 44. [Domain 3]**
 Equipment costs allocated to a specific project typically include all of the following EXCEPT:
@@ -438,12 +448,12 @@ C) $9,856,000
 D) $10,160,000
 
 **Question 47. [Domain 3]**
-Which variance analysis measure compares the actual quantity of a resource used to the budgeted quantity at the actual price?
+Which variance analysis measure compares the actual quantity of a material used to the standard quantity allowed, valued at the standard price?
 
 A) Price variance
-B) Usage (quantity) variance
-C) Efficiency variance
-D) Volume variance
+B) Volume variance
+C) Schedule variance
+D) Usage (quantity) variance
 
 **Question 48. [Domain 3]**
 A project manager reports the following EVM data at month 6:
@@ -498,39 +508,39 @@ D) The difference between budgeted and actual costs
 ## Domain 4: Taxation (Questions 53-67)
 
 **Question 53. [Domain 4]**
-Under IRC Section 460, a "large contractor" is one whose average annual gross receipts for the 3 prior tax years exceed:
+For tax years beginning in 2026, a "large contractor" under IRC Section 460 is one whose average annual gross receipts for the 3 prior tax years exceed:
 
 A) $10 million
-B) $25 million (as indexed for inflation, currently ~$29 million)
+B) $32 million ($25 million as indexed for inflation)
 C) $50 million
 D) $100 million
 
 **Question 54. [Domain 4]**
-A contractor has the following gross receipts for the 3 prior tax years: Year 1 = $24 million, Year 2 = $28 million, Year 3 = $35 million. What is the 3-year average, and which tax methods are available?
+For its 2026 tax year, a contractor has the following gross receipts for the 3 prior tax years: 2023 = $24 million, 2024 = $28 million, 2025 = $44 million. It expects to complete its contracts within 2 years. The 2026 threshold is $32 million. What is the 3-year average, and which tax methods are available?
 
-A) $29 million — must use PCM
-B) $29 million — may choose CCM, PCM, or cash method
-C) $29 million — required to use CCM
-D) $87 million — must use PCM
+A) $32 million — must use PCM
+B) $32 million — may choose CCM, PCM, or cash method
+C) $32 million — required to use CCM
+D) $96 million — must use PCM
 
 **Question 55. [Domain 4]**
-A small contractor (under the $29M threshold) begins a bridge project on November 15 and completes it on February 28 of the following year. For tax purposes, this is:
+A small contractor (under the $32 million threshold for 2026) with a calendar tax year enters into and begins a bridge project on November 15 and completes it on February 28 of the following year. For tax purposes, this is:
 
 A) Not a long-term contract because it lasts fewer than 12 months
-B) A long-term contract because it spans two tax years
-C) Not a long-term contract because bridge projects are exempt
+B) Not a long-term contract because bridge projects are exempt
+C) A long-term contract because it spans two tax years
 D) A long-term contract only if the contract price exceeds $1 million
 
 **Question 56. [Domain 4]**
 Under the Completed Contract Method (CCM) for tax purposes, a contract is considered "complete" when:
 
 A) The owner issues a certificate of substantial completion
-B) At least 95% of total estimated contract costs have been incurred, or final acceptance occurs
+B) The retention is released
 C) The final payment has been received from the owner
-D) The retention is released
+D) The customer uses the project for its intended purpose and at least 95% of total allocable contract costs have been incurred, or final completion and acceptance occurs, whichever is earlier
 
 **Question 57. [Domain 4]**
-A large contractor has a long-term contract with total contract price of $6,000,000 and estimated total costs of $4,800,000. At year-end, costs incurred are $1,920,000. Using PCM for tax purposes, how much income must be reported in the current year?
+A large contractor has a long-term contract with total contract price of $6,000,000 and estimated total costs of $4,800,000. At the end of the first contract year, costs incurred are $1,920,000. Using PCM for tax purposes, how much income must be reported in the current year?
 
 A) $480,000
 B) $1,200,000
@@ -546,7 +556,7 @@ C) The contractor to file amended returns for each year of a long-term contract
 D) Interest to be charged only if the contract results in a loss
 
 **Question 59. [Domain 4]**
-Which of the following entity types provides its owners with BOTH limited liability and the ability to use the completed contract method for tax purposes (assuming the small contractor exemption is met)?
+Which of the following entity types provides its owners with BOTH limited liability and pass-through taxation, and can use the completed contract method for tax purposes (assuming the small contractor exemption is met)?
 
 A) C Corporation
 B) S Corporation
@@ -562,7 +572,7 @@ C) General Partnership
 D) A and C only
 
 **Question 61. [Domain 4]**
-Under the Tax Cuts and Jobs Act (TCJA), the qualified business income (QBI) deduction under Section 199A allows eligible pass-through entities to deduct up to what percentage of qualified business income?
+The qualified business income (QBI) deduction under Section 199A allows eligible owners of pass-through entities to deduct up to what percentage of qualified business income?
 
 A) 10%
 B) 15%
@@ -589,14 +599,14 @@ D) $600,000
 Continuing from Question 62, what SHOULD have been reported in Year 1 using actual total costs (for the look-back computation)?
 
 A) $120,000
-B) $147,692
+B) $240,000
 C) $221,538
-D) $240,000
+D) $147,692
 
 **Question 64. [Domain 4]**
-A home construction contract (80%+ costs for 1-4 unit residential) may use the completed contract method for tax purposes:
+A home construction contract (80% or more of estimated costs for dwelling units in buildings with 4 or fewer units) may use the completed contract method for tax purposes:
 
-A) Only if the contractor's average gross receipts are under $29 million
+A) Only if the contractor's average gross receipts are $32 million or less
 B) Regardless of the contractor's size — there is no gross receipts limitation
 C) Only if the contract is completed within 24 months
 D) Only if the owner is an individual, not a corporation
@@ -605,23 +615,23 @@ D) Only if the owner is an individual, not a corporation
 A contractor wants to change from the cash method to the accrual method of accounting. This change requires:
 
 A) Filing Form 1040-X (amended return) for each prior year
-B) Filing Form 3115 (Application for Change in Accounting Method)
-C) No filing — the change is automatic
+B) No filing — the change is automatic
+C) Filing Form 3115 (Application for Change in Accounting Method)
 D) Approval from the contractor's surety company
 
 **Question 66. [Domain 4]**
 Under TCJA, the corporate tax rate for C corporations is:
 
 A) 15% on the first $50,000 of income, graduated thereafter
-B) A flat 21%
+B) 35%
 C) 28%
-D) 35%
+D) A flat 21%
 
 **Question 67. [Domain 4]**
 For a construction joint venture taxed as a partnership, the JV's income is:
 
-A) Taxed at the entity level at corporate rates
-B) Passed through to the venturers on Schedule K-1 and taxed on each venturer's individual or corporate return
+A) Passed through to the venturers on Schedule K-1 and taxed on each venturer's individual or corporate return
+B) Taxed at the entity level at corporate rates
 C) Tax-exempt until the JV is dissolved
 D) Taxed at a special 15% JV rate
 
@@ -640,8 +650,8 @@ D) Monitoring Activities
 **Question 69. [Domain 5]**
 A contractor's accounts payable clerk both approves invoices for payment AND prints checks. This is a violation of which internal control principle?
 
-A) Proper authorization
-B) Segregation of duties
+A) Segregation of duties
+B) Proper authorization
 C) Adequate documentation
 D) Physical safeguards
 
@@ -657,9 +667,9 @@ D) Overstating depreciation expense
 A project manager consistently reports that projects are 85-90% complete for several months in a row without significant cost increases. This pattern is a red flag for:
 
 A) Efficient project management
-B) WIP manipulation through understating costs to complete ("parking" the percentage)
+B) Accelerated billing practices
 C) Overly conservative estimating
-D) Accelerated billing practices
+D) WIP manipulation through understating costs to complete ("parking" the percentage)
 
 **Question 72. [Domain 5]**
 A contractor's bonding capacity is PRIMARILY determined by:
@@ -673,23 +683,23 @@ D) The geographic regions where the contractor operates
 A surety issues a performance bond on a project. If the contractor defaults, the surety may:
 
 A) Only pay the penal sum of the bond to the owner
-B) Choose to finance the contractor to complete the work, hire a new contractor, or pay the penal sum
+B) Require the owner to accept the incomplete work
 C) Walk away from the obligation if the contractor files for bankruptcy
-D) Require the owner to accept the incomplete work
+D) Choose to finance the contractor to complete the work, hire a new contractor, or pay the penal sum
 
 **Question 74. [Domain 5]**
 An OCIP (Owner-Controlled Insurance Program) differs from a CCIP (Contractor-Controlled Insurance Program) primarily in:
 
-A) The types of coverage provided
-B) Who purchases and administers the insurance program — the owner (OCIP) or the contractor (CCIP)
+A) Who purchases and administers the insurance program — the owner (OCIP) or the contractor (CCIP)
+B) The types of coverage provided
 C) The dollar threshold for project eligibility
 D) Whether subcontractors are excluded from coverage
 
 **Question 75. [Domain 5]**
 A contractor discovers that a project manager has been approving invoices from a company owned by the PM's spouse, without competitive bidding. This is an example of:
 
-A) A billing dispute
-B) A conflict of interest / related-party kickback scheme
+A) A conflict of interest / related-party kickback scheme
+B) A billing dispute
 C) A change order dispute
 D) A payroll irregularity
 
@@ -704,16 +714,16 @@ D) Set the deductible amount on builder's risk policies
 **Question 77. [Domain 5]**
 Which of the following is the MOST effective internal control for preventing ghost employee fraud on construction job sites?
 
-A) Requiring all timesheets to be approved by the project manager who personally supervises the crew
-B) Using a biometric time clock system
+A) Having the supervisor who sees the crew daily approve time, with someone independent of that supervisor controlling the payroll master file and periodically checking workers on site against the register
+B) Letting the project manager both add new employees to payroll and approve their time, using a biometric time clock
 C) Requiring employees to submit timesheets by email
 D) Monthly reconciliation of the payroll register to the general ledger
 
 **Question 78. [Domain 5]**
 A contractor's builder's risk insurance policy covers:
 
-A) Injury to workers on the job site
-B) Damage to the structure under construction from covered perils (fire, windstorm, theft, etc.)
+A) Damage to the structure under construction from covered perils (fire, windstorm, theft, etc.)
+B) Injury to workers on the job site
 C) Professional errors in the architect's design
 D) Environmental cleanup costs
 
@@ -733,8 +743,8 @@ D) Periodic surprise audits of job cost reports
 Building Information Modeling (BIM) provides the GREATEST value in which phase of a construction project?
 
 A) Warranty phase
-B) Design and preconstruction phase for clash detection and coordination
-C) Final closeout and punch list
+B) Final closeout and punch list
+C) Design and preconstruction phase for clash detection and coordination
 D) Post-construction facility maintenance only
 
 **Question 81. [Domain 6]**
@@ -765,9 +775,9 @@ D) The contractor has unlimited capital budget for IT infrastructure
 In construction technology, "digital twin" refers to:
 
 A) A backup copy of the company's financial database
-B) A virtual replica of a physical asset or facility that can be used for simulation, monitoring, and analysis
+B) A redundant server system for disaster recovery
 C) Two identical construction projects built simultaneously
-D) A redundant server system for disaster recovery
+D) A virtual replica of a physical asset or facility that can be used for simulation, monitoring, and analysis
 
 **Question 85. [Domain 6]**
 A contractor's IT disaster recovery plan should include all of the following EXCEPT:
@@ -780,18 +790,18 @@ D) Designated alternative work locations for key financial and administrative st
 **Question 86. [Domain 6]**
 An electronic document management system for a construction company should provide:
 
-A) Automatic estimation of project costs
-B) Version control, audit trails, access permissions, and search capability for project documents
+A) Version control, audit trails, access permissions, and search capability for project documents
+B) Automatic estimation of project costs
 C) Real-time GPS tracking of all field employees
 D) Automated generation of change orders
 
 **Question 87. [Domain 6]**
-When implementing a new construction ERP system, the single MOST common cause of implementation failure is:
+When implementing a new construction ERP system, which cause of implementation failure is MOST commonly cited?
 
 A) Hardware limitations
-B) Insufficient training and change management, leading to poor user adoption
+B) Internet speed at the home office
 C) The ERP vendor going out of business
-D) Internet speed at the home office
+D) Insufficient training and change management, leading to poor user adoption
 
 ---
 
@@ -815,16 +825,16 @@ D) Internet speed at the home office
 If GPC uses a multiple of 4x adjusted EBITDA to value SBG, what is the enterprise value?
 
 A) $4,800,000
-B) $8,000,000
-C) $10,000,000
+B) $10,000,000
+C) $8,000,000
 D) $12,000,000
 
 **Question 89. [Domain 7]**
 Which of the following is the MOST significant risk GPC should evaluate when acquiring SBG?
 
 A) The color scheme of SBG's offices
-B) Whether SBG's key project managers and estimators will stay after the acquisition, since construction is a relationship-driven business
-C) SBG's choice of accounting software
+B) SBG's choice of accounting software
+C) Whether SBG's key project managers and estimators will stay after the acquisition, since construction is a relationship-driven business
 D) The age of SBG's office furniture
 
 **Question 90. [Domain 7]**
@@ -853,9 +863,9 @@ D) It avoids the need for due diligence
 Under ASC 606, how should CII account for the change order at year-end if CII's management believes it is probable the change order will be approved, but the final amount is still being negotiated?
 
 A) Ignore the change order entirely — do not record any amount
-B) Include the change order as variable consideration using the most likely amount or expected value approach, constrained so that a significant reversal is not probable
+B) Record the $1.8 million in additional costs as a loss
 C) Record the full $2.2 million as revenue immediately
-D) Record the $1.8 million in additional costs as a loss
+D) Include the change order as variable consideration using the most likely amount or expected value approach, included only to the extent it is probable that a significant reversal will not occur
 
 **Question 93. [Domain 5]**
 From an internal controls perspective, what documentation should CII maintain to support the change order claim?
@@ -868,8 +878,8 @@ D) Only the invoices for the additional excavation work
 **Question 94. [Domain 4]**
 For tax purposes, if CII is a large contractor using PCM, how does the pending change order affect taxable income in the current year?
 
-A) The change order is ignored for tax purposes until approved
-B) The additional $1.8 million in costs reduces taxable income by lowering the profit percentage, but the change order revenue is not included until finalized
+A) Both the added costs and the change order revenue are ignored for tax purposes until the change order is formally approved
+B) The added $1.8 million raises estimated total contract costs, and change order revenue is added to the total contract price as soon as, and to the extent, CII can reasonably predict it will be earned
 C) The full $2.2 million change order is included as income
 D) The change order has no tax impact because it is a government contract
 
@@ -901,9 +911,9 @@ D) File for bankruptcy protection
 Succession planning in a construction company is critical because:
 
 A) Construction companies are legally required to have a succession plan
-B) Key relationships with owners, sureties, and banks are often tied to specific individuals, and the loss of those individuals can threaten bonding capacity and banking relationships
+B) The IRS requires a succession plan for S corporations
 C) OSHA requires a succession plan for safety officers
-D) The IRS requires a succession plan for S corporations
+D) Key relationships with owners, sureties, and banks are often tied to specific individuals, and the loss of those individuals can threaten bonding capacity and banking relationships
 
 **Question 99. [Domain 7]**
 A contractor's overhead rate has increased from 8% to 12% of revenue over the past three years while revenue has remained flat. What is the MOST likely implication?
@@ -928,7 +938,7 @@ D) Backlog report and cash flow projections
 ---
 
 ### Question 1. [Domain 1]
-**Correct Answer: B) Cost-plus with a fixed fee**
+**Correct Answer: A) Cost-plus with a fixed fee**
 
 The contract reimburses all documented costs plus a fixed fee of $250,000. This is the classic definition of a cost-plus-fixed-fee contract. A GMP contract would cap the total reimbursable cost. A lump-sum contract would be a single agreed-upon price regardless of actual costs.
 
@@ -937,7 +947,7 @@ The contract reimburses all documented costs plus a fixed fee of $250,000. This 
 ---
 
 ### Question 2. [Domain 1]
-**Correct Answer: B) A single entity is responsible for both design and construction, reducing coordination risk**
+**Correct Answer: D) A single entity is responsible for both design and construction, reducing coordination risk**
 
 Design-Build places design and construction responsibility under one entity, creating a single point of accountability. This reduces the owner's coordination burden and can accelerate the schedule, but the owner gives up some design control.
 
@@ -964,7 +974,7 @@ GMP contracts typically include a shared savings provision. The specific split (
 ---
 
 ### Question 5. [Domain 1]
-**Correct Answer: B) The project is sufficiently complete for the owner to occupy or use it for its intended purpose**
+**Correct Answer: D) The project is sufficiently complete for the owner to occupy or use it for its intended purpose**
 
 Substantial completion means the work is complete enough for the owner to use the facility for its intended purpose, even though minor punch list items may remain. This is a critical milestone that triggers retainage release timelines, warranty periods, and the shift of certain risk to the owner.
 
@@ -982,7 +992,7 @@ The appropriate first step is always to understand WHY productivity is lagging b
 ---
 
 ### Question 7. [Domain 1]
-**Correct Answer: B) Critical Path Method (CPM)**
+**Correct Answer: A) Critical Path Method (CPM)**
 
 CPM uses a network diagram to identify the longest (critical) path of dependent activities. Activities on the critical path determine the minimum project duration. Gantt charts display schedule visually but do not inherently calculate the critical path.
 
@@ -991,7 +1001,7 @@ CPM uses a network diagram to identify the longest (critical) path of dependent 
 ---
 
 ### Question 8. [Domain 1]
-**Correct Answer: B) Pay no less than the locally prevailing wages and fringe benefits**
+**Correct Answer: D) Pay no less than the locally prevailing wages and fringe benefits**
 
 The Davis-Bacon Act requires contractors on federally funded projects (over $2,000) to pay workers no less than the locally prevailing wages and fringe benefits as determined by the Department of Labor. It does not require union labor.
 
@@ -1000,7 +1010,7 @@ The Davis-Bacon Act requires contractors on federally funded projects (over $2,0
 ---
 
 ### Question 9. [Domain 1]
-**Correct Answer: B) The contractor remains fully responsible to the owner for the subcontractors' work**
+**Correct Answer: A) The contractor remains fully responsible to the owner for the subcontractors' work**
 
 The general contractor retains full responsibility to the owner for the work of all subcontractors. Subcontracting does not transfer responsibility to the owner. The GC-subcontractor relationship is a separate contractual chain from the owner-GC relationship.
 
@@ -1036,7 +1046,7 @@ Retainage (typically 5-10%) is withheld from each progress payment as security t
 ---
 
 ### Question 13. [Domain 2]
-**Correct Answer: B) Identify the contract with a customer**
+**Correct Answer: A) Identify the contract with a customer**
 
 The five steps under ASC 606 are: (1) Identify the contract, (2) Identify performance obligations, (3) Determine the transaction price, (4) Allocate the transaction price, (5) Recognize revenue when/as performance obligations are satisfied. Step 1 is identifying the contract.
 
@@ -1081,9 +1091,9 @@ ASC 606 requires over-time recognition when one of three criteria is met: (1) cu
 ---
 
 ### Question 18. [Domain 2]
-**Correct Answer: B) Include it as variable consideration if it is probable that a significant reversal will not occur**
+**Correct Answer: D) Include it as variable consideration if it is probable that a significant reversal will not occur**
 
-Under ASC 606, unapproved change orders and claims are treated as variable consideration. They are included in the transaction price to the extent it is probable that a significant reversal in cumulative revenue will not occur (the "constraint"). This replaces the old guidance that required approval before recognition.
+Under ASC 606, unapproved change orders and claims are treated as variable consideration. They are included in the transaction price to the extent it is probable that a significant reversal in cumulative revenue will not occur (the "constraint"). Written approval is not always required, but the contractor must first conclude that the change is enforceable (approved in writing, orally, or by customary practice, or supported by an enforceable right to payment).
 
 *Reference: ASC-606-CONSTRUCTION.md — Contract Modifications and Variable Consideration*
 
@@ -1099,25 +1109,25 @@ When a contract has multiple distinct performance obligations, ASC 606 requires 
 ---
 
 ### Question 20. [Domain 2]
-**Correct Answer: B) Recognized revenue in excess of billings (under-billings)**
+**Correct Answer: C) Recognized revenue in excess of billings (under-billings)**
 
-Under ASC 606, a contract asset exists when the entity has recognized revenue but does not yet have an unconditional right to payment (i.e., it has not yet billed for the work). Under-billings (earned revenue exceeding billings) are contract assets. Billings in excess of revenue are contract liabilities.
+Under ASC 606, a contract asset exists when the entity has recognized revenue but does not yet have an unconditional right to payment because the right depends on something other than the passage of time, such as further performance. Under-billings (earned revenue exceeding billings) are contract assets. Billings in excess of revenue are contract liabilities.
 
 *Reference: ASC-606-CONSTRUCTION.md — Contract Assets and Liabilities*
 
 ---
 
 ### Question 21. [Domain 2]
-**Correct Answer: B) The full amount of the anticipated loss must be recognized immediately in the current period**
+**Correct Answer: D) The full amount of the anticipated loss must be recognized immediately in the current period**
 
-Under both ASC 606 and legacy standards, when a contract is estimated to result in a loss, the ENTIRE anticipated loss must be recognized immediately in the period it is identified — not just the loss on work performed to date. This is a key exam concept.
+When a contract is expected to result in a loss, the ENTIRE anticipated loss is recognized in the period it becomes evident, not just the loss on work performed to date. The rule is in ASC 605-35-25-45 to -47, which remains in force alongside ASC 606. The provision booked equals the total expected loss less any loss already recognized to date. US GAAP no longer has extraordinary items.
 
 *Reference: ASC-606-CONSTRUCTION.md — Loss Contracts; WIP-MASTERY.md — Loss Contract Worked Example*
 
 ---
 
 ### Question 22. [Domain 2]
-**Correct Answer: B) A project's estimated gross profit decreases from one reporting period to the next**
+**Correct Answer: D) A project's estimated gross profit decreases from one reporting period to the next**
 
 Profit fade occurs when the estimated gross profit on a project declines over time, typically because costs increase or the scope grows without corresponding price increases. Sureties and banks watch for profit fade as a sign of estimating problems or project trouble.
 
@@ -1126,27 +1136,25 @@ Profit fade occurs when the estimated gross profit on a project declines over ti
 ---
 
 ### Question 23. [Domain 2]
-**Correct Answer: B) Report under-billings as a current asset and over-billings as a current liability separately**
+**Correct Answer: C) Report under-billings as a current asset and over-billings as a current liability separately**
 
-Under-billings and over-billings must be presented separately on the balance sheet. They cannot be netted against each other. Under-billings (contract assets) are current assets; over-billings (contract liabilities) are current liabilities.
+Under-billings and over-billings must be presented separately on the balance sheet. Balances on different contracts cannot be netted against each other (each single contract is shown net). Under-billings (contract assets) are current assets; over-billings (contract liabilities) are current liabilities.
 
 *Reference: WIP-MASTERY.md — Impact on Financial Statements; ASC-606-CONSTRUCTION.md — Presentation*
 
 ---
 
 ### Question 24. [Domain 2]
-**Correct Answer: B) Working capital turnover**
+**Correct Answer: B) Working capital, as adjusted by the surety**
 
-While sureties evaluate multiple ratios, working capital (current assets minus current liabilities) and working capital turnover are the most critical metrics for bonding. Working capital measures the contractor's ability to finance current operations and fund projects. The debt-to-equity ratio is also important but working capital turnover most directly measures the contractor's capacity to support additional bonding.
+Sureties usually start from **adjusted** working capital (current assets minus current liabilities, after discounting items such as old receivables, related-party notes, inventory, and unsupported under-billings) and apply a multiple to it. About 10x for a single job and 10x to 20x for the aggregate program are commonly quoted rules of thumb. Net worth, debt-to-equity, profitability, and liquidity ratios are also tested, and the lower result usually governs.
 
 *Reference: Domain 5 — Bonding Capacity Management; WIP-MASTERY.md — Impact on Bonding*
-
-Note: This is a nuanced question. Many practitioners would argue for debt-to-equity or working capital as the single most important metric. On the CCIFP exam, working capital and its derivatives are consistently emphasized in bonding analysis contexts.
 
 ---
 
 ### Question 25. [Domain 2]
-**Correct Answer: B) Debit Job Cost $500,000; Credit Accounts Payable $450,000; Credit Retainage Payable $50,000**
+**Correct Answer: D) Debit Job Cost $500,000; Credit Accounts Payable $450,000; Credit Retainage Payable $50,000**
 
 The full $500,000 is a job cost (the work was performed and the obligation exists). The GC will pay $450,000 now and holds back $50,000 as retainage payable (a liability that will be paid upon completion). The retainage payable is recorded separately from accounts payable.
 
@@ -1157,14 +1165,14 @@ The full $500,000 is a job cost (the work was performed and the obligation exist
 ### Question 26. [Domain 2]
 **Correct Answer: B) Expensed as incurred unless they are incremental costs of obtaining a contract that are expected to be recovered**
 
-Under ASC 606 (ASC 340-40), costs to obtain a contract (such as sales commissions) are capitalized if they are incremental and expected to be recovered. Bid preparation costs are generally NOT incremental costs of obtaining a contract (they would be incurred regardless of whether the contract is won) and are therefore expensed. However, costs that are specifically incremental (like a performance bond premium paid only because the contract was awarded) may be capitalized.
+Under ASC 606 (ASC 340-40), costs to obtain a contract (such as sales commissions) are capitalized if they are incremental and expected to be recovered. Bid preparation costs are generally NOT incremental costs of obtaining a contract (they would be incurred regardless of whether the contract is won) and are therefore expensed. A success-based sales commission is the usual example of an incremental cost. Legal and proposal costs incurred whether or not the contract is won are expensed, unless they are explicitly chargeable to the customer regardless of the outcome (ASC 340-40-25-1 to -3).
 
 *Reference: ASC-606-CONSTRUCTION.md — Contract Costs*
 
 ---
 
 ### Question 27. [Domain 2]
-**Correct Answer: B) $645,000**
+**Correct Answer: D) $645,000**
 
 Net GP = $420,000 + ($85,000) + $310,000 = $645,000. All project gross profits and losses are aggregated to determine the total gross profit from contracts on the income statement.
 
@@ -1175,7 +1183,7 @@ Net GP = $420,000 + ($85,000) + $310,000 = $645,000. All project gross profits a
 ### Question 28. [Domain 2]
 **Correct Answer: B) To update the estimated remaining costs on each project so that percentage-of-completion and profit estimates are accurate**
 
-The cost-to-complete review is the most critical step in WIP preparation. It requires project managers to estimate the remaining costs for each open project, which directly determines the total estimated cost, percentage of completion, and recognized profit. Inaccurate cost-to-complete estimates are the #1 cause of WIP errors.
+The cost-to-complete review is the most critical step in WIP preparation. It requires project managers to estimate the remaining costs for each open project, which directly determines the total estimated cost, percentage of completion, and recognized profit. Inaccurate cost-to-complete estimates are a leading cause of WIP errors.
 
 *Reference: WIP-MASTERY.md — Step-by-Step WIP Calculation*
 
@@ -1184,7 +1192,7 @@ The cost-to-complete review is the most critical step in WIP preparation. It req
 ### Question 29. [Domain 2]
 **Correct Answer: C) Equity method of accounting**
 
-Under US GAAP, joint ventures that are separate legal entities are typically accounted for using the equity method. Proportionate consolidation is generally not permitted under US GAAP (though it is under IFRS in some cases). Full consolidation would only apply if one venturer has a controlling financial interest.
+A venturer without control of an incorporated joint venture generally uses the equity method. Full consolidation applies only if one venturer has a controlling financial interest. Know the industry exception: ASC 810-10-45-14 lets investors in an **unincorporated** entity in the construction industry present their proportionate share of assets, liabilities, revenues, and expenses instead of using the equity method.
 
 *Reference: Domain 2 — Joint Venture Accounting*
 
@@ -1245,16 +1253,16 @@ Under-billings of $2,000,000 (current asset) minus over-billings of $1,500,000 (
 ---
 
 ### Question 36. [Domain 2]
-**Correct Answer: B) As a separate contract (separate performance obligation)**
+**Correct Answer: A) As a separate contract (separate performance obligation)**
 
-Under ASC 606, a contract modification is treated as a separate contract if (1) the modification adds distinct goods or services, and (2) the price reflects the standalone selling price. A new wing using different techniques and materials is a distinct performance obligation, and assuming the price of $2.5 million reflects standalone selling price, it is treated as a separate contract.
+Under ASC 606-10-25-12, a modification is a separate contract if (1) it adds distinct goods or services, and (2) the price increases by their standalone selling prices, adjusted for the circumstances of the contract. Both facts are given. If the price were not at standalone selling price, distinct added work would be accounted for prospectively. If the added work were not distinct, a cumulative catch-up adjustment would apply.
 
 *Reference: ASC-606-CONSTRUCTION.md — Contract Modifications*
 
 ---
 
 ### Question 37. [Domain 2]
-**Correct Answer: B) Measuring progress based on costs incurred, labor hours expended, or resources consumed relative to total expected inputs**
+**Correct Answer: D) Measuring progress based on costs incurred, labor hours expended, or resources consumed relative to total expected inputs**
 
 The input method measures progress based on the entity's inputs (costs, labor hours, materials consumed) relative to the total expected inputs. The cost-to-cost method is the most common input method in construction. Output methods measure progress based on results (units produced, milestones achieved, surveys).
 
@@ -1272,7 +1280,7 @@ CPI = BCWP / ACWP = $400,000 / $440,000 = 0.909 (rounded to 0.91). A CPI below 1
 ---
 
 ### Question 39. [Domain 3]
-**Correct Answer: B) 0.95**
+**Correct Answer: D) 0.95**
 
 SPI = BCWP / BCWS = $400,000 / $420,000 = 0.952 (rounded to 0.95). An SPI below 1.0 indicates the project is behind schedule — only 95% of the planned work has been completed.
 
@@ -1283,14 +1291,14 @@ SPI = BCWP / BCWS = $400,000 / $420,000 = 0.952 (rounded to 0.95). An SPI below 
 ### Question 40. [Domain 3]
 **Correct Answer: B) $2,200,000**
 
-EAC = BAC / CPI = $2,000,000 / 0.909 = $2,200,220 (approximately $2,200,000). This means the project is projected to cost $200,000 more than the original budget if current cost performance trends continue.
+EAC = BAC / CPI = $2,000,000 / ($400,000 / $440,000) = $2,200,000. This means the project is projected to cost $200,000 more than the original budget if current cost performance trends continue.
 
 *Reference: FORMULAS.md — EVM Formulas*
 
 ---
 
 ### Question 41. [Domain 3]
-**Correct Answer: B) Concrete materials installed on the project**
+**Correct Answer: D) Concrete materials installed on the project**
 
 Direct costs are costs that can be specifically identified with and traced to a particular project. Concrete materials installed on a specific project are a direct cost. Home office rent, CEO salary, and company-wide software are all indirect (overhead) costs.
 
@@ -1299,7 +1307,7 @@ Direct costs are costs that can be specifically identified with and traced to a 
 ---
 
 ### Question 42. [Domain 3]
-**Correct Answer: B) Track and categorize costs by project, phase, and type of work for job costing purposes**
+**Correct Answer: D) Track and categorize costs by project, phase, and type of work for job costing purposes**
 
 Cost codes are the backbone of construction job costing. They enable costs to be classified by project, cost category (labor, material, subcontractor, equipment), and phase of work (foundations, framing, MEP, etc.), providing granular visibility into where money is being spent.
 
@@ -1308,7 +1316,7 @@ Cost codes are the backbone of construction job costing. They enable costs to be
 ---
 
 ### Question 43. [Domain 3]
-**Correct Answer: B) $1,300,000**
+**Correct Answer: D) $1,300,000**
 
 Projected cost at completion = Actual costs / % complete = $780,000 / 0.60 = $1,300,000. This assumes the remaining 40% of the steel scope will experience the same cost performance as the first 60%.
 
@@ -1344,9 +1352,9 @@ Total costs = Direct costs + General conditions = $8,200,000 + $600,000 = $8,800
 ---
 
 ### Question 47. [Domain 3]
-**Correct Answer: B) Usage (quantity) variance**
+**Correct Answer: D) Usage (quantity) variance**
 
-Usage (quantity) variance measures the difference between the actual quantity of a resource used and the budgeted quantity, valued at actual (or standard) price. Price variance measures the difference between actual and budgeted prices. These are the two fundamental components of total cost variance.
+Usage (quantity) variance measures the difference between the actual quantity of a resource used and the standard (budgeted) quantity, valued at the **standard** price. Price variance measures the difference between actual and standard prices, valued at the actual quantity. (For labor, the same two measures are called efficiency and rate variances.) These are the two fundamental components of total cost variance.
 
 *Reference: Domain 3 — Variance Analysis*
 
@@ -1398,25 +1406,25 @@ Cash flow in construction is dominated by the timing lag between spending money 
 ---
 
 ### Question 53. [Domain 4]
-**Correct Answer: B) $25 million (as indexed for inflation, currently ~$29 million)**
+**Correct Answer: B) $32 million ($25 million as indexed for inflation)**
 
-Under IRC Section 460, the large contractor threshold was set at $25 million by TCJA (2017) and is adjusted annually for inflation. The current inflation-adjusted threshold is approximately $29 million. A contractor exceeding this 3-year average must use PCM for long-term contracts.
+TCJA set the threshold at $25 million, indexed for inflation. The amounts are $29 million (2023), $30 million (2024), $31 million (2025), **$32 million (2026)**, and $33 million (2027) ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) for 2026). Older study material may still show $29 million. A contractor whose average exceeds the threshold must use PCM for long-term contracts unless an exception applies, such as home construction contracts or, for contracts entered into in tax years beginning after July 4, 2025, residential construction contracts.
 
 *Reference: Domain 4 — Long-Term Contract Methods for Tax*
 
 ---
 
 ### Question 54. [Domain 4]
-**Correct Answer: B) $29 million — may choose CCM, PCM, or cash method**
+**Correct Answer: B) $32 million — may choose CCM, PCM, or cash method**
 
-3-year average = ($24M + $28M + $35M) / 3 = $87M / 3 = $29M. At exactly $29 million, the contractor does not exceed the threshold. The exemption applies to contractors with average receipts of $29M **or less**, so this contractor qualifies for the small contractor exemption and may choose CCM, PCM, or cash method. This is a common exam trap — the threshold requires the average to **exceed** $29M, not merely equal it.
+3-year average = ($24M + $28M + $44M) / 3 = $96M / 3 = $32M. The test is met when the average does **not exceed** the threshold, so an average of exactly $32 million passes for 2026. Because the contracts are also expected to be completed within 2 years, the small contractor exemption applies and the contractor may choose among CCM, PCM, and the cash method. This is a common trap: the average must **exceed** the threshold to fail, not merely equal it.
 
 *Reference: Domain 4 — Small Contractor Exemption*
 
 ---
 
 ### Question 55. [Domain 4]
-**Correct Answer: B) A long-term contract because it spans two tax years**
+**Correct Answer: C) A long-term contract because it spans two tax years**
 
 A long-term contract is defined as one not completed within the tax year it is entered into. Since this contract starts November 15 and is completed February 28 of the following year, it spans two tax years. The total duration (about 3.5 months) is irrelevant — what matters is that it crosses a tax year boundary.
 
@@ -1425,9 +1433,9 @@ A long-term contract is defined as one not completed within the tax year it is e
 ---
 
 ### Question 56. [Domain 4]
-**Correct Answer: B) At least 95% of total estimated contract costs have been incurred, or final acceptance occurs**
+**Correct Answer: D) The customer uses the project for its intended purpose and at least 95% of total allocable contract costs have been incurred, or final completion and acceptance occurs, whichever is earlier**
 
-For tax purposes under CCM, a contract is considered complete when the contractor has incurred at least 95% of the total allocable contract costs (the "95% test") or when final acceptance occurs from the customer. Substantial completion or receipt of final payment are not the operative tests.
+Under [Treas. Reg. 1.460-1(c)(3)](https://www.law.cornell.edu/cfr/text/26/1.460-1), a contract is complete on the earlier of (1) the customer's use of the subject matter for its intended purpose (other than testing) once at least 95% of the total allocable contract costs have been incurred, or (2) final completion and acceptance. Both parts of the first test are needed: reaching 95% of costs without customer use is not completion. A certificate of substantial completion, release of retainage, or receipt of final payment is not the operative test.
 
 *Reference: Domain 4 — Completed Contract Method*
 
@@ -1456,7 +1464,7 @@ The look-back rule requires contractors using PCM to recalculate their tax liabi
 ### Question 59. [Domain 4]
 **Correct Answer: B) S Corporation**
 
-An S Corporation provides limited liability to its shareholders and, assuming it meets the small contractor exemption (average gross receipts under $29M), can use CCM for tax purposes. Pass-through taxation avoids double taxation. A general partnership lacks limited liability. A sole proprietorship lacks limited liability. A C Corporation has limited liability but does not provide pass-through taxation (though it can still use CCM if it qualifies).
+An S Corporation provides limited liability to its shareholders and, assuming it meets the small contractor exemption (average gross receipts of $32 million or less for 2026), can use CCM for tax purposes. Pass-through taxation avoids double taxation. A general partnership lacks limited liability. A sole proprietorship lacks limited liability. A C Corporation has limited liability but does not provide pass-through taxation (though it can still use CCM if it qualifies).
 
 *Reference: Domain 4 — Tax Entity Selection for Contractors*
 
@@ -1474,7 +1482,7 @@ Both S Corporations and LLCs taxed as partnerships provide limited liability AND
 ### Question 61. [Domain 4]
 **Correct Answer: C) 20%**
 
-Section 199A, enacted by TCJA, allows eligible owners of pass-through businesses (S corps, partnerships, sole proprietorships) to deduct up to 20% of their qualified business income. The deduction is subject to limitations based on W-2 wages, qualified property, and taxable income thresholds.
+Section 199A, enacted by TCJA, allows eligible owners of pass-through businesses (S corps, partnerships, sole proprietorships) to deduct up to 20% of their qualified business income. The deduction was due to expire after 2025, but the 2025 tax act (P.L. 119-21) made it permanent at 20%. It is subject to limitations based on W-2 wages, qualified property, and taxable income.
 
 *Reference: Domain 4 — TCJA Impacts on Construction*
 
@@ -1490,11 +1498,11 @@ Using the original estimate: % Complete in Year 1 = $960,000 / $2,400,000 = 40%.
 ---
 
 ### Question 63. [Domain 4]
-**Correct Answer: B) $147,692**
+**Correct Answer: D) $147,692**
 
 Using actual total costs: % Complete in Year 1 = $960,000 / $2,600,000 = 36.923%. Total actual profit = $3,000,000 - $2,600,000 = $400,000. Income that SHOULD have been reported in Year 1 = $400,000 x 36.923% = $147,692.
 
-The look-back computation compares the $240,000 originally reported (Q62) to the $147,692 that should have been reported, resulting in a $92,308 overpayment in Year 1 for which the contractor would receive interest from the IRS.
+The look-back computation compares the $240,000 originally reported (Q62) to the $147,692 that should have been reported, so Year 1 income was overstated by $92,308. The contractor would receive interest on the **tax** overpaid on that amount (for a C corporation at 21%, $19,385 of tax).
 
 *Reference: Domain 4 — Look-Back Interest Computation*
 
@@ -1503,14 +1511,14 @@ The look-back computation compares the $240,000 originally reported (Q62) to the
 ### Question 64. [Domain 4]
 **Correct Answer: B) Regardless of the contractor's size — there is no gross receipts limitation**
 
-Home construction contracts (where 80% or more of estimated total costs are for the construction of 1-4 unit residential buildings) may use CCM regardless of the contractor's size. Even a multi-billion-dollar homebuilder can use CCM on qualifying home construction contracts.
+Home construction contracts (where 80% or more of estimated total costs are for the construction of 1-4 unit residential buildings) may use CCM regardless of the contractor's size. Even a very large homebuilder can use CCM on qualifying home construction contracts. For contracts entered into in tax years beginning after July 4, 2025, the exception also covers **residential construction contracts** such as apartments and condominiums with more than 4 units ([Section 460(e)](https://www.law.cornell.edu/uscode/text/26/460); [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) covers how to change methods).
 
 *Reference: Domain 4 — Home Construction Contract Exception*
 
 ---
 
 ### Question 65. [Domain 4]
-**Correct Answer: B) Filing Form 3115 (Application for Change in Accounting Method)**
+**Correct Answer: C) Filing Form 3115 (Application for Change in Accounting Method)**
 
 A change in accounting method (such as from cash to accrual) requires filing Form 3115 with the IRS. This is not an amended return situation. The Section 481(a) adjustment captures the cumulative effect of the change and spreads it over the appropriate period.
 
@@ -1519,7 +1527,7 @@ A change in accounting method (such as from cash to accrual) requires filing For
 ---
 
 ### Question 66. [Domain 4]
-**Correct Answer: B) A flat 21%**
+**Correct Answer: D) A flat 21%**
 
 TCJA (2017) replaced the graduated corporate rate structure (15%-35%) with a flat 21% rate for C corporations, effective for tax years beginning after December 31, 2017.
 
@@ -1528,7 +1536,7 @@ TCJA (2017) replaced the graduated corporate rate structure (15%-35%) with a fla
 ---
 
 ### Question 67. [Domain 4]
-**Correct Answer: B) Passed through to the venturers on Schedule K-1 and taxed on each venturer's individual or corporate return**
+**Correct Answer: A) Passed through to the venturers on Schedule K-1 and taxed on each venturer's individual or corporate return**
 
 A JV taxed as a partnership is a pass-through entity. Income, losses, deductions, and credits flow through to the individual venturers via Schedule K-1. There is no entity-level tax on the JV itself.
 
@@ -1546,7 +1554,7 @@ The control environment (tone at the top) is the foundation of all other interna
 ---
 
 ### Question 69. [Domain 5]
-**Correct Answer: B) Segregation of duties**
+**Correct Answer: A) Segregation of duties**
 
 Segregation of duties requires that no single person should control all aspects of a transaction. The same person should not both approve invoices (authorization) and print checks (custody of assets). These functions should be performed by different individuals to prevent and detect errors and fraud.
 
@@ -1564,7 +1572,7 @@ The most common WIP manipulation involves project managers understating the esti
 ---
 
 ### Question 71. [Domain 5]
-**Correct Answer: B) WIP manipulation through understating costs to complete ("parking" the percentage)**
+**Correct Answer: D) WIP manipulation through understating costs to complete ("parking" the percentage)**
 
 When a project sits at 85-90% complete for an extended period without meaningful cost changes, it suggests the project manager is not accurately updating the estimate to complete. This "parking" pattern is a classic WIP manipulation red flag that auditors and sureties watch for.
 
@@ -1582,7 +1590,7 @@ Bonding capacity is fundamentally determined by the contractor's financial stren
 ---
 
 ### Question 73. [Domain 5]
-**Correct Answer: B) Choose to finance the contractor to complete the work, hire a new contractor, or pay the penal sum**
+**Correct Answer: D) Choose to finance the contractor to complete the work, hire a new contractor, or pay the penal sum**
 
 When a contractor defaults, the surety has several options: (1) finance the original contractor to complete the work, (2) hire a replacement contractor, (3) negotiate a settlement with the owner, or (4) pay the penal sum of the bond. The surety evaluates which option is most economical.
 
@@ -1591,7 +1599,7 @@ When a contractor defaults, the surety has several options: (1) finance the orig
 ---
 
 ### Question 74. [Domain 5]
-**Correct Answer: B) Who purchases and administers the insurance program — the owner (OCIP) or the contractor (CCIP)**
+**Correct Answer: A) Who purchases and administers the insurance program — the owner (OCIP) or the contractor (CCIP)**
 
 The primary difference is who controls the program. In an OCIP (wrap-up), the owner purchases the insurance covering all contractors on the project. In a CCIP, the general contractor purchases and administers the program. Both provide similar types of coverage (GL, WC, excess) but differ in control, cost structure, and administration.
 
@@ -1600,7 +1608,7 @@ The primary difference is who controls the program. In an OCIP (wrap-up), the ow
 ---
 
 ### Question 75. [Domain 5]
-**Correct Answer: B) A conflict of interest / related-party kickback scheme**
+**Correct Answer: A) A conflict of interest / related-party kickback scheme**
 
 A project manager approving invoices from a company owned by a family member without competitive bidding is a textbook conflict of interest and potential kickback scheme. This bypasses competitive procurement controls and creates an opportunity for inflated pricing or fictitious invoicing.
 
@@ -1618,16 +1626,16 @@ The EMR compares a contractor's actual workers' compensation loss experience to 
 ---
 
 ### Question 77. [Domain 5]
-**Correct Answer: A) Requiring all timesheets to be approved by the project manager who personally supervises the crew**
+**Correct Answer: A) Having the supervisor who sees the crew daily approve time, with someone independent of that supervisor controlling the payroll master file and periodically checking workers on site against the register**
 
-Ghost employee fraud occurs when fictitious employees are added to the payroll. The most effective prevention is requiring someone who physically sees the workers (the on-site project manager or superintendent) to verify and approve timesheets. Biometric systems can help but can be circumvented. Email-submitted timesheets offer no physical verification. Payroll-to-GL reconciliation is a detective control, not preventive.
+Ghost employee fraud occurs when fictitious or departed employees are kept on the payroll. The strongest control combines a verifier who physically sees the workers with segregation of duties: the person approving time cannot also add employees, and someone independent periodically confirms that the people on the register exist. Biometric or GPS time tracking is a valuable addition, but it fails if one person can also enroll workers. Emailed timesheets offer no physical verification. Payroll-to-GL reconciliation is a detective control and does not test whether employees are real.
 
 *Reference: Domain 5 — Common Construction Fraud Schemes*
 
 ---
 
 ### Question 78. [Domain 5]
-**Correct Answer: B) Damage to the structure under construction from covered perils (fire, windstorm, theft, etc.)**
+**Correct Answer: A) Damage to the structure under construction from covered perils (fire, windstorm, theft, etc.)**
 
 Builder's risk insurance covers property damage to the structure being built during construction. It typically covers perils such as fire, windstorm, theft, and vandalism. It does not cover worker injuries (workers' comp), design errors (professional liability), or environmental cleanup.
 
@@ -1645,7 +1653,7 @@ Allowing PMs to waive competitive bidding at their discretion is the OPPOSITE of
 ---
 
 ### Question 80. [Domain 6]
-**Correct Answer: B) Design and preconstruction phase for clash detection and coordination**
+**Correct Answer: C) Design and preconstruction phase for clash detection and coordination**
 
 BIM provides its greatest value during design and preconstruction, where 3D model-based clash detection can identify conflicts between structural, mechanical, electrical, and plumbing systems before construction begins. Resolving clashes on screen is far cheaper than resolving them in the field.
 
@@ -1681,7 +1689,7 @@ Cloud-based systems excel when users are geographically dispersed and need real-
 ---
 
 ### Question 84. [Domain 6]
-**Correct Answer: B) A virtual replica of a physical asset or facility that can be used for simulation, monitoring, and analysis**
+**Correct Answer: D) A virtual replica of a physical asset or facility that can be used for simulation, monitoring, and analysis**
 
 A digital twin is a virtual model of a physical asset that is continuously updated with real-world data. In construction, digital twins can be used for facility management, energy modeling, predictive maintenance, and simulation of construction sequences.
 
@@ -1699,7 +1707,7 @@ Rebuilding a physical office within 24 hours is not realistic or part of an IT d
 ---
 
 ### Question 86. [Domain 6]
-**Correct Answer: B) Version control, audit trails, access permissions, and search capability for project documents**
+**Correct Answer: A) Version control, audit trails, access permissions, and search capability for project documents**
 
 A construction document management system must provide version control (to track document revisions), audit trails (who accessed/changed what), access permissions (to restrict sensitive documents), and robust search capability across the large volume of project documents.
 
@@ -1708,25 +1716,25 @@ A construction document management system must provide version control (to track
 ---
 
 ### Question 87. [Domain 6]
-**Correct Answer: B) Insufficient training and change management, leading to poor user adoption**
+**Correct Answer: D) Insufficient training and change management, leading to poor user adoption**
 
-The #1 cause of ERP implementation failure across all industries, including construction, is poor user adoption driven by insufficient training and change management. Users revert to old systems and workarounds when they are not properly trained and supported through the transition.
+Poor user adoption, driven by insufficient training and change management, is among the most commonly cited causes of ERP implementation failure. Users revert to old systems and workarounds when they are not properly trained and supported through the transition.
 
 *Reference: Domain 6 — ERP Implementation*
 
 ---
 
 ### Question 88. [Domain 7] — Integrated Scenario Set B
-**Correct Answer: B) $8,000,000**
+**Correct Answer: C) $8,000,000**
 
-Enterprise Value = EBITDA x Multiple = $2,000,000 x 4 = $8,000,000. EBITDA multiples of 3-6x are typical for mid-size construction companies, with the specific multiple depending on specialization, backlog quality, geographic diversification, and management depth.
+Enterprise Value = EBITDA x Multiple = $2,000,000 x 4 = $8,000,000. EBITDA multiples of 3-6x are a commonly quoted rule of thumb for mid-size construction companies, not a standard; the specific multiple depends on specialization, backlog quality, geographic diversification, and management depth.
 
 *Reference: Domain 7 — M&A and Valuation in Construction*
 
 ---
 
 ### Question 89. [Domain 7] — Integrated Scenario Set B
-**Correct Answer: B) Whether SBG's key project managers and estimators will stay after the acquisition, since construction is a relationship-driven business**
+**Correct Answer: C) Whether SBG's key project managers and estimators will stay after the acquisition, since construction is a relationship-driven business**
 
 In construction acquisitions, the most significant risk is key person dependency. Client relationships, subcontractor relationships, estimating knowledge, and institutional knowledge reside in people, not systems. If key PMs and estimators leave after the acquisition, the value of the acquired company (including its backlog) can evaporate quickly.
 
@@ -1737,7 +1745,7 @@ In construction acquisitions, the most significant risk is key person dependency
 ### Question 90. [Domain 7] — Integrated Scenario Set B
 **Correct Answer: B) The actual equity value may be higher than stated because under-billings represent earned but unbilled revenue (a hidden asset)**
 
-Under-billings of $800,000 not reflected in the financial statements represent revenue that has been earned but not yet billed. This is a hidden asset that increases the true equity value of SBG. Proper due diligence should include a thorough WIP review to identify such adjustments.
+Under-billings of $800,000 not reflected in the financial statements represent revenue that has been earned but not yet billed. This is a hidden asset that increases the true equity value of SBG. Treat it as a hidden asset only after testing it: under-billings that rest on unapproved change orders or understated costs to complete may not be collectible and can point to a hidden loss instead. Proper due diligence should include a thorough WIP review.
 
 *Reference: Domain 7 — Due Diligence in Construction Acquisitions; WIP-MASTERY.md*
 
@@ -1753,7 +1761,7 @@ In an asset purchase, the buyer allocates the purchase price to the acquired ass
 ---
 
 ### Question 92. [Domain 2] — Integrated Scenario Set C
-**Correct Answer: B) Include the change order as variable consideration using the most likely amount or expected value approach, constrained so that a significant reversal is not probable**
+**Correct Answer: D) Include the change order as variable consideration using the most likely amount or expected value approach, included only to the extent it is probable that a significant reversal will not occur**
 
 Under ASC 606, pending change orders are treated as variable consideration. The contractor estimates the amount using either the expected value or most likely amount approach, then applies the constraint — including the amount only to the extent it is probable that a significant reversal of cumulative revenue will not occur. Since CII believes approval is probable, some portion of the change order should be included in the transaction price, subject to the constraint.
 
@@ -1771,9 +1779,9 @@ Proper change order documentation requires comprehensive records proving: (1) th
 ---
 
 ### Question 94. [Domain 4] — Integrated Scenario Set C
-**Correct Answer: B) The additional $1.8 million in costs reduces taxable income by lowering the profit percentage, but the change order revenue is not included until finalized**
+**Correct Answer: B) The added $1.8 million raises estimated total contract costs, and change order revenue is added to the total contract price as soon as, and to the extent, CII can reasonably predict it will be earned**
 
-For tax PCM, the additional costs incurred are included in the computation (they reduce the profit percentage by increasing total estimated costs). However, the change order revenue should not be included in the contract price until the amount is reasonably determinable and the modification is finalized, as IRC 460 has specific rules about when contract price adjustments are recognized.
+For tax PCM, reasonably predictable costs, including those from changed conditions, go into estimated total allocable contract costs. On the revenue side, [Treas. Reg. 1.460-4(b)(4)](https://www.law.cornell.edu/cfr/text/26/1.460-4) includes contingent amounts such as bonuses, claims, and amounts in dispute in the total contract price once the taxpayer can reasonably predict they will be earned, and no later than when they are included in income for financial reporting. Formal approval is not the trigger. Because CII considers approval probable and would include a constrained amount under ASC 606 (Question 92), at least that amount also goes into the tax contract price. The full $2.2 million is included only if all of it is reasonably predictable.
 
 *Reference: Domain 4 — PCM for Tax; Change Orders in Tax Accounting*
 
@@ -1807,7 +1815,7 @@ Strong backlog with declining margins suggests project-level profitability probl
 ---
 
 ### Question 98. [Domain 7]
-**Correct Answer: B) Key relationships with owners, sureties, and banks are often tied to specific individuals, and the loss of those individuals can threaten bonding capacity and banking relationships**
+**Correct Answer: D) Key relationships with owners, sureties, and banks are often tied to specific individuals, and the loss of those individuals can threaten bonding capacity and banking relationships**
 
 Construction is a relationship-intensive industry. Bonding companies underwrite the PEOPLE running the company as much as the financial statements. Banking relationships are often personal. If a key principal dies or retires without a succession plan, the surety may reduce bonding capacity, banks may tighten credit, and key clients may move their work elsewhere.
 
@@ -1835,12 +1843,14 @@ Sureties typically request audited financial statements, WIP schedules, backlog 
 
 ## Score Interpretation
 
+These bands are this guide's own study benchmarks. The CCIFP passing score is criterion-referenced and is [not published](https://ccifp.cfma.org/procedure-scoring), so no practice score guarantees a pass.
+
 | Score | Assessment |
 |-------|-----------|
-| **90-100** | Exceptional — you are well-prepared for the exam |
-| **80-89** | Strong — review missed topics and you should pass comfortably |
-| **70-79** | Passing range — target the specific domains where you missed questions |
+| **90-100** | Excellent — keep skills fresh with mixed-topic review |
+| **80-89** | Strong — review the topics you missed |
+| **70-79** | Fair — target the specific domains where you missed questions |
 | **60-69** | Needs improvement — focus study on weak domains before the exam |
 | **Below 60** | Significant preparation needed — review all domain guides and retake |
 
-**Exam Day Reminder:** The actual CCIFP exam is ~200 questions in 4 hours. This 100-question practice exam at 2 hours mirrors that pace. If you can score 70+ here under timed conditions, you are on track.
+**Exam Day Reminder:** The actual CCIFP exam is 200 questions in 4.5 hours, or 1.35 minutes per question. This 100-question practice exam at 2 hours 15 minutes mirrors that pace.

@@ -1,4 +1,6 @@
-# CCIFP Flash Cards: 500+ Exam-Ready Cards
+# CCIFP Flash Cards: 530 Study Cards
+
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
 
 > **Organized by domain, tiered by difficulty.** Format is Q/A for easy import into Anki, Quizlet, or any spaced-repetition app.
 >
@@ -6,6 +8,10 @@
 > - **Foundational** — Core definitions and concepts (learn first)
 > - **Intermediate** — Application and connections (learn second)
 > - **Advanced** — Scenarios, calculations, and traps (master last)
+>
+> **Study modules, not exam domains.** The 7 groups below are this repository's modules. The exam outline has 8 content areas: Accounting and Reporting 23%, Income Recognition 21%, Budgeting and Planning 14%, Risk Management 13%, Legal 9%, Human Resources 7%, Information Technology 7%, Taxes 6% ([source](https://ccifp.cfma.org/examcontent)). Taxes has 75 cards here but only about 12 of 200 exam questions, so give the Module 2 cards the most time.
+>
+> **Rules of thumb are labeled or meant as such.** Dollar costs, percentages, and benchmark ranges in the bonding, IT, and management cards are rough illustrations unless a source is linked. They are not published CFMA or CCIFP figures; check current data before using one in a real decision.
 
 ---
 
@@ -13,7 +19,7 @@
 
 1. **Week 1-2**: Study Foundational cards for the domain you're covering
 2. **Week 3-8**: Add Intermediate cards as you deepen domain knowledge
-3. **Week 9-12**: Drill Advanced cards — these mirror exam difficulty
+3. **Week 9-12**: Drill Advanced cards — application and calculation practice
 4. **Daily**: Review 25-50 cards using spaced repetition (new + review)
 5. **Pre-exam**: Focus on Advanced cards you keep getting wrong
 
@@ -61,7 +67,7 @@ A: (1) Bid bond — guarantees the bidder will enter the contract if awarded (ty
 
 **Card 10**
 Q: What federal law requires bonds on federal construction projects?
-A: The Miller Act requires performance and payment bonds on federal construction projects exceeding $150,000.
+A: The Miller Act requires performance and payment bonds on federal construction projects exceeding $150,000 under the FAR (the statute itself says $100,000). For contracts above $35,000 and up to $150,000, the FAR calls for alternative payment protection instead.
 
 **Card 11**
 Q: What is a CGL (Commercial General Liability) policy?
@@ -85,11 +91,11 @@ A: The process where an owner evaluates potential contractors BEFORE allowing th
 
 **Card 16**
 Q: What is CFMA?
-A: Construction Financial Management Association — the primary professional association for construction financial professionals. Administers the CCIFP through its affiliate ICCIFP. Publishes annual financial benchmarks.
+A: Construction Financial Management Association — the primary professional association for construction financial professionals. The CCIFP program is run at ccifp.cfma.org (older materials refer to the institute as ICCIFP). Publishes the Construction Financial Benchmarker.
 
 **Card 17**
 Q: What is retention (retainage)?
-A: A percentage of each progress payment (typically 5-10%) withheld by the owner until project completion. Provides the owner security that the contractor will complete all punch list items. Released upon substantial completion.
+A: A percentage of each progress payment (typically 5-10%) withheld by the owner until project completion. Provides the owner security that the contractor will complete all punch list items. Often reduced or partly released at substantial completion, with the balance at final completion. Many states cap the percentage, so check the state rule.
 
 **Card 18**
 Q: What is a GMP (Guaranteed Maximum Price)?
@@ -127,7 +133,7 @@ A: Associated General Contractors of America — the largest and oldest national
 
 **Card 26**
 Q: A contractor's net worth is $4M. Estimate their approximate aggregate bonding capacity using the industry rule of thumb.
-A: Approximately $40M (10× net worth). This is a rough guideline — actual capacity depends on working capital, WIP profile, management quality, track record, and surety relationship. Strong contractors may get 15×; weaker ones 5×.
+A: Approximately $40M (10× net worth). Sureties also test 10-20× *adjusted* working capital, and the LOWER result usually governs. This is a rough guideline — actual capacity depends on working capital, WIP profile, management quality, track record, and surety relationship. Strong contractors may get 15×; weaker ones 5×.
 
 **Card 27**
 Q: What factors determine a contractor's bonding capacity?
@@ -163,7 +169,7 @@ A: Audited statements provide the highest level of assurance. The auditor has te
 
 **Card 35**
 Q: What is the difference between residential and commercial construction from a financial perspective?
-A: Residential: shorter project duration, higher volume/lower margin, consumer customers, less bonding requirement, more warranty obligations, cyclical (tied to housing/interest rates). Commercial: longer duration, lower volume/higher margin, business/government customers, bonding often required, more complex contracts.
+A: Residential: shorter project duration, more and smaller jobs, consumer customers, less bonding requirement, more warranty obligations, cyclical (tied to housing/interest rates). Commercial: longer duration, fewer and larger jobs, business/government customers, bonding often required, more complex contracts. Margins vary by firm and market in both.
 
 **Card 36**
 Q: What is an addendum vs. a change order?
@@ -171,7 +177,7 @@ A: Addendum: modification to bid documents issued BEFORE bids are opened (pre-co
 
 **Card 37**
 Q: What is an allowance in a construction contract?
-A: A dollar amount included in the contract for items not yet fully specified (e.g., $50,000 allowance for light fixtures). When the item is selected, the actual cost replaces the allowance. If actual cost exceeds the allowance, a change order increases the contract.
+A: A dollar amount included in the contract for items not yet fully specified (e.g., $50,000 allowance for light fixtures). When the item is selected, the actual cost replaces the allowance. If actual cost exceeds the allowance, a change order increases the contract; if it is lower, a change order normally reduces it.
 
 **Card 38**
 Q: What are flow-down provisions in subcontracts?
@@ -207,7 +213,7 @@ A: Design-Build Institute of America — the professional association promoting 
 
 **Card 46**
 Q: What is a bid bond forfeiture? When does it occur?
-A: A bid bond is forfeited (paid to the owner) when the winning bidder refuses to enter into the contract at the bid price. The owner keeps the bid bond amount (typically 5-10% of the bid) as compensation for the cost of re-bidding or going to the next bidder.
+A: A bid bond is forfeited (paid to the owner) when the winning bidder refuses to enter into the contract at the bid price. The owner is compensated for re-bidding or going to the next bidder. Read the bond: some forfeit the full penal sum (typically 5-10% of the bid), while many pay only the difference between the two bids, up to that sum.
 
 **Card 47**
 Q: What is a "no damage for delay" clause?
@@ -229,7 +235,7 @@ A: (1) Construction spending data (Census Bureau), (2) Architecture Billings Ind
 
 **Card 51**
 Q: A contractor has equity of $3M, working capital of $1.5M, and a clean WIP (no significant over-billings). Their largest current project is $8M. They want to bid a $20M project. Can they likely get bonded?
-A: Likely NO without changes. Aggregate capacity ≈ $40M (10× equity), but single project limit is typically 30-50% of aggregate = $12-20M. With $8M already in backlog, a $20M new project may push aggregate near $28M+ plus the $20M = $48M, above capacity. Options: increase equity, get a co-surety, or joint venture.
+A: Likely NO without changes. Test both measures: 10× equity = $30M, and 10× working capital = $15M (up to $30M at 20×). The lower one usually governs. Single-job limits often run about 10× adjusted working capital = $15M, so a $20M job is above it. The total program would be up to $28M ($8M existing + $20M new), above a $15M aggregate and at the very top of the range. Options: increase equity or working capital, get a co-surety, or joint venture. (Rules of thumb; each surety underwrites differently.)
 
 **Card 52**
 Q: An owner is deciding between OCIP and CCIP for a $200M hospital project. What factors should drive the decision?
@@ -261,7 +267,7 @@ A: Technically synonymous in most jurisdictions, but sometimes distinguished: in
 
 **Card 59**
 Q: A municipality requires contractors to carry $5M in CGL coverage. A small sub with $500K revenue is bidding. What's the practical challenge?
-A: The sub likely can't get or afford $5M in CGL coverage on their own — their revenue doesn't justify the premium. Solutions: (1) Obtain excess/umbrella policy layered on top of primary CGL, (2) Have the GC add them to the GC's umbrella as additional insured, (3) Project wrap-up (OCIP/CCIP) may provide the required coverage, (4) Sub may need to pass on the project.
+A: The sub likely can't get or afford $5M in CGL coverage on their own — their revenue doesn't justify the premium. Solutions: (1) Obtain excess/umbrella policy layered on top of primary CGL, (2) Ask the GC and owner to accept a lower limit that fits the sub's scope, (3) Project wrap-up (OCIP/CCIP) may provide the required coverage, (4) Sub may need to pass on the project.
 
 **Card 60**
 Q: A GC is evaluating a project delivered under IPD. How should they analyze the financial risk differently than a traditional lump sum project?
@@ -273,11 +279,11 @@ A: Pay-if-paid: GC's obligation to pay sub is conditioned on GC receiving paymen
 
 **Card 62**
 Q: How does a joint venture typically appear on each venturer's financial statements?
-A: Depends on the accounting method: (1) Proportionate consolidation — each venturer includes their proportionate share of JV assets, liabilities, revenue, and expenses on their own statements. (2) Equity method — each venturer shows a single line "Investment in JV" (asset) and "Equity in JV earnings" (income). Choice depends on GAAP guidance and level of control.
+A: Depends on the accounting method: (1) Consolidation if the venturer controls the JV or is the primary beneficiary of a VIE. (2) Proportionate consolidation — each venturer includes its share of JV assets, liabilities, revenue, and expenses; US GAAP allows this only for unconsolidated investments in *unincorporated* entities in the construction or extractive industries. (3) Equity method — each venturer shows a single line "Investment in JV" (asset) and "Equity in JV earnings" (income). Choice depends on GAAP guidance and level of control.
 
 **Card 63**
 Q: A contractor's bank covenant requires a current ratio ≥ 1.25. Current assets are $8M and current liabilities are $7M. An $800K over-billing from one project would reclassify as under-billing after a WIP revision. What's the impact?
-A: Current ratio before: $8M / $7M = 1.14 (already in violation!). If $800K moves from over-billing (current liability) to under-billing (current asset): Current assets = $8.8M, Current liabilities = $6.2M, Current ratio = 1.42. This shows how WIP adjustments can make or break covenant compliance. The CFO needs to review WIP carefully every period.
+A: Current ratio before: $8M / $7M = 1.14 (already in violation!). If $800K moves from over-billing (current liability) to under-billing (current asset): Current assets = $8.8M, Current liabilities = $6.2M, Current ratio = 1.42. (A project that goes from $800K over-billed to $800K under-billed had a $1.6M increase in earned revenue, so verify the revision.) This shows how WIP adjustments can make or break covenant compliance. The CFO needs to review WIP carefully every period.
 
 **Card 64**
 Q: What is construction industry "seasonality" and how does it affect financial reporting?
@@ -313,7 +319,7 @@ A: Industrial: specialized equipment and processes (reactors, piping), higher sa
 
 **Card 72**
 Q: A GC has three open projects. Over-billings total $2.5M and under-billings total $1.8M. Can these be netted on the balance sheet?
-A: Generally NO under GAAP. Over-billings and under-billings should be presented separately (gross) on the balance sheet unless contracts are with the same customer and a right of setoff exists. Over-billings = current liability; under-billings = current asset. Netting would understate both assets and liabilities, misleading financial statement users.
+A: NO, not across different contracts. ASC 606 presents each contract *net* as a single contract asset or contract liability, so billings and revenue on one job are netted, but one job's over-billing is not offset against another job's under-billing. Contracts that must be combined under ASC 606 count as one contract. Here: contract liabilities $2.5M, contract assets $1.8M. Netting would understate both.
 
 **Card 73**
 Q: What is "constructability review" and which project delivery method most emphasizes it?
@@ -335,7 +341,7 @@ A: An indefinite-delivery/indefinite-quantity (IDIQ) contract where the owner is
 
 **Card 76**
 Q: What standard governs revenue recognition for construction contracts under current GAAP?
-A: ASC 606 — Revenue from Contracts with Customers (effective 2018 for public, 2019 for private entities). Replaced ASC 605 and SOP 81-1. Uses a 5-step model applicable to all industries, including construction.
+A: ASC 606 — Revenue from Contracts with Customers (effective 2018 for public, 2019 for private entities, with an optional extra year for some under ASU 2020-05). Replaced ASC 605 and SOP 81-1. Uses a 5-step model applicable to all industries, including construction.
 
 **Card 77**
 Q: What are the 5 steps of the ASC 606 revenue recognition model?
@@ -363,7 +369,7 @@ A: Under-billing occurs when earned revenue to date EXCEEDS billings to date. It
 
 **Card 83**
 Q: What happens when a construction contract is estimated to result in a loss?
-A: The ENTIRE estimated loss must be recognized IMMEDIATELY — not just the proportional amount based on percentage complete. This is a critical rule. If total estimated cost = $5M and contract price = $4M, the full $1M loss is recognized as soon as the loss is identified.
+A: The ENTIRE estimated loss must be recognized IMMEDIATELY — not just the proportional amount based on percentage complete. This is a critical rule. If total estimated cost = $5M and contract price = $4M, the full $1M loss is recognized as soon as the loss is identified. The added provision = total loss − loss already recognized.
 
 **Card 84**
 Q: What is a WIP (Work-in-Progress) schedule?
@@ -371,19 +377,19 @@ A: The most important financial schedule in construction. It shows the status of
 
 **Card 85**
 Q: What is "fade" in construction accounting?
-A: The change in estimated gross profit on a contract from period to period. Positive fade = profit estimate increasing (good). Negative fade = profit estimate decreasing (bad). Fade analysis is critical for detecting estimating problems, job cost issues, and WIP manipulation.
+A: A DECREASE in estimated gross profit on a contract from period to period. The opposite, an increase, is usually called profit "gain" (some people say "positive fade"). Fade analysis is critical for detecting estimating problems, job cost issues, and WIP manipulation.
 
 **Card 86**
 Q: Under ASC 606, what is "variable consideration"?
-A: Components of the transaction price that are uncertain: incentive fees, bonus payments, claims against the owner, change orders (especially unapproved), liquidated damages, penalty clauses. Include only when "highly probable" a significant reversal won't occur.
+A: Consideration whose amount is uncertain: incentive fees, bonus payments, claims against the owner, unapproved or unpriced change orders, liquidated damages, penalty clauses. Include only to the extent it is "probable" that a significant revenue reversal won't occur.
 
 **Card 87**
 Q: What is the "constraint" on variable consideration under ASC 606?
-A: Variable consideration should be included in the transaction price ONLY to the extent it is "highly probable" that a significant reversal of cumulative revenue recognized will NOT occur when the uncertainty is resolved. This is a cautious threshold.
+A: Variable consideration should be included in the transaction price ONLY to the extent it is "probable" that a significant reversal of cumulative revenue recognized will NOT occur when the uncertainty is resolved. In US GAAP "probable" means likely to occur. IFRS 15 says "highly probable"; the two are treated as having the same meaning.
 
 **Card 88**
-Q: What are the two types of contract modifications under ASC 606?
-A: (1) Prospective: modification creates a new performance obligation → account for the new PO separately going forward. (2) Cumulative catch-up: modification doesn't create a new PO → adjust cumulative revenue and remeasure % complete as if the modification existed from the start.
+Q: What are the three ways to account for contract modifications under ASC 606?
+A: (1) Separate contract: adds distinct goods/services at their standalone selling price → account for it on its own. (2) Prospective: the *remaining* goods/services are distinct from those already transferred, but the change isn't a separate contract → treat as ending the old contract and starting a new one. (3) Cumulative catch-up: the remaining work is not distinct (most construction change orders) → update price and % complete and adjust revenue to date.
 
 **Card 89**
 Q: What replaced the "percentage-of-completion method" (PCM) under GAAP?
@@ -391,7 +397,7 @@ A: ASC 606 replaced it with "revenue recognized over time using the input method
 
 **Card 90**
 Q: What is uninstalled materials and how does it affect % complete?
-A: Materials purchased for a project but not yet incorporated into the work (e.g., steel delivered to site but not erected). Generally EXCLUDED from the % complete calculation because including them would inflate revenue recognition. Exception: immaterial amounts may be included.
+A: Materials purchased for a project but not yet incorporated into the work. If four conditions are met (not distinct; customer gets control well before the related services; cost is significant; bought from a third party without significant design involvement), take the cost out of the numerator, the denominator, and the price, and recognize revenue on it equal to its cost (ASC 606-10-55-21(b)). If the contractor still controls the materials, they are inventory. If the conditions aren't met, they are ordinary contract costs.
 
 **Card 91**
 Q: What is a "performance obligation" under ASC 606?
@@ -399,11 +405,11 @@ A: A promise to transfer a distinct good or service to the customer. In construc
 
 **Card 92**
 Q: How are approved change orders treated under ASC 606?
-A: Approved change orders are contract modifications. If the change order adds a distinct good/service at its standalone selling price → prospective treatment (new PO). If it just changes the price or scope of existing work → cumulative catch-up (adjust transaction price and % complete).
+A: Approved change orders are contract modifications. If the change order adds a distinct good/service at its standalone selling price → separate contract. If it changes the price or scope of existing, non-distinct work → cumulative catch-up (adjust transaction price and % complete).
 
 **Card 93**
 Q: How are unapproved change orders and claims treated under ASC 606?
-A: As variable consideration. Include in the transaction price ONLY to the extent it is "highly probable" a significant reversal won't occur. Must have strong basis for recovery (e.g., legal entitlement, strong documentation). This is often MORE restrictive than the old SOP 81-1 treatment.
+A: As variable consideration. Include in the transaction price ONLY to the extent it is "probable" a significant reversal won't occur. Must have strong basis for recovery (e.g., legal entitlement, strong documentation). The question is different from old SOP 81-1: will recognized revenue have to be reversed, not just is recovery probable.
 
 **Card 94**
 Q: What is a contract asset under ASC 606?
@@ -427,19 +433,19 @@ A: Lease accounting standard requiring lessees to recognize right-of-use assets 
 
 **Card 99**
 Q: What is ASC 326 (CECL) and how does it affect construction companies?
-A: Current Expected Credit Losses. Requires estimating lifetime expected losses on financial assets at inception (not waiting for incurred losses). Construction impact: retention receivables, contract receivables, and notes receivable must be evaluated for expected losses. Changes reserve methodology from "incurred" to "expected."
+A: Current Expected Credit Losses. Requires estimating lifetime expected losses on financial assets at inception (not waiting for incurred losses). Construction impact: retention receivables, contract receivables, and notes receivable must be evaluated for expected losses. Changes reserve methodology from "incurred" to "expected." ASU 2025-05 (annual periods beginning after December 15, 2025) lets any entity assume balance-sheet-date conditions continue for *current* receivables and contract assets, and lets non-public entities that elect this also consider cash collected after year-end.
 
 **Card 100**
 Q: What is the difference between a compilation, review, and audit?
-A: Compilation: CPA presents financial statements from management's data. No assurance. Lowest level. Review: CPA performs analytical procedures and inquiries. Limited assurance (nothing came to our attention). Audit: CPA tests transactions, confirms balances, evaluates controls. Reasonable assurance (fair presentation opinion). Sureties typically require audited statements.
+A: Compilation: CPA presents financial statements from management's data. No assurance. Lowest level. Review: CPA performs analytical procedures and inquiries. Limited assurance (nothing came to our attention). Audit: CPA tests transactions, confirms balances, obtains an understanding of internal control. Reasonable assurance (fair presentation opinion). Many sureties require reviewed or audited statements, with audits favored for larger programs.
 
 **Card 101**
 Q: What are the main construction-specific disclosures required under ASC 606?
-A: (1) Disaggregation of revenue (by contract type, geography, timing), (2) Contract balances (receivables, contract assets, contract liabilities), (3) Remaining performance obligations (backlog), (4) Significant judgments (variable consideration, progress measurement), (5) Contract costs capitalized.
+A: (1) Disaggregation of revenue (by contract type, geography, timing), (2) Contract balances (receivables, contract assets, contract liabilities), (3) Remaining performance obligations (backlog), (4) Significant judgments (variable consideration, progress measurement), (5) Contract costs capitalized. Nonpublic entities may elect to omit much of this, including backlog, but must still give opening and closing receivables, contract assets, and contract liabilities.
 
 **Card 102**
 Q: How is retention (retainage) classified on the balance sheet?
-A: As a receivable. Current portion = retention expected to be collected within 12 months. Non-current portion = retention on projects extending beyond 12 months. Subject to CECL impairment analysis.
+A: It depends on what is left before payment. If only time must pass, it is a receivable. If release depends on further performance, completion, or acceptance, it is part of that contract's net contract asset or contract liability (FASB staff paper, April 2025). Contractors usually classify current vs. non-current by operating cycle, which can exceed 12 months, and disclose it. Both forms are subject to CECL.
 
 **Card 103**
 Q: What is mobilization cost and how is it accounted for?
@@ -451,7 +457,7 @@ A: A charge by one party (usually GC) to another (usually sub) for work the sub 
 
 **Card 105**
 Q: Can over-billings and under-billings be netted on the balance sheet?
-A: Generally NO. They must be presented separately (gross) on the balance sheet. Over-billings = current liability; under-billings = current asset. Netting is only allowed if contracts are with the same customer and a legal right of setoff exists.
+A: NO, not between separate contracts. Each contract is presented net as one contract asset or one contract liability (ASC 606-10-45-1); different contracts are not offset against each other. Over-billings = current liability; under-billings = current asset. Contracts combined under ASC 606 are treated as one contract.
 
 **Card 106**
 Q: What is a "combined contract" under ASC 606?
@@ -459,7 +465,7 @@ A: Two or more contracts with the same customer (or related parties) that are co
 
 **Card 107**
 Q: What is a "segmented contract" under ASC 606?
-A: A single contract that is split into separate performance obligations when it contains distinct goods or services. In construction, this is less common — most contracts are single POs.
+A: "Segmenting" is SOP 81-1 language. The ASC 606 equivalent is a single contract that is split into separate performance obligations when it contains distinct goods or services. In construction, this is less common — most contracts are single POs.
 
 **Card 108**
 Q: Under ASC 606, when should the output method be used instead of the input (cost-to-cost) method?
@@ -471,11 +477,11 @@ A: Two types: (1) Assurance-type — standard workmanship warranty (not a separa
 
 **Card 110**
 Q: What is the "significant financing component" in ASC 606?
-A: When the timing of payments differs significantly from the timing of performance and provides a financing benefit. In construction, rare because progress billings roughly track performance. Exception might exist for contracts with very long payment terms.
+A: When the timing of payments differs significantly from the timing of performance and provides a financing benefit. In construction, rare because progress billings roughly track performance. Exception might exist for contracts with very long payment terms. No adjustment is needed when payment and performance are expected to be one year or less apart, and retainage held to protect the owner is not financing.
 
 **Card 111**
 Q: How does ASC 606 treat non-cash consideration?
-A: Measured at fair value. In construction, this might include owner-furnished materials or equipment. Include the fair value in the transaction price.
+A: Measured at fair value. In construction, this might include owner-furnished materials or equipment. Include the fair value in the transaction price only if the contractor obtains control of the items.
 
 **Card 112**
 Q: What is the equity method for construction joint ventures?
@@ -483,7 +489,7 @@ A: The venturer records: (1) "Investment in JV" as a single asset line, (2) "Equ
 
 **Card 113**
 Q: What is proportionate consolidation for construction joint ventures?
-A: Each venturer includes their proportionate share of JV assets, liabilities, revenue, and expenses in their own financial statements. Provides more detailed reporting. Under US GAAP, generally used when the JV is a "jointly controlled entity" and certain criteria are met.
+A: Each venturer includes their proportionate share of JV assets, liabilities, revenue, and expenses in their own financial statements. Provides more detailed reporting. US GAAP permits it only for unconsolidated investments in *unincorporated* entities in the construction or extractive industries.
 
 **Card 114**
 Q: What makes a construction company's financial statements unique compared to a manufacturer or retailer?
@@ -507,15 +513,15 @@ A: A contract where the contractor is reimbursed for costs plus a fee. Revenue =
 
 **Card 119**
 Q: How does ASC 842 affect a contractor who leases heavy equipment?
-A: Under ASC 842, the contractor must recognize: (1) Right-of-use (ROU) asset (on balance sheet), (2) Lease liability (on balance sheet). This increases both assets and liabilities, potentially affecting debt-to-equity ratios, bonding capacity, and bank covenants. Short-term leases (<12 months) are exempt.
+A: Under ASC 842, the contractor must recognize: (1) Right-of-use (ROU) asset (on balance sheet), (2) Lease liability (on balance sheet). This increases both assets and liabilities, potentially affecting debt-to-equity ratios, bonding capacity, and bank covenants. Leases of 12 months or less with no purchase option the lessee is reasonably certain to exercise can be kept off the balance sheet by policy election.
 
 **Card 120**
 Q: What are the key financial ratios that sureties and banks evaluate for construction companies?
 A: (1) Current ratio (current assets / current liabilities), (2) Working capital, (3) Debt-to-equity, (4) Net profit margin, (5) Revenue trend, (6) Backlog, (7) Under-billing ratio (under-billings / equity), (8) Over-billing trend, (9) Fade analysis (profit trend on jobs), (10) Cash flow from operations.
 
 **Card 121**
-Q: What is a "claims and estimated earnings" entry?
-A: Journal entry recognizing revenue from a claim against the owner (e.g., for delay damages, changed conditions). Under ASC 606, only include if it meets the "highly probable" constraint for variable consideration. DR: Contract Asset / CR: Revenue.
+Q: What entry records revenue from a claim that passes the variable consideration constraint?
+A: Journal entry recognizing revenue from a claim against the owner (e.g., for delay damages, changed conditions). Under ASC 606, only include if it meets the "probable" constraint for variable consideration. DR: Contract Asset / CR: Revenue (through the updated transaction price and % complete).
 
 **Card 122**
 Q: What is an "estimate at completion" (EAC) in the context of WIP?
@@ -527,11 +533,11 @@ A: Under current GAAP (ASC 606), the completed contract method is generally NOT 
 
 **Card 124**
 Q: What is "ASC 805" and how does it relate to construction?
-A: Business Combinations. Applies when one construction company acquires another. Key issues: (1) Identifying and valuing intangible assets (backlog, customer relationships, trade names), (2) Goodwill calculation, (3) Measuring fair value of WIP contracts acquired, (4) Contingent consideration (earnouts).
+A: Business Combinations. Applies when one construction company acquires another. Key issues: (1) Identifying and valuing intangible assets (backlog, customer relationships, trade names), (2) Goodwill calculation, (3) Measuring acquired contract assets and liabilities under ASC 606 as if the buyer had originated them (ASU 2021-08), not at fair value, (4) Contingent consideration (earnouts).
 
 **Card 125**
 Q: What is a "variable interest entity" (VIE) in the context of construction JVs?
-A: An entity where the equity investors do not have sufficient equity at risk, cannot make decisions about the entity's activities, or do not absorb expected losses/returns. If a contractor is the primary beneficiary of a VIE (controls it and absorbs losses/returns), they must consolidate it. Common in construction JVs with unequal risk-sharing.
+A: An entity where the equity investors do not have sufficient equity at risk, cannot make decisions about the entity's activities, or do not absorb expected losses/returns. If a contractor is the primary beneficiary of a VIE (controls it and absorbs losses/returns), they must consolidate it. Private companies may elect not to apply the VIE rules to certain entities under common control (ASU 2018-17). Common in construction JVs with unequal risk-sharing.
 
 ## Intermediate (Cards 126-175)
 
@@ -545,12 +551,12 @@ A: Earned revenue to date = $4,000,000. Costs to date = $3,250,000. Gross profit
 
 **Card 128**
 Q: Contract price = $5M. Total estimated cost = $5.5M. Costs incurred = $2M. Billings = $1.8M. What should the contractor recognize?
-A: This is a LOSS CONTRACT. Total estimated loss = $5,500,000 − $5,000,000 = $500,000. The entire $500,000 loss must be recognized IMMEDIATELY. % complete = $2M / $5.5M = 36.36%. Earned revenue = $1,818,182. But loss recognized = full $500,000, not just $181,818.
+A: This is a LOSS CONTRACT. Total estimated loss = $5,500,000 − $5,000,000 = $500,000. The entire $500,000 loss must be recognized IMMEDIATELY. % complete = $2M / $5.5M = 36.36%. Earned revenue = $1,818,182. The normal calculation already shows a $181,818 loss, so add a provision of $318,182 to reach the full $500,000.
 
 **Card 129**
 Q: A contractor has these WIP results. Calculate net over/under billing:
 Project A: Over-billed $200K. Project B: Under-billed $350K. Project C: Over-billed $100K.
-A: Net = $200K + $100K over-billed − $350K under-billed = ($50K) net under-billed. BUT on the balance sheet, present GROSS: Over-billings (liability) = $300K. Under-billings (asset) = $350K. Do NOT net unless same customer with right of setoff.
+A: Net = $200K + $100K over-billed − $350K under-billed = ($50K) net under-billed. BUT on the balance sheet, present GROSS: Over-billings (liability) = $300K. Under-billings (asset) = $350K. Do NOT net separate contracts against each other.
 
 **Card 130**
 Q: A contract was 40% complete last year with $6M earned revenue. This year it's 75% complete on a $20M contract. How much revenue is recognized this year?
@@ -561,8 +567,8 @@ Q: How does a change order that increases the contract price by $500K but doesn'
 A: Cumulative catch-up treatment: (1) Increase transaction price by $500K, (2) Add any related costs to total estimated cost, (3) Recalculate % complete, (4) Recalculate cumulative earned revenue, (5) Difference between new cumulative earned revenue and prior cumulative = current period adjustment. The change is recognized as if it existed from contract inception.
 
 **Card 132**
-Q: A contractor has $1.2M in unapproved change orders on a $10M contract. They believe recovery is probable but not "highly probable." How much should be included in the transaction price under ASC 606?
-A: $0. Under ASC 606, variable consideration (including unapproved change orders) should only be included when it's "highly probable" that a significant revenue reversal won't occur. "Probable" (>50%) isn't enough — it must be "highly probable." Wait for stronger evidence before recognizing.
+Q: A contractor has $1.2M in unapproved change orders on a $10M contract. The owner disputes all of them, and the contractor cannot conclude it is probable that a significant revenue reversal would be avoided for any amount. How much should be included in the transaction price under ASC 606?
+A: $0. Variable consideration is included only to the extent it is probable that a significant reversal won't occur, and here the contractor can't support that conclusion for any part. Watch the wording: US GAAP says "probable" (likely to occur), while "highly probable" is the IFRS 15 phrase. If the contractor *could* support $500K of the $1.2M as probable not to reverse, it would include the $500K.
 
 **Card 133**
 Q: What is the cumulative catch-up method of recognizing a change in accounting estimate on a construction contract?
@@ -570,15 +576,15 @@ A: When cost estimates change during a contract: (1) Recalculate % complete usin
 
 **Card 134**
 Q: What is the difference between "contract assets" and "accounts receivable" under ASC 606?
-A: Accounts receivable: unconditional right to payment (only time needs to pass). Contract assets: conditional right to payment — performance is completed but billing hasn't occurred yet (conditional on something other than time). In construction: retention receivable = accounts receivable (time-conditioned). Under-billings = contract asset (billing hasn't been submitted).
+A: Accounts receivable: unconditional right to payment (only time needs to pass). Contract assets: conditional right to payment — performance is completed but billing hasn't occurred yet (conditional on something other than time). In construction: retention is a receivable only if nothing but time remains; if it depends on completion or acceptance, it belongs in the contract asset or liability. Under-billings = contract asset (billing hasn't been submitted).
 
 **Card 135**
-Q: A project is 60% complete. The PM revised the cost estimate, increasing total estimated cost from $4M to $4.8M on a $5M contract. What's the impact?
-A: Before revision: Estimated GP = $5M − $4M = $1M (20% margin). After revision: Estimated GP = $5M − $4.8M = $200K (4% margin). GP to date drops from $600K (60% × $1M) to $120K (60% × $200K). Current period must recognize NEGATIVE $480K adjustment to prior GP. (However, check actual % complete with new estimate.)
+Q: A project has $2.4M of costs to date on a $5M contract and was 60% complete based on a $4M cost estimate. The PM now raises total estimated cost to $4.8M. What's the impact?
+A: Before: estimated GP = $5M − $4M = $1M (20%). GP to date = 60% × $1M = $600K. After: % complete = $2.4M / $4.8M = 50%. Estimated GP = $200K (4%). Revenue to date = 50% × $5M = $2.5M (was $3.0M). GP to date = $2.5M − $2.4M = $100K. Current period adjustment = **−$500K** of both revenue and GP. Don't keep using 60%: raising the cost estimate also lowers % complete.
 
 **Card 136**
 Q: In the example above (Card 135), if total estimated cost increased to $5.5M instead of $4.8M, what happens?
-A: LOSS CONTRACT. Loss = $5.5M − $5M = $500K. Recognize the ENTIRE $500K loss immediately, regardless of % complete. If the contractor has already recognized some profit, the current period adjustment is even larger (reverse prior profit + recognize full loss).
+A: LOSS CONTRACT. Loss = $5.5M − $5M = $500K. Recognize the ENTIRE $500K loss immediately, regardless of % complete. Because $600K of profit was already recognized, the current period charge is $1.1M (reverse $600K + recognize the $500K loss).
 
 **Card 137**
 Q: What is "earned value" vs "earned revenue" in construction accounting?
@@ -586,11 +592,11 @@ A: Earned revenue = ASC 606 revenue recognized (% complete × contract price). E
 
 **Card 138**
 Q: What disclosures does ASC 606 require for remaining performance obligations (backlog)?
-A: Disclose: (1) Aggregate amount of transaction price allocated to unsatisfied (or partially unsatisfied) POs, (2) When the entity expects to recognize that revenue (either time bands or qualitative). Practical expedient available for contracts with original expected duration ≤ 1 year and for variable consideration tied directly to performance.
+A: Disclose: (1) Aggregate amount of transaction price allocated to unsatisfied (or partially unsatisfied) POs, (2) When the entity expects to recognize that revenue (either time bands or qualitative). Practical expedient available for contracts with original expected duration ≤ 1 year and for variable consideration tied directly to performance. Nonpublic entities may elect to omit this disclosure entirely.
 
 **Card 139**
 Q: How does a cost-plus contract with a GMP work under ASC 606?
-A: The GMP is the transaction price (maximum). Variable consideration includes: cost savings sharing (contractor gets a percentage of savings below GMP). Revenue = costs incurred + fee earned, subject to GMP ceiling. If costs approach GMP, recognize potential loss. Fee can be fixed or percentage.
+A: The transaction price is the *estimated* reimbursable cost plus fee, plus any expected share of savings (variable consideration), and it can't exceed the GMP. The GMP is the ceiling, not automatically the price. Revenue = costs incurred + fee earned, subject to GMP ceiling. If estimated cost exceeds the GMP, recognize the full expected loss. Fee can be fixed or percentage.
 
 **Card 140**
 Q: What is the "right of return" concept and does it apply to construction?
@@ -598,7 +604,7 @@ A: Generally NO. Right of return allows customers to return goods for refund. In
 
 **Card 141**
 Q: How should a contractor account for owner-furnished materials?
-A: Under ASC 606, if the contractor controls the materials before installing them → include fair value in transaction price and recognize as revenue when installed. If the contractor never controls them (owner provides directly to the project) → exclude from transaction price and % complete calculation.
+A: Under ASC 606, if the contractor controls the materials before installing them → include fair value in transaction price and costs, and recognize revenue through the measure of progress. If the contractor never controls them (owner provides directly to the project) → exclude from transaction price and % complete calculation.
 
 **Card 142**
 Q: What is a "series" of distinct services under ASC 606?
@@ -610,7 +616,7 @@ A: (1) Total estimated cost at completion (THE most critical estimate), (2) Esti
 
 **Card 144**
 Q: How is the provision for loss on a loss contract presented on the financial statements?
-A: If loss to date < total estimated loss: an additional provision is recorded. Balance sheet: accrued liability (provision for contract losses) for the estimated loss not yet incurred. Income statement: the full loss reduces gross profit in the current period.
+A: If loss to date < total estimated loss: an additional provision is recorded. Balance sheet: accrued liability (provision for contract losses) for the part of the loss not yet recognized. Income statement: the provision is an added contract cost, so the full loss reduces gross profit in the current period.
 
 **Card 145**
 Q: What is a "step method" of measuring progress?
@@ -618,11 +624,11 @@ A: An output method where revenue is recognized at contract milestones (e.g., 25
 
 **Card 146**
 Q: What is the impact of uninstalled materials on the % complete calculation? Give an example.
-A: Example: $10M contract, total estimated cost $8M. Costs incurred $3M, but $1M is steel delivered but not installed. With uninstalled materials: % = $3M/$8M = 37.5%. Without uninstalled materials: % = $2M/$7M = 28.6%. Excluding them prevents premature revenue recognition (37.5% vs 28.6% = $890K difference in revenue on a $10M contract).
+A: Example: $10M contract, total estimated cost $8M. Costs incurred $3M, but $1M is third-party equipment the owner controls, delivered but not installed, and the ASC 606-10-55-21(b) conditions are met. Including it: $3M/$8M = 37.5%, revenue = $3,750,000. Excluding it: $2M/$7M = 28.57%; revenue = 28.57% × ($10M − $1M) + $1M = $3,571,429. The difference is $178,571 of profit recognized too early. Remember to take the $1M out of the price as well as both cost figures.
 
 **Card 147**
 Q: What are the key differences between ASC 606 and the old SOP 81-1 for construction?
-A: (1) Terminology changed (PCM → over-time/input method), (2) 5-step model framework (more structured), (3) Variable consideration constraint ("highly probable" vs "probable"), (4) Contract modifications guidance (more detailed), (5) Combining/segmenting criteria updated, (6) Disclosure requirements expanded significantly, (7) Same fundamental outcome for most contractors.
+A: (1) Terminology changed (PCM → over-time/input method), (2) 5-step model framework (more structured), (3) Variable consideration constraint (asks whether recognized revenue would reverse, instead of whether recovery is probable), (4) Contract modifications guidance (more detailed), (5) Combining/segmenting criteria updated, (6) Disclosure requirements expanded significantly, (7) Same fundamental outcome for most contractors.
 
 **Card 148**
 Q: What is a "profit fade" vs "profit gain" on a WIP schedule?
@@ -630,27 +636,27 @@ A: Profit fade: estimated gross profit DECREASING from period to period (costs r
 
 **Card 149**
 Q: How should liquidated damages (LDs) be treated under ASC 606?
-A: As NEGATIVE variable consideration — they reduce the transaction price. Include the expected LD amount as a reduction to revenue if it is "highly probable" LDs will be assessed (e.g., the project is clearly behind schedule with no recovery plan). Don't wait until LDs are actually assessed if the probability is clear.
+A: As variable consideration that REDUCES the transaction price. Estimate expected LDs and include the full price only to the extent it is probable that a significant reversal won't occur. So if the project is clearly behind with no recovery plan, reduce revenue now; don't wait until LDs are assessed. If on-time completion is well supported, no reduction is needed.
 
 **Card 150**
-Q: What is the difference between a "prospective" and "cumulative catch-up" contract modification under ASC 606?
-A: Prospective: the modification is treated as a NEW, separate contract. Used when: (1) modification adds distinct goods/services AND (2) the price increase reflects standalone selling prices. Cumulative catch-up: the modification is treated as part of the original contract. Used when: modification doesn't meet BOTH criteria for prospective treatment. Adjustment is made as if the modification existed from inception.
+Q: What is the difference between separate-contract, prospective, and cumulative catch-up treatment of a contract modification under ASC 606?
+A: Separate contract: adds distinct goods/services AND the price reflects standalone selling prices. Prospective: not a separate contract, but the *remaining* goods/services are distinct from what was already transferred → treat as ending the old contract and starting a new one, with no change to past revenue. Cumulative catch-up: the remaining work is NOT distinct (the usual construction case) → part of the original contract, with an adjustment to revenue to date.
 
 **Card 151**
 Q: How does ASC 606 handle a contract modification that adds scope at a discounted price (below standalone selling price)?
-A: Cumulative catch-up treatment. Because the additional goods/services are not priced at their standalone selling price, the modification is NOT treated as a separate contract. Instead, the total (revised) transaction price is allocated across all remaining POs, and a cumulative catch-up adjustment is recorded.
+A: It is not a separate contract, because the price isn't at standalone selling price. Then ask whether the remaining work is distinct from what was already delivered. If YES (e.g., an additional stand-alone building) → prospective: combine the unrecognized price with the new price and spread it over the remaining work, with no catch-up. If NO (more scope on the same integrated project) → cumulative catch-up.
 
 **Card 152**
 Q: What is an "onerous contract" and how is it accounted for?
-A: A contract where unavoidable costs exceed expected economic benefits (total estimated costs > contract price). Synonymous with "loss contract" in construction. Recognized immediately: full expected loss accrued even if the contract is only partially complete.
+A: A contract where unavoidable costs exceed expected economic benefits (total estimated costs > contract price). "Onerous" is mainly IFRS wording; US GAAP contractors use the loss provision rules in ASC 605-35. Recognized immediately: full expected loss accrued even if the contract is only partially complete.
 
 **Card 153**
 Q: How does a contractor's selection of cost elements included in % complete affect revenue recognition?
-A: The costs included in the % complete calculation must represent the contractor's progress toward satisfying the performance obligation. Including inappropriate costs (e.g., uninstalled materials, learning curve inefficiencies, wasted materials) can overstate progress and revenue. The method should be applied consistently.
+A: The costs included in the % complete calculation must represent the contractor's progress toward satisfying the performance obligation. Including inappropriate costs (e.g., qualifying uninstalled materials, unexpected inefficiencies, abnormal waste) can overstate progress and revenue. The method should be applied consistently.
 
 **Card 154**
 Q: A contractor has 3 contracts with the same owner, negotiated at the same time, with work on one project dependent on the other. Should they be combined under ASC 606?
-A: Likely YES. ASC 606 requires combining when: (1) contracts are negotiated as a package with a single commercial objective, (2) consideration in one contract depends on the other, or (3) goods/services across contracts are a single PO. This scenario meets criteria (1) and (2).
+A: Likely YES. ASC 606 requires combining contracts entered into at or near the same time with the same customer when ANY of these applies: (1) contracts are negotiated as a package with a single commercial objective, (2) consideration in one contract depends on the other, or (3) goods/services across contracts are a single PO. Negotiating all three together points to (1). Dependent work may also point to (3). Criterion (2) needs *pricing or payment* that depends on another contract, so read the terms.
 
 **Card 155**
 Q: What are the primary analytical procedures an auditor performs on construction contracts?
@@ -672,7 +678,7 @@ A: Costs incurred ONLY if the contract is won (e.g., sales commissions). These a
 
 **Card 159**
 Q: How should a contractor account for incentive fees on a cost-plus project?
-A: As variable consideration. Estimate using expected value (probability-weighted outcomes) or most likely amount. Include in transaction price only if "highly probable" a significant reversal won't occur. As performance milestones are met and the incentive becomes more certain, increase the transaction price and recognize additional revenue.
+A: As variable consideration. Estimate using expected value (probability-weighted outcomes) or most likely amount. Include in transaction price only to the extent it is "probable" that a significant reversal won't occur. As performance milestones are met and the incentive becomes more certain, increase the transaction price and recognize additional revenue.
 
 **Card 160**
 Q: A GC and sub are disputing $300K in back charges. How does each party account for this?
@@ -680,11 +686,11 @@ A: GC: If the GC has assessed back charges and expects to collect, reduce amount
 
 **Card 161**
 Q: What is "proportionate consolidation" vs the "equity method" for construction JVs?
-A: Proportionate: Each JV partner includes their % share of every line item (revenue, expenses, assets, liabilities) on their financial statements. Shows the JV's economic substance. Equity: Single line "Investment in JV" on balance sheet, single line "Equity in earnings" on income statement. Simpler but less transparent.
+A: Proportionate: Each JV partner includes their % share of every line item (revenue, expenses, assets, liabilities) on their financial statements. Shows the JV's economic substance. Equity: Single line "Investment in JV" on balance sheet, single line "Equity in earnings" on income statement. Simpler but less transparent. US GAAP limits proportionate consolidation to unincorporated construction or extractive entities that aren't consolidated.
 
 **Card 162**
 Q: A construction company has a finance lease for a crane under ASC 842. What appears on the balance sheet?
-A: Asset side: Right-of-use (ROU) asset (amortized over lease term). Liability side: Lease liability (present value of future lease payments). The ROU asset depreciates like a capital asset. The lease liability decreases with payments (similar to a loan amortization). Both affect ratios used by sureties and banks.
+A: Asset side: Right-of-use (ROU) asset (amortized over the shorter of the lease term or useful life, or over useful life if ownership transfers or a purchase option is reasonably certain). Liability side: Lease liability (present value of future lease payments). The ROU asset depreciates like a capital asset. The lease liability decreases with payments (similar to a loan amortization). Both affect ratios used by sureties and banks.
 
 **Card 163**
 Q: How does CECL (ASC 326) affect a contractor's retention receivable?
@@ -704,7 +710,7 @@ A: A balance sheet account (asset) that accumulates costs incurred on contracts 
 
 **Card 167**
 Q: What does a "clean WIP" mean for bonding purposes?
-A: A WIP schedule that shows: (1) no significant over-billings (not front-loading), (2) no significant under-billings (billing keeping pace with work), (3) healthy profit margins, (4) no loss contracts, (5) consistent fade patterns (no dramatic estimate revisions), (6) realistic cost-to-complete estimates. A clean WIP = maximum bonding capacity.
+A: A WIP schedule that shows: (1) over-billings that are reasonable and backed by cash, (2) no significant under-billings (billing keeping pace with work), (3) healthy profit margins, (4) no loss contracts, (5) consistent fade patterns (no dramatic estimate revisions), (6) realistic cost-to-complete estimates. A clean WIP supports bonding capacity.
 
 **Card 168**
 Q: How does revenue from a T&M (time and materials) contract get recognized under ASC 606?
@@ -720,15 +726,15 @@ A: Gross: report full contract revenue and full cost of revenue. Used when the c
 
 **Card 171**
 Q: A subcontractor is 80% complete on a $2M subcontract. The GC retains 10%. What are the sub's receivables?
-A: Earned revenue = 80% × $2M = $1.6M. Billings should approximate earned revenue. Of billings: 90% = $1,440,000 regular receivable (due now), 10% = $160,000 retention receivable (due at completion). Total receivable = $1.6M. Current portion depends on expected collection timing.
+A: Earned revenue = 80% × $2M = $1.6M. Billings should approximate earned revenue. Of billings: 90% = $1,440,000 regular receivable (due now), 10% = $160,000 retention. If release depends on completion or acceptance, the $160,000 goes in the contract asset or liability; if only time remains, it is a receivable. Total owed = $1.6M. Current portion depends on expected collection timing.
 
 **Card 172**
 Q: What is "revenue concentration risk" for construction companies and why is it disclosed?
-A: When a significant percentage of revenue comes from one or few customers. Disclosure is required when a single customer represents 10%+ of revenue. Construction companies often have concentration risk because large projects dominate revenue. Risk: loss of one customer can significantly impact the business.
+A: When a significant percentage of revenue comes from one or few customers. Public entities must disclose each customer at 10%+ of revenue (ASC 280). All entities disclose concentrations that make them vulnerable to a severe near-term impact (ASC 275). Construction companies often have concentration risk because large projects dominate revenue. Risk: loss of one customer can significantly impact the business.
 
 **Card 173**
 Q: What is a "purchase price allocation" in a construction company acquisition?
-A: Under ASC 805, the purchase price must be allocated to: (1) tangible assets at fair value (equipment, real estate), (2) intangible assets at fair value (backlog, customer relationships), (3) assumed liabilities at fair value, (4) WIP contracts at fair value (may differ from book value), (5) Goodwill = purchase price minus net assets identified.
+A: Under ASC 805, the purchase price must be allocated to: (1) tangible assets at fair value (equipment, real estate), (2) intangible assets at fair value (backlog, customer relationships), (3) assumed liabilities at fair value, (4) contract assets and liabilities measured under ASC 606 (ASU 2021-08), with favorable or unfavorable contract terms and backlog considered as intangibles, (5) Goodwill = purchase price minus net assets identified.
 
 **Card 174**
 Q: How should a contractor present the statement of cash flows for revenue recognized on the WIP schedule but not yet billed?
@@ -736,13 +742,13 @@ A: Under-billings (revenue earned but not billed) represents a NON-CASH revenue 
 
 **Card 175**
 Q: What is "percentage-of-completion accounting" in the context of goodwill impairment testing for construction companies?
-A: Not directly related. But for construction companies that acquired goodwill: test annually (or upon triggering events). Reporting unit = the level at which the entity manages its operations. Construction companies may have one reporting unit (one operating segment) or multiple (by geography, trade, or market). Compare fair value of reporting unit to carrying value.
+A: Not directly related. But for construction companies that acquired goodwill: test annually (or upon triggering events). Reporting unit = the level at which the entity manages its operations. Construction companies may have one reporting unit (one operating segment) or multiple (by geography, trade, or market). Compare fair value of reporting unit to carrying value. Private companies may instead elect to amortize goodwill over 10 years or less and test only on a triggering event.
 
 ## Advanced (Cards 176-225)
 
 **Card 176**
 Q: A GC has a $15M contract. Costs to date = $6M. Total estimated cost = $12M. Billings = $8M. The project manager just discovered $1M in costs were coded to the wrong job and should have been on this project. What adjustments are needed?
-A: (1) Correct the cost coding: add $1M to this project's costs (now $7M), reduce $1M from the other project. (2) Recalculate this project: % = $7M/$12M = 58.33%. Earned revenue = 58.33% × $15M = $8.75M. Under-billing = $8.75M − $8M = $750K. (3) Recalculate the other project similarly. (4) Evaluate internal controls — cost coding errors indicate weak job cost controls.
+A: (1) Correct the cost coding: add $1M to this project's costs (now $7M; assume the $12M total estimate already allowed for them), reduce $1M from the other project. (2) Recalculate this project: % = $7M/$12M = 58.33%. Earned revenue = 58.33% × $15M = $8.75M. Under-billing = $8.75M − $8M = $750K. (3) Recalculate the other project similarly. (4) Evaluate internal controls — cost coding errors indicate weak job cost controls.
 
 **Card 177**
 Q: Contract: $20M. Original estimated cost: $16M. Year 1: costs $4M, billings $5M. Year 2: costs $12M cumulative, revised total cost $17M, billings $14M cumulative. Year 3: complete, actual total cost $17.5M, total billings $20M. Calculate revenue and GP each year.
@@ -751,12 +757,12 @@ Year 2: % = $12M/$17M = 70.59%. Cumulative revenue = 70.59% × $20M = $14.118M. 
 Year 3: Total revenue = $20M. Year 3 revenue = $20M − $14.118M = $5.882M. Year 3 costs = $17.5M − $12M = $5.5M. Year 3 GP = $5.882M − $5.5M = $382K. Total GP = $2.5M ($20M − $17.5M). Check: $1M + $1.118M + $382K = $2.5M. ✓
 
 **Card 178**
-Q: A contractor has a $10M contract (estimated cost $8M) and a pending claim of $2M for owner-caused delays. Legal counsel says recovery is "probable" (60-70% likely). Should the claim be included in revenue?
-A: Under ASC 606: NO. "Probable" (60-70%) does not meet the "highly probable" threshold for variable consideration. Only include when there is very high confidence of collection (e.g., signed settlement, court judgment, strong legal basis with extensive documentation). Under the old SOP 81-1, "probable" was sufficient — this is a key difference from legacy standards.
+Q: A contractor has a $10M contract (estimated cost $8M) and a pending, disputed claim of $2M for owner-caused delays. Legal counsel puts the chance of some recovery at 60-70%. Should the claim be included in revenue?
+A: The percentage alone doesn't answer it. ASC 606 asks whether it is probable (likely) that a significant reversal of revenue won't occur. A 60-70% chance of winning *something*, on a disputed claim that turns on others' decisions, usually does not support including the full $2M. Estimate the amount, then include only the part that is probable not to reverse. That may be $0, or a smaller amount backed by a clear contract right, documentation, or an offer from the owner. US GAAP has no percentage cut-off, and "highly probable" is IFRS wording.
 
 **Card 179**
 Q: A contractor's WIP shows Project X: Contract = $4M, Est. Cost = $3.5M, Costs to Date = $3.2M, Cost to Complete = $200K. But the cost-to-complete should be $500K. What's the impact?
-A: Understated cost-to-complete by $300K. Corrected: Total est. cost = $3.2M + $500K = $3.7M. Old % = $3.2M/$3.7M = 86.49%. Revenue should be $3.46M. GP should be $260K. With the incorrect $200K: Total est. = $3.4M. % = $3.2M/$3.4M = 94.12%. Revenue = $3.76M. GP = $560K. The $300K understatement inflated GP by $300K. This is a common WIP manipulation technique — understating cost to complete.
+A: Understated cost-to-complete by $300K. Corrected: Total est. cost = $3.2M + $500K = $3.7M. Old % = $3.2M/$3.7M = 86.49%. Revenue should be $3.46M. GP should be about $259K. With the incorrect $200K: Total est. = $3.4M. % = $3.2M/$3.4M = 94.12%. Revenue = $3.76M. GP = about $565K. The $300K understatement inflated GP to date by about $305K ($3,764,706 − $3,459,459 of revenue). This is a common WIP manipulation technique — understating cost to complete.
 
 **Card 180**
 Q: A contractor has 5 projects. Calculate the net impact on working capital from the WIP:
@@ -764,8 +770,8 @@ Project 1: Under-billed $400K. Project 2: Over-billed $600K. Project 3: Under-bi
 A: Under-billings (current assets) = $400K + $200K + $100K = $700K. Over-billings (current liabilities) = $600K + $150K = $750K. Working capital impact = $700K − $750K = ($50K) negative. But present SEPARATELY on balance sheet: Assets +$700K, Liabilities +$750K. Net assets don't change, but both total assets and total liabilities increase compared to netting.
 
 **Card 181**
-Q: A contractor's estimated costs to complete are $2M, but they used the wrong labor rates (union rates instead of open shop). Correct rates would increase costs to complete by $400K. The contract is $8M with $6M total estimated cost. Costs incurred are $3.6M. What's the corrected WIP position?
-A: Corrected total estimated cost = $6M + $400K = $6.4M. Corrected % = $3.6M / $6.4M = 56.25%. Corrected earned revenue = 56.25% × $8M = $4.5M. Original % = $3.6M / $6M = 60%. Original revenue = $4.8M. Revenue overstatement = $300K. GP overstatement = $300K. Additionally, estimated total GP drops from $2M to $1.6M. Must correct and evaluate whether internal controls caught this.
+Q: A contractor estimates costs to complete at $2.4M but used open-shop labor rates on a job that requires union rates. Correct rates increase costs to complete by $400K. The contract is $8M and costs incurred are $3.6M. What's the corrected WIP position?
+A: Original: total estimated cost = $3.6M + $2.4M = $6M; % = 60%; revenue = $4.8M; GP to date = $1.2M. Corrected: total estimated cost = $6.4M; % = $3.6M / $6.4M = 56.25%; revenue = $4.5M; GP to date = $0.9M. Revenue and GP are each overstated by $300K, and total estimated GP drops from $2M to $1.6M. Correct it and evaluate why internal controls didn't catch it.
 
 **Card 182**
 Q: How does a retroactive insurance premium audit affect a contractor's financial statements?
@@ -773,23 +779,23 @@ A: If the audit results in additional premium owed: (1) the cost should be alloc
 
 **Card 183**
 Q: A contractor enters a fixed-price contract for $5M. After completing 25%, the owner proposes a $1M change order to modify the design. The contractor estimates additional costs of $800K. The change order is approved. How does this affect revenue recognition?
-A: Contract modification — cumulative catch-up (change order changes existing scope, doesn't add distinct service at standalone price). New transaction price = $6M. New total estimated cost = previous est. + $800K. New % complete recalculated. Cumulative earned revenue = new % × $6M. Current period = new cumulative − prior cumulative. The $200K additional margin ($1M revenue − $800K cost) is spread over the remaining 75% of the project through the catch-up.
+A: Contract modification — cumulative catch-up (change order changes existing scope, doesn't add distinct service at standalone price). New transaction price = $6M. New total estimated cost = previous est. + $800K. New % complete recalculated. Cumulative earned revenue = new % × $6M. Current period = new cumulative − prior cumulative. The $200K additional margin ($1M revenue − $800K cost) is recognized in line with % complete: the share for work already done comes through the catch-up now, and the rest as the remaining work is performed.
 
 **Card 184**
 Q: What is "learning curve" cost and should it be included in % complete?
-A: Learning curve costs are inefficiencies at the start of a project (crew mobilization, figuring out sequencing, initial rework). Under ASC 606, if these costs do NOT contribute to measuring progress, they should be EXCLUDED from the % complete numerator. Recognize revenue equal to costs incurred (zero margin) until the learning curve is completed, then use cost-to-cost normally.
+A: Extra cost at the start of a project while crews learn the work. If it was planned and reflected in the contract price, it is a normal contract cost and stays in cost-to-cost. If it is an *unexpected* inefficiency not reflected in the price, ASC 606-10-55-21(a) excludes it from the measure of progress; the cost is still expensed.
 
 **Card 185**
 Q: A contractor bills monthly based on an approved schedule of values. In Month 6, they bill $800K but only earn $600K of revenue (per WIP). What journal entries are needed?
-A: Billing entry: DR: Accounts Receivable $800K / CR: Billings $800K. Revenue entry: DR: CIP $[costs incurred] / CR: Revenue $600K. The $200K excess billing creates over-billing: Billings ($800K) > Earned Revenue ($600K). Balance sheet: Over-billing increases by $200K (current liability).
+A: Billing entry: DR: Accounts Receivable $800K / CR: Billings $800K. Revenue entry (traditional CIP method): DR: Cost of Revenue [costs incurred] and DR: CIP [gross profit] / CR: Revenue $600K. The $200K excess billing creates over-billing: Billings ($800K) > Earned Revenue ($600K). Balance sheet: Over-billing increases by $200K (current liability).
 
 **Card 186**
 Q: A contractor acquires a company with 3 in-progress contracts. The contracts have a book value of $2M in under-billings. Fair value analysis shows the contracts are actually worth $2.5M (because they have above-market profit margins). How is this recorded?
-A: Under ASC 805, the acquired contracts are recorded at fair value ($2.5M). The $500K difference between book value and fair value is recognized as an identifiable intangible asset (contract backlog). This reduces the amount allocated to goodwill. The backlog intangible is amortized over the remaining contract period.
+A: Since ASU 2021-08 (public companies: years beginning after December 15, 2022; private: after December 15, 2023), the buyer measures acquired contract assets and liabilities under ASC 606 as if it had originated the contracts, so the under-billings stay at about $2M if the seller's accounting was right. The $500K of above-market value is considered as a separate intangible (backlog or favorable contract terms) and amortized over the remaining work. It reduces the amount allocated to goodwill.
 
 **Card 187**
 Q: A contractor's audit reveals that 3 project managers have been consistently understating costs-to-complete, inflating GP. What are the auditor's concerns?
-A: (1) Potential fraud or bias (intentional vs. estimating error), (2) Overstatement of revenue and GP (need restatement?), (3) Internal control deficiency — who reviews PM estimates? (4) Over-billing may mask cash flow problems, (5) Bonding capacity may be overstated (based on inflated financials), (6) Bank covenants may be affected, (7) Consider whether this rises to material misstatement or even fraud per SAS 99.
+A: (1) Potential fraud or bias (intentional vs. estimating error), (2) Overstatement of revenue and GP (need restatement?), (3) Internal control deficiency — who reviews PM estimates? (4) Over-billing may mask cash flow problems, (5) Bonding capacity may be overstated (based on inflated financials), (6) Bank covenants may be affected, (7) Consider whether this rises to material misstatement or even fraud under AU-C 240.
 
 **Card 188**
 Q: A JV is structured as a partnership with 60/40 split. Partner A contributed $3M, Partner B contributed $2M. The JV earns $1M profit in Year 1. How does each partner record this under the equity method?
@@ -801,7 +807,7 @@ A: Revenue is recognized in December (when earned, per ASC 606). The $2M appears
 
 **Card 190**
 Q: Contract: $6M. Total est. cost: $5M. Costs to date: $4M. The contractor identifies $300K of wasted materials (damaged on-site). Should these be included in the % complete calculation?
-A: NO. Wasted materials (abnormal amounts of wasted material, labor, or overhead) should be EXCLUDED from the % complete calculation because they don't represent progress. Adjusted costs in numerator: $4M − $300K = $3.7M. % Complete = $3.7M / $5M = 74% (not 80%). The $300K waste is still a cost on the income statement but doesn't drive revenue.
+A: NO, if the waste was unexpected and not reflected in the price (ASC 606-10-55-21(a)). Numerator: $4M − $300K = $3.7M. % Complete = $3.7M / $5M = 74% (not 80%), assuming the $5M estimate doesn't include the wasted $300K; if it does, take it out of the denominator too. The $300K is still a cost on the income statement but doesn't drive revenue.
 
 **Card 191**
 Q: How should a contractor account for a performance bond premium?
@@ -836,12 +842,12 @@ Q: A multi-year contract in Year 3 of 5. Original estimate: $50M cost, $60M reve
 A: New % = $33M / $55M = 60%. New cumulative revenue = 60% × $60M = $36M. Prior cumulative = $39.6M. Current period = $36M − $39.6M = **($3.6M)**. Negative revenue of $3.6M — a revenue reversal due to the cost increase. This is a significant negative WIP adjustment.
 
 **Card 199**
-Q: What is the "gross profit method" of measuring progress and when is it appropriate?
-A: An alternative input method where % complete is measured by gross profit earned relative to total estimated GP (instead of costs). Less common in construction. May be used when cost patterns don't reflect progress (e.g., large early costs like land purchase that don't represent 50% progress). Not widely used in practice.
+Q: Can a contractor measure progress by comparing gross profit earned to total estimated gross profit?
+A: It isn't a recognized measure of progress under ASC 606. Measuring progress by gross profit earned is circular, because gross profit is an *output* of the progress calculation. When cost doesn't track progress, use another input (labor or machine hours) or an output method (surveys, units, milestones), or remove costs that aren't proportionate to progress.
 
 **Card 200**
 Q: Contract for $8M with a $500K incentive bonus if completed 30 days early. Total estimated cost $6.5M. Currently 40% complete and on schedule. How much incentive revenue should be recognized?
-A: Depends on the constraint assessment. Is it "highly probable" the contractor will earn the bonus? If historical track record of early completion is strong AND the project is on schedule → may include. But if it's uncertain → do NOT include until more evidence exists. Conservative approach: recognize $0 until near completion when early finish is virtually certain. If included: transaction price = $8.5M, earned revenue = 40% × $8.5M = $3.4M instead of $3.2M.
+A: Depends on the constraint assessment. Is it "probable" that including the bonus won't lead to a significant reversal? If historical track record of early completion is strong AND the project is on schedule → may include. But if it's uncertain → do NOT include until more evidence exists. Virtual certainty isn't required, and reassess every period. If included: transaction price = $8.5M, earned revenue = 40% × $8.5M = $3.4M instead of $3.2M.
 
 **Card 201**
 Q: A design-build contractor has a $20M contract: $4M for design, $16M for construction. Are these separate performance obligations?
@@ -849,22 +855,22 @@ A: Typically NO in design-build. The design and construction services are highly
 
 **Card 202**
 Q: What is a sale-leaseback of construction equipment and how is it accounted for under ASC 842?
-A: The contractor sells equipment and immediately leases it back. Under ASC 842: (1) If the transfer is a sale (buyer obtains control) → seller recognizes gain/loss on sale, records ROU asset and lease liability for the leaseback. (2) If NOT a sale → treated as a financing arrangement (no sale recognized, equipment stays on books). Key factor: does the leaseback represent substantially all of the asset's remaining use?
+A: The contractor sells equipment and immediately leases it back. Under ASC 842: (1) If the transfer is a sale (buyer obtains control) → seller recognizes gain/loss on sale, records ROU asset and lease liability for the leaseback. (2) If NOT a sale → treated as a financing arrangement (no sale recognized, equipment stays on books). Key factors: the leaseback can't be classified as a finance lease, and a seller repurchase option usually blocks sale treatment.
 
 **Card 203**
 Q: How does the percentage of self-performed work vs subcontracted work affect financial statement analysis?
-A: Higher self-performance → (1) higher revenue per employee, (2) higher direct costs (labor, equipment), (3) potentially higher margins (no sub markup), (4) more operational risk. Higher subcontracting → (1) lower direct labor costs, (2) more predictable costs (fixed sub prices), (3) less control over quality/schedule, (4) GC markup on sub work is management fee. Analysts and sureties compare a contractor's self-performance ratio to industry norms.
+A: Higher self-performance → (1) lower revenue per employee (more field labor on your own payroll), (2) higher direct costs (labor, equipment), (3) potentially higher margins (no sub markup), (4) more operational risk. Higher subcontracting → (1) lower direct labor costs, (2) more predictable costs (fixed sub prices), (3) less control over quality/schedule, (4) GC markup on sub work is management fee. Analysts and sureties compare a contractor's self-performance ratio to industry norms.
 
 **Card 204**
 Q: A contractor has a $3M retention receivable. Under CECL (ASC 326), what's required?
-A: Estimate EXPECTED lifetime losses at inception: (1) Assess creditworthiness of each customer, (2) Consider historical loss rates on retention, (3) Factor in current and forecasted economic conditions, (4) Evaluate project-specific risks (is the project in dispute?), (5) Record allowance for expected losses. Even if no specific impairment, a general CECL allowance is required based on historical and forward-looking data.
+A: Estimate EXPECTED lifetime losses at inception: (1) Assess creditworthiness of each customer, (2) Consider historical loss rates on retention, (3) Factor in current and forecasted economic conditions, (4) Evaluate project-specific risks (is the project in dispute?), (5) Record allowance for expected losses. Even if no specific impairment, a general CECL allowance is required based on historical and forward-looking data. For *current* balances, ASU 2025-05 lets an entity elect to assume year-end conditions continue; retention due beyond that is outside the relief.
 
 **Card 205**
 Q: When does a construction VIE (variable interest entity) require consolidation?
 A: When the contractor is the "primary beneficiary" — meaning they have: (1) Power to direct the VIE's most significant activities, AND (2) Obligation to absorb losses or right to receive benefits that could be significant. In construction JVs, if one partner controls operations (manages the project) and bears disproportionate risk, they may need to consolidate the entire JV.
 
 **Card 206**
-Q: A contractor has two projects that finished this quarter. Project A came in $200K under budget (positive fade). Project B came in $300K over budget (negative fade). What should the CFO do?
+Q: A contractor has two projects that finished this quarter. Project A came in $200K under budget (profit gain). Project B came in $300K over budget (profit fade). What should the CFO do?
 A: (1) Analyze the causes: Was Project A's estimate too conservative? Was Project B's estimate too aggressive or did execution problems arise? (2) Evaluate estimating accuracy across all projects, (3) Adjust estimating processes if systematic bias exists, (4) Review Project B for internal control weaknesses, (5) Report fade analysis to management, surety, and bank, (6) Consider whether PM compensation incentives are driving biased estimates.
 
 **Card 207**
@@ -873,11 +879,11 @@ A: Type I (recognized): conditions existed at balance sheet date → adjust. Exa
 
 **Card 208**
 Q: A contractor's bank covenant requires debt-to-equity ≤ 3.0. Current D/E = 2.8. The contractor is about to recognize a new ASC 842 operating lease with $2M ROU asset and $2M lease liability. What's the impact?
-A: Assets increase $2M, liabilities increase $2M. Equity unchanged. New D/E = (Liabilities + $2M) / Equity. If current liabilities = $8.4M and equity = $3M (D/E = 2.8), new D/E = $10.4M / $3M = 3.47. COVENANT VIOLATION. The contractor should discuss with the bank before adoption — many banks amended covenants to exclude ASC 842 operating leases.
+A: Assets increase $2M, liabilities increase $2M. Equity unchanged. New D/E = (Liabilities + $2M) / Equity. If total liabilities = $8.4M and equity = $3M (D/E = 2.8), new D/E = $10.4M / $3M = 3.47. COVENANT VIOLATION. The contractor should discuss with the bank before signing the lease — many covenants are written to exclude ASC 842 operating leases.
 
 **Card 209**
 Q: How should intercompany profits be eliminated when a contractor consolidates a JV?
-A: If the contractor sells materials/services to the JV at a markup: (1) Eliminate the profit on intercompany sales to the extent of ownership %, (2) DR: Revenue (parent) / CR: Cost of Revenue (parent), (3) Adjust consolidated inventory/CIP if materials are still in the JV's WIP. The elimination prevents inflating consolidated revenue and profit.
+A: If the contractor sells materials/services to the JV at a markup: (1) In full consolidation, eliminate 100% of the intercompany revenue, cost, and unrealized profit, whatever the ownership % (part of the profit effect may be attributed to the noncontrolling interest), (2) DR: Intercompany Revenue / CR: Cost of Revenue, (3) Reduce consolidated inventory/CIP for profit in materials still in the JV's WIP. The elimination prevents inflating consolidated revenue and profit.
 
 **Card 210**
 Q: A contractor has a "cost-plus with GMP" contract for $12M GMP. Costs to date = $8M. Revised total estimated cost = $13M. Is this a loss contract?
@@ -889,11 +895,11 @@ A: ETC = the contractor's estimate of all remaining costs to finish a contract. 
 
 **Card 212**
 Q: A contractor uses the cost-to-cost method. They purchase $500K of roofing materials delivered to the job site but not installed. Should this be included in costs to date for % complete?
-A: Generally NO — uninstalled materials should be excluded from the % complete calculation to avoid overstating progress. Options: (1) Exclude from both numerator and denominator (most common), (2) Recognize revenue equal to cost (zero margin) until installed. When the materials are installed, include them in the regular cost-to-cost calculation.
+A: Check control and the four conditions in ASC 606-10-55-21(b). If met: take the $500K out of the numerator, the denominator, AND the price, and recognize revenue on it equal to cost. These are parts of ONE method, not two options. If the contractor still controls the materials: inventory. If the owner controls them but the conditions aren't met (e.g., cost isn't significant to the job): treat as ordinary contract cost.
 
 **Card 213**
 Q: What are the GAAP consolidation requirements for a construction company that has a 50/50 JV?
-A: Under US GAAP: (1) Evaluate if the JV is a VIE — if so, determine primary beneficiary (consolidate if yes). (2) If not a VIE, apply the voting interest model — 50/50 typically = equity method (no consolidation, since neither party controls). (3) If the JV is a partnership and both parties have substantive participating rights, equity method. Proportionate consolidation is generally not allowed under US GAAP (allowed under IFRS in some cases).
+A: Under US GAAP: (1) Evaluate if the JV is a VIE — if so, determine primary beneficiary (consolidate if yes). (2) If not a VIE, apply the voting interest model — 50/50 typically = equity method (no consolidation, since neither party controls). (3) If the JV is a partnership and both parties have substantive participating rights, equity method. Exception for contractors: proportionate consolidation is permitted for an unconsolidated *unincorporated* JV in the construction industry.
 
 **Card 214**
 Q: Contract price $15M. Year 1: est. cost $12M, actual costs $3.6M, billings $4M. Year 2: est. cost revised to $13M, cumulative costs $9.1M, billings $10M cumulative. Calculate Year 2 revenue and over/under billing.
@@ -907,23 +913,23 @@ A: Year 1 estimated GP = $15M − $12M = $3M (20% margin). Year 2 estimated GP =
 
 **Card 216**
 Q: A contractor's financial statements show $4M in under-billings and $3.5M in equity. What does this ratio tell sureties?
-A: Under-billing ratio = $4M / $3.5M = 114%. This means under-billings EXCEED total equity — a RED FLAG. Under-billings represent work performed but not yet billed (future cash collection risk). When this ratio exceeds 50-75%, sureties become concerned about: (1) billing practices, (2) collectibility, (3) contract disputes, (4) cash flow strain. May reduce bonding capacity.
+A: Under-billing ratio = $4M / $3.5M = 114%. This means under-billings EXCEED total equity — a RED FLAG. Under-billings represent work performed but not yet billed (future cash collection risk). There is no standard cut-off, but a high ratio leads sureties to ask about: (1) billing practices, (2) collectibility, (3) contract disputes, (4) cash flow strain. May reduce bonding capacity.
 
 **Card 217**
 Q: What is a "zero-profit" method of recognizing revenue on a contract with uncertain outcome?
-A: When the contract's outcome cannot be reliably estimated, recognize revenue ONLY to the extent of costs incurred (zero margin). As the outcome becomes more certain, transition to normal cost-to-cost method. This is conservative — recognizes no profit until uncertainty is resolved. Sometimes used early in a contract before reliable estimates are possible.
+A: When the contract's outcome cannot be reasonably measured but costs are expected to be recovered, recognize revenue ONLY to the extent of costs incurred (zero margin). As the outcome becomes more certain, transition to normal cost-to-cost method. This is conservative — recognizes no profit until uncertainty is resolved. Sometimes used early in a contract before reliable estimates are possible.
 
 **Card 218**
 Q: A contractor has a $50M project. In Year 2, the owner orders a major redesign. The change order is estimated at $8M (cost = $6.5M) but is not yet approved. How should this be reflected?
-A: Under ASC 606: (1) The $8M is variable consideration. (2) Apply the constraint — is it "highly probable" the contractor will receive $8M? (3) If strong documentation, written directive from owner, and history of payment → may include some or all. (4) At minimum, include the costs ($6.5M) in total estimated costs. (5) Conservative approach: include $0 revenue until approved, but include $6.5M in costs → this may trigger loss recognition. (6) This creates a mismatch that the contractor should discuss with their auditor.
+A: Under ASC 606: (1) The $8M is variable consideration. (2) Apply the constraint — for what amount is it "probable" that a significant reversal won't occur? (3) If strong documentation, written directive from owner, and history of payment → may include some or all. (4) If the contractor has been directed to do the work, include the $6.5M in total estimated costs even when revenue is constrained; that lowers margin and % complete. (5) For the *loss* test only, estimate consideration without the constraint (ASC 605-35-25-46A), so constrained revenue alone doesn't automatically create a loss provision. (6) Document the judgment and discuss it with the auditor.
 
 **Card 219**
 Q: How do retainage terms affect a contractor's cash flow and working capital?
-A: 10% retainage on a $10M contract = $1M withheld over the project life. Impact: (1) $1M less cash available during construction, (2) increases need for line of credit borrowing, (3) under-billings increase (earned revenue > cash billings), (4) retention receivable grows until project completion, (5) current ratio affected (retention may be non-current), (6) CECL allowance required on the receivable. Higher retainage % = more cash flow strain.
+A: 10% retainage on a $10M contract = $1M withheld over the project life. Impact: (1) $1M less cash available during construction, (2) increases need for line of credit borrowing, (3) cash lags billings, (4) retention builds until project completion (in the net contract asset or liability while it depends on completion, in receivables once only time remains), (5) current ratio affected (retention may be non-current), (6) CECL evaluation required. Higher retainage % = more cash flow strain.
 
 **Card 220**
 Q: A contractor completes a fixed-price contract. Actual total cost = $4.2M. Revenue = $5M. However, the owner withholds $200K from final payment due to disputed punch list work. How is this accounted for?
-A: (1) Total revenue remains $5M (earned through performance). (2) The $200K dispute is an accounts receivable collection issue, not a revenue issue. (3) Evaluate collectibility under CECL — if collection is doubtful, record an allowance. (4) If the contractor agrees to reduce the contract price by $200K, then revenue is reduced (contract modification). (5) Any final cost adjustments to close out the job are recorded in the completion period.
+A: First decide what the dispute is about. (1) If the $200K relates to whether the work meets the contract, or the contractor expects to give a price concession, it is variable consideration: include it only to the extent it is probable not to reverse. (2) If the contractor has an unconditional right to it and the issue is the owner's ability to pay, revenue stays at $5M and the expected loss goes through CECL. (3) If the parties agree to reduce the price, revenue is reduced (contract modification). (4) Record remaining punch list costs; if work remains, the contract may not be 100% complete.
 
 **Card 221**
 Q: What is a "cost-to-cost with recognition of profit based on estimated gross profit percentage" method?
@@ -931,7 +937,7 @@ A: The standard cost-to-cost approach: (1) Calculate % complete from costs, (2) 
 
 **Card 222**
 Q: How should a contractor account for insurance recovery on a damaged project?
-A: (1) Write down the damaged work to fair value (loss on damage), (2) Record insurance receivable when recovery is probable (or virtually certain under ASC 450-30), (3) Insurance recovery is a separate transaction — do not net against the loss. (4) If the contractor must redo the work, the redo costs are new project costs. (5) Consider impact on cost-to-complete estimates and WIP.
+A: (1) Expense the cost of the damaged work. (2) Record an insurance receivable up to the amount of the loss when recovery is probable. (3) Recovery above the loss is a gain contingency (ASC 450-30): wait until it is realized or realizable. (4) Costs to redo the work are contract costs but don't represent added progress, so consider excluding the damaged work from % complete. (5) Update cost-to-complete estimates and WIP. Don't add the insurance proceeds to contract revenue.
 
 **Card 223**
 Q: A contractor finishes a project in December. The final retainage of $500K is due in 90 days. What financial statement presentation issues exist at December 31?
@@ -988,7 +994,7 @@ Q: What are ownership costs vs. operating costs for equipment?
 A: Ownership: costs incurred regardless of use — depreciation, interest/opportunity cost, insurance, property taxes, storage. Operating: costs incurred only when the equipment is used — fuel, oil, maintenance, repairs, tires, ground-engaging parts.
 
 **Card 235**
-Q: Name the four main types of construction estimates.
+Q: Name four common ways a construction estimate is priced or presented.
 A: (1) Unit price — cost per unit of work ($/CY, $/LF), (2) Lump sum — total fixed price for all work, (3) Cost-plus — actual costs plus a fee, (4) T&M (Time & Materials) — labor at hourly rates plus materials at cost plus markup.
 
 **Card 236**
@@ -996,7 +1002,7 @@ Q: What is a quantity takeoff?
 A: The process of measuring and listing all quantities of materials, labor, and equipment needed for a project, derived from construction drawings and specifications. It's the foundation of the estimating process. Quantities × unit costs = estimated direct costs.
 
 **Card 237**
-Q: What components make up a contractor's bid markup?
+Q: What components make up a contractor's bid price?
 A: (1) Direct costs (labor, material, subs, equipment), (2) Job overhead (general conditions), (3) G&A overhead allocation, (4) Profit margin, (5) Contingency, (6) Escalation (for long-duration projects), (7) Bond premium.
 
 **Card 238**
@@ -1055,7 +1061,7 @@ A: Under-absorbed: actual overhead exceeds allocated overhead (jobs weren't char
 
 **Card 251**
 Q: BAC = $2M. PV = $800K. EV = $700K. AC = $850K. Calculate CPI, SPI, CV, SV, and EAC.
-A: CPI = $700K/$850K = 0.824. SPI = $700K/$800K = 0.875. CV = $700K − $850K = −$150K (over budget). SV = $700K − $800K = −$100K (behind schedule). EAC = $2M/0.824 = $2,427,184. Project is over budget AND behind schedule.
+A: CPI = $700K/$850K = 0.824. SPI = $700K/$800K = 0.875. CV = $700K − $850K = −$150K (over budget). SV = $700K − $800K = −$100K (behind schedule). EAC = $2M × $850K/$700K = $2,428,571 (use the unrounded CPI). Project is over budget AND behind schedule.
 
 **Card 252**
 Q: A contractor's equipment department charges jobs $150/hour for a 330 excavator. The ownership cost is $80/hour and operating cost is $55/hour. What is the equipment pool profit per hour?
@@ -1111,7 +1117,7 @@ A: EAC = AC + (BAC − EV). This assumes past performance was abnormal and futur
 
 **Card 265**
 Q: A contractor is deciding between buying a $400K excavator (5-year life, 2,000 hours/year) or renting at $100/hour. How should they analyze this?
-A: Buy: Total ownership cost over 5 years = purchase $400K − salvage $80K = $320K depreciation + insurance/taxes/storage ~$50K total = ~$370K. Over 10,000 hours = $37/hour. Add operating costs ($25/hour) = $62/hour total. Rent: $100/hour (includes ownership costs, may include some operating). Buy if utilization > ~60-70%. Rent if utilization < 50% or short-term need.
+A: Buy: Total ownership cost over 5 years = purchase $400K − salvage $80K = $320K depreciation + insurance/taxes/storage ~$50K total = ~$370K. Over 10,000 hours = $37/hour. Add operating costs ($25/hour) = $62/hour total. Rent: $100/hour (includes ownership costs, may include some operating). Break-even: $370K fixed ÷ ($100 − $25) ≈ 4,933 hours, or about 49% of the 10,000 hours, if the rental rate includes operating costs. Above that, buying is cheaper (before financing and taxes); below it, or for short-term needs, rent.
 
 **Card 266**
 Q: What is a "forecast at completion" and how does it differ from the original budget?
@@ -1157,7 +1163,7 @@ A: % Complete = Labor Hours to Date / Total Estimated Labor Hours. Used when: (1
 
 **Card 276**
 Q: A project has 3 phases: earthwork (30% of budget), structure (50%), finishes (20%). Earthwork is 100% complete (on budget), structure is 40% complete (10% over budget), finishes haven't started. Calculate overall project % complete using weighted cost-to-cost.
-A: Earthwork: 30% × 100% = 30%. Structure: 50% × 40% = 20%. Finishes: 20% × 0% = 0%. Weighted % = 50% complete. However, structure is 10% over budget, so actual cost-to-cost may differ. If using simple cost-to-cost: costs to date vs total revised estimated costs. Both methods should yield similar results if estimates are consistent.
+A: Earthwork: 30% × 100% = 30%. Structure: 50% × 40% = 20%. Finishes: 20% × 0% = 0%. Weighted % = 50% complete. Cost-to-cost, with budget = 100 and structure forecast 10% over in total: costs to date = 30 + (20 × 1.10) = 52; revised total = 30 + 55 + 20 = 105; 52/105 = 49.5%. Close, but not the same, because cost-to-cost uses actual and revised costs.
 
 **Card 277**
 Q: A contractor's job cost system shows $5M in labor costs on a project. Audit reveals $200K was overtime premium that should have been separated. How does this affect cost analysis?
@@ -1213,11 +1219,11 @@ A: For external financial reporting, the equipment pool profit is an INTERCOMPAN
 
 **Card 290**
 Q: What is the "estimate to complete" (ETC) in EVM and how is it calculated?
-A: ETC = EAC − AC. It's the projected cost to finish the remaining work. Example: EAC = $6M, AC = $3.5M → ETC = $2.5M. If the remaining budget = BAC − AC = $3M, there's a $500K gap. Either the remaining work must be done for $500K less than budget, or the project will exceed budget.
+A: ETC = EAC − AC. It's the projected cost to finish the remaining work. Example: EAC = $6M, AC = $3.5M → ETC = $2.5M. If BAC = $6.5M, the remaining budget = BAC − AC = $3M, so the forecast is $500K UNDER budget. If BAC were $5.5M, only $2M would remain and the forecast would be $500K OVER.
 
 **Card 291**
 Q: A specialty contractor does electrical work on 30 projects a year. They use a simplified overhead allocation based on revenue. One project has $3M revenue out of $25M total company revenue. G&A overhead = $2M. What's the allocation?
-A: $2M × ($3M / $25M) = $240,000 allocated to the project. This is 12% of the project's revenue. Simple and easy to apply across many projects. Limitation: doesn't consider that some projects may consume more overhead than others (complex projects, remote locations, more PM time).
+A: $2M × ($3M / $25M) = $240,000 allocated to the project. The project carries 12% of company overhead because it is 12% of company revenue; the charge equals 8% of the project's own revenue. Simple and easy to apply across many projects. Limitation: doesn't consider that some projects may consume more overhead than others (complex projects, remote locations, more PM time).
 
 **Card 292**
 Q: How should a contractor track and account for warranty costs after project completion?
@@ -1271,43 +1277,43 @@ A: The required method for "large" contractors on long-term contracts. Revenue =
 
 **Card 303**
 Q: What is the Completed Contract Method (CCM) for TAX purposes?
-A: Revenue and expenses recognized only when the contract is COMPLETE. Massive tax deferral — no income recognized until the job is done. Available only to "small" contractors (under $29M threshold) on qualifying contracts.
+A: Revenue and expenses recognized only when the contract is COMPLETE. Massive tax deferral — no income recognized until the job is done. Available for exempt contracts: "small" contractors ($32M average gross receipts or less for 2026) with contracts expected to finish within 2 years, plus home construction and (for contracts entered into in tax years beginning after July 4, 2025) residential construction contracts at any contractor size.
 
 **Card 304**
 Q: What makes a contractor "large" vs "small" for tax purposes?
-A: 3-year average annual gross receipts test. Over $29M (2024, inflation-adjusted) = "large" contractor → must use PCM. Under $29M = "small" contractor → qualifies for CCM and other exemptions.
+A: Average annual gross receipts for the 3 PRIOR tax years, compared with the § 448(c) amount for the year the contract is entered into: $30M (2024), $31M (2025), **$32M (2026)**, $33M (2027). Over it = "large" → PCM on non-exempt contracts. At or under it = "small" → may use CCM and other methods on contracts expected to finish within 2 years. ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)) Older material may use $29M, the 2023 figure.
 
 **Card 305**
 Q: What is the small contractor exemption and what does it exempt?
-A: Contractors with ≤$29M average annual gross receipts (3-year test) are exempt from: (1) Mandatory PCM (can use CCM), (2) UNICAP rules (Section 263A), (3) Certain inventory accounting requirements. Threshold was raised from $10M to $25M by TCJA (2017) and is now inflation-adjusted.
+A: Contractors with average gross receipts for the 3 prior years at or under the threshold ($32M for 2026) are exempt from: (1) Mandatory PCM on contracts expected to finish within 2 years (can use CCM), (2) UNICAP rules (Section 263A), (3) Certain inventory accounting requirements. Threshold was raised from $10M to $25M by TCJA (2017) and is now inflation-adjusted.
 
 **Card 306**
 Q: What is the 10% method?
-A: A simplified long-term contract method: defer ALL income until 10% of estimated costs are incurred. Then apply PCM for the remainder. Useful for contracts with large front-end billings but slow early cost incurrence.
+A: An election for contracts on PCM: defer ALL income until 10% of estimated costs are incurred. Then PCM applies, picking up the cumulative amount to date. Useful for contracts with large front-end billings but slow early cost incurrence.
 
 **Card 307**
 Q: What is the look-back method (Section 460)?
-A: When a PCM contract is completed, the taxpayer must recalculate the tax for each prior year using ACTUAL (not estimated) results. Interest is owed on underpayments or received on overpayments. Filed on Form 8697.
+A: When a PCM contract is completed, the taxpayer must recalculate the tax for each prior year using ACTUAL (not estimated) results. Interest is owed on underpayments or received on overpayments, at the same IRS overpayment rate both ways. Filed on Form 8697.
 
 **Card 308**
 Q: What is Section 199A (QBI deduction)?
-A: A 20% deduction on Qualified Business Income from pass-through entities (S-Corps, partnerships, LLCs, sole proprietorships). Construction businesses generally qualify (NOT a specified service trade or business).
+A: A 20% deduction on Qualified Business Income from pass-through entities (S-Corps, partnerships, LLCs, sole proprietorships). Permanent at 20% under the 2025 tax act (P.L. 119-21). Construction businesses generally qualify (NOT a specified service trade or business).
 
 **Card 309**
 Q: Is construction a "Specified Service Trade or Business" (SSTB) for 199A purposes?
 A: NO. Construction is generally NOT an SSTB, which means it fully qualifies for the 20% QBI deduction. SSTBs include health, law, accounting, actuarial, performing arts, consulting, athletics, and financial services — but NOT construction.
 
 **Card 310**
-Q: What is the current bonus depreciation percentage (2024)?
-A: 60% for 2024. Phase-down: 100% (2022), 80% (2023), 60% (2024), 40% (2025), 20% (2026), 0% (2027+). Applies to new AND used qualified property.
+Q: What is the current bonus depreciation percentage (2026)?
+A: 100%, permanent, for qualified property ACQUIRED after January 19, 2025 (the written binding contract date counts, not just the in-service date). Property acquired earlier stays on the old phase-down: 40% if placed in service in 2025, 20% in 2026, 0% after. History: 100% (2022), 80% (2023), 60% (2024). Applies to new AND used qualified property. ([Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf))
 
 **Card 311**
 Q: What is Section 163(j)?
-A: Limits business interest deductions to 30% of Adjusted Taxable Income (ATI). Excess interest is carried forward. Small business exception: contractors under $29M average gross receipts are EXEMPT.
+A: Limits business interest deductions to 30% of Adjusted Taxable Income (ATI). Excess interest is carried forward. Small business exception: contractors at or under the § 448(c) amount ($32M for 2026) are EXEMPT. For tax years beginning after 2024, ATI again adds back depreciation, amortization, and depletion (EBITDA-type); it did not for 2022-2024.
 
 **Card 312**
 Q: What is Form 3115?
-A: Application for Change in Accounting Method. Filed when changing tax methods (e.g., CCM to PCM, cash to accrual). Requires Section 481(a) adjustment for cumulative effect.
+A: Application for Change in Accounting Method. Filed when changing tax methods (e.g., cash to accrual, or a depreciation method). Usually requires a Section 481(a) adjustment for the cumulative effect; some changes are made on a cut-off basis with no adjustment.
 
 **Card 313**
 Q: What is a Section 481(a) adjustment?
@@ -1315,11 +1321,11 @@ A: The cumulative income difference when changing accounting methods. Positive a
 
 **Card 314**
 Q: What is UNICAP (Section 263A)?
-A: Uniform Capitalization rules requiring certain indirect costs to be capitalized into self-constructed property or inventory. Construction contractors must allocate indirect costs (insurance, taxes, etc.) to contracts. Small contractors (under $29M) are EXEMPT.
+A: Uniform Capitalization rules requiring certain indirect costs to be capitalized into self-constructed property or inventory. Contracts on PCM follow the similar cost allocation rules in Section 460(c), which also pull in indirect costs (insurance, taxes, etc.). Small contractors (at or under $32M for 2026) are EXEMPT from 263A.
 
 **Card 315**
 Q: What is the home construction contract exception?
-A: Contracts to build or substantially renovate dwellings containing 4 or fewer units can use CCM or PCM regardless of contractor size. This is a specific exception to the large contractor PCM requirement.
+A: Contracts where 80%+ of estimated cost is for dwelling units in buildings with 4 or fewer units may use CCM or other methods regardless of contractor size. For contracts entered into in tax years beginning after July 4, 2025, the exception was widened to residential construction contracts generally, such as apartments and condos, with no 4-unit limit (see Card 347).
 
 **Card 316**
 Q: What entity types are available for construction companies?
@@ -1327,7 +1333,7 @@ A: (1) C-Corporation, (2) S-Corporation, (3) LLC (taxed as partnership or corpor
 
 **Card 317**
 Q: What is the advantage of S-Corp election for a construction contractor?
-A: Pass-through taxation (no double tax) + self-employment tax savings. S-Corp owners pay SE tax only on reasonable compensation (salary), NOT on distributions. In a $500K profit scenario, setting salary at $200K saves SE tax on $300K of distributions.
+A: Pass-through taxation (no double tax) + self-employment tax savings. S-Corp owners pay SE tax only on reasonable compensation (salary), NOT on distributions. In a $500K profit scenario, setting salary at $200K avoids employment tax on $300K of distributions. Because $200K is already above the Social Security wage base ($184,500 for 2026), the saving is mostly the 2.9% Medicare tax (plus 0.9% additional Medicare tax where it applies), not the full 15.3%.
 
 **Card 318**
 Q: What is the advantage of C-Corp election for a construction contractor?
@@ -1335,7 +1341,7 @@ A: (1) Flat 21% tax rate (may be lower than individual rates), (2) Better fringe
 
 **Card 319**
 Q: When is a construction contract "complete" for tax purposes (CCM)?
-A: When: (1) The subject matter of the contract can be used for its intended purpose, AND (2) 95% or more of the total allocable contract costs have been incurred. Retainage and minor punch list work don't prevent completion.
+A: When: (1) The subject matter of the contract can be used for its intended purpose, AND (2) 95% or more of the total allocable contract costs have been incurred. OR, if earlier, final completion and acceptance. Retainage and minor punch list work don't prevent completion.
 
 **Card 320**
 Q: What is "nexus" and why does it matter for multi-state contractors?
@@ -1347,37 +1353,37 @@ A: Interest Computation Under the Look-Back Method for Completed Long-Term Contr
 
 **Card 322**
 Q: How does the gross receipts test work? 3-year average.
-A: Add gross receipts for the current year and 2 preceding years, divide by 3. If average ≤ $29M (2024) → small contractor exemption applies. Include: all revenue, JV income share, and related entity revenue (aggregation rules apply).
+A: Add gross receipts for the 3 tax years BEFORE the current year and divide by 3. The current year is NOT included. For 2026, average 2023-2025 and compare with $32M; at or under passes. Include receipts of entities that must be aggregated. If there were fewer than 3 prior years, use the years in existence.
 
 **Card 323**
 Q: What are the aggregation rules for the gross receipts test?
-A: Related entities (controlled groups, affiliated service groups) must aggregate their gross receipts for the $29M test. If a contractor owns two companies with $20M and $15M revenue respectively, combined = $35M → exceeds the threshold even though each is under.
+A: Related entities (controlled groups, affiliated service groups) must aggregate their gross receipts for the § 448(c) test; common control generally means more than 50%. If a contractor owns two companies averaging $20M and $15M, combined = $35M → exceeds the 2026 threshold of $32M even though each is under.
 
 **Card 324**
 Q: What is the "electing real property trade or business" election under 163(j)?
-A: An election to be EXEMPT from the 30% interest deduction limitation. Trade-off: must use ADS depreciation (longer lives, typically 40 years for buildings, no bonus depreciation on real property). Benefits construction companies with heavy debt if interest deduction > lost depreciation.
+A: An election to be EXEMPT from the 30% interest deduction limitation. Trade-off: must use ADS depreciation on nonresidential real property, residential rental property, and qualified improvement property (longer lives, typically 40 years for buildings, and no bonus on QIP). Generally irrevocable. Benefits construction companies with heavy debt if interest deduction > lost depreciation.
 
 **Card 325**
 Q: What is the Research & Development (R&D) credit and does construction qualify?
-A: Yes, some construction activities qualify: design engineering, developing new construction methods, testing new materials, energy-efficient building techniques. Must pass the 4-part test: (1) technological uncertainty, (2) process of experimentation, (3) technological in nature, (4) qualified purpose. Documentation is critical.
+A: Yes, some construction activities qualify: design engineering, developing new construction methods, testing new materials, energy-efficient building techniques. Must pass the 4-part test: (1) technological uncertainty, (2) process of experimentation, (3) technological in nature, (4) qualified purpose. Documentation is critical, and research *funded* by the customer (payment not contingent on success, or no substantial rights kept) does not qualify, which is the main barrier for many contractors.
 
 ## Intermediate (Cards 326-350)
 
 **Card 326**
-Q: A contractor has 3-year gross receipts of $25M, $28M, $33M. Are they a "large" contractor for 2024?
-A: Average = ($25M + $28M + $33M) / 3 = $28.67M. Threshold for 2024 ≈ $29M. $28.67M < $29M → they are STILL a small contractor. But barely! Next year, if revenue continues to grow, they'll likely exceed the threshold and lose the small contractor exemption.
+Q: A contractor had gross receipts of $25M (2023), $28M (2024), and $33M (2025). Are they a "large" contractor for 2026?
+A: NO, still small. The 3 prior years average ($25M + $28M + $33M) / 3 = $28.67M, under the 2026 threshold of $32M. Look ahead: the 2027 test averages 2024-2026 against $33M, so they pass unless 2026 receipts exceed $38M ($99M − $28M − $33M).
 
 **Card 327**
-Q: In Card 326, if the contractor crosses the $29M threshold next year, what happens?
-A: (1) Must switch from CCM to PCM on new long-term contracts, (2) File Form 3115 for the method change, (3) Calculate Section 481(a) adjustment, (4) Subject to UNICAP rules (263A) — must capitalize more indirect costs, (5) Subject to look-back interest on future completed PCM contracts, (6) Potential loss of CCM-related tax deferral → SIGNIFICANT cash flow impact. Should plan ahead!
+Q: In Card 326, if the contractor's 3-year average exceeds the threshold in a later year, what happens?
+A: (1) New long-term contracts entered into that year go on PCM unless another exception applies (home or residential construction). (2) The test is applied for the year each contract is entered into, so contracts that were exempt when signed generally stay on their method. (3) They become subject to 263A and to the 163(j) limit, and a C-Corp may have to leave the cash method; those changes can require Form 3115 and a 481(a) adjustment. (4) Look-back applies to PCM contracts as they complete. (5) Losing deferral on new work is a real cash flow cost, so plan ahead with a tax advisor.
 
 **Card 328**
 Q: Calculate the look-back interest: Year 1 estimated % = 30%, actual % = 25%. Contract = $5M. Tax rate = 25%. IRS rate = 6%. 2 years to look back.
 A: Year 1 estimated revenue = 30% × $5M = $1.5M. Year 1 actual revenue = 25% × $5M = $1.25M. Difference = $250K more income reported than should have been. Tax on difference = $250K × 25% = $62,500 overpaid. Interest (simplified) = $62,500 × 6% × 2 years = $7,500 interest OWED TO taxpayer. (Actual calculation uses compounded IRS rates and may span different rate periods.)
 
 **Card 329**
-Q: A construction S-Corp has QBI of $800K. W-2 wages = $400K. UBIA of qualified property = $2M. The owner's taxable income is $500K (MFJ). What is the QBI deduction?
-A: (1) 20% × $800K = $160K. (2) Greater of: (a) 50% × W-2 wages = $200K, OR (b) 25% × W-2 + 2.5% × UBIA = $100K + $50K = $150K. Greater = $200K. (3) QBI deduction = lesser of $160K and $200K = $160K. (4) Subject to overall limit: 20% × taxable income = $100K. Wait — $100K < $160K? No: QBI deduction cannot exceed 20% of taxable income BEFORE QBI deduction. If TI before QBI = $500K, limit = $100K... Actually, QBI deduction is limited to 20% of (TI - net capital gain), so 20% × $500K = $100K. The deduction is $100K. Note: this is simplified — actual calculation involves more steps.
+Q: A construction S-Corp has QBI of $800K. W-2 wages = $400K. UBIA of qualified property = $2M. The sole owner's taxable income before the QBI deduction is $500K (MFJ), with no net capital gain. What is the QBI deduction?
+A: (1) 20% × $800K = $160K. (2) W-2/UBIA limit = greater of 50% × $400K = $200K, or 25% × $400K + 2.5% × $2M = $150K → $200K, so it doesn't bind. (3) Overall limit = 20% × (taxable income before QBI − net capital gain) = 20% × $500K = $100K. **Deduction = $100,000**, the lowest of the three. (For 2026, $500K is inside the joint phase-in range of $403,500-$553,500, but the wage limit isn't binding here so it changes nothing.)
 
 **Card 330**
 Q: Why would a construction company choose to be a C-Corp instead of an S-Corp?
@@ -1389,11 +1395,11 @@ A: Year-by-year recalculation: Each prior year's % complete is recalculated usin
 
 **Card 332**
 Q: What is the "de minimis" exception to the look-back method?
-A: Simplified gross receipts test: If the contract price ≤ $1M (indexed for inflation), the look-back computation is NOT required. Also, if the contract was completed within 2 years, simplified rules may apply. This exempts small, short-duration contracts from the administrative burden.
+A: No look-back is required for a contract that meets BOTH tests: (1) completed within 2 years of starting, AND (2) gross price not over the LESSER of $1,000,000 or 1% of average annual gross receipts for the 3 prior years. The $1M is not indexed. Sources conflict for contracts entered into after July 4, 2025: the December 2025 [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf) mention 3 years, but [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) does not list a change to the look-back rule. Study the 2-year rule, and check with a tax advisor on a real contract that runs 2 to 3 years. There is also an elective exception when each year's income is within 10% of the look-back amount.
 
 **Card 333**
-Q: A contractor buys a $500K excavator in 2024. What depreciation options are available?
-A: (1) Section 179: expense up to $1,160,000 (2023 limit) — full $500K can be expensed. (2) Bonus depreciation: 60% in 2024 = $300K, remaining $200K over MACRS life. (3) Regular MACRS: 5-year or 7-year property (depending on asset type), straight-line or accelerated. (4) Strategy: use Section 179 first (better for state taxes — many states conform to 179 but not bonus), then bonus on the rest.
+Q: A contractor buys and places in service a $500K excavator in 2026. What depreciation options are available?
+A: (1) Bonus depreciation: 100% if the excavator was acquired after January 19, 2025 → deduct the full $500K. (2) Section 179: up to $2,560,000 for 2026 (phase-out starts at $4,090,000 of purchases) → also covers the full $500K, but it is limited to business income. (3) Regular MACRS: construction equipment is generally 5-year property. (4) Strategy: Section 179 may work better for state tax, because many states follow 179 (sometimes with lower limits) but not bonus. ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf))
 
 **Card 334**
 Q: What is the impact of TCJA's interest limitation (163(j)) on a heavily leveraged construction company?
@@ -1401,7 +1407,7 @@ A: If annual interest expense exceeds 30% of ATI → excess interest is NOT dedu
 
 **Card 335**
 Q: When should a contractor file Form 3115 for an accounting method change?
-A: (1) Crossing the $29M gross receipts threshold (CCM to PCM), (2) Changing from cash to accrual basis, (3) Changing depreciation methods, (4) Changing overhead allocation methods, (5) Changing cost capitalization methods. File with the tax return for the year of change (automatic changes) or with advance consent (non-automatic changes — file earlier).
+A: (1) Crossing the gross receipts threshold ($32M for 2026), for changes such as cash to accrual or adopting UNICAP (new non-exempt contracts simply go on PCM), (2) Changing from cash to accrual basis, (3) Changing depreciation methods, (4) Changing overhead allocation methods, (5) Changing cost capitalization methods. File with the tax return for the year of change (automatic changes) or with advance consent (non-automatic changes — file by the end of the year of change; the 2026 user fee is $13,225).
 
 **Card 336**
 Q: What is the "at-risk" limitation and how does it apply to construction JV investors?
@@ -1413,7 +1419,7 @@ A: Usually NO. If the owner materially participates in the construction business
 
 **Card 338**
 Q: How does bonus depreciation interact with Section 179?
-A: Strategy: (1) Apply Section 179 FIRST — up to the annual limit, (2) Apply bonus depreciation to remaining cost, (3) Apply MACRS to any amount not covered. Section 179 advantage: many states conform to 179 but not bonus depreciation. So 179 gives both federal AND state deductions, while bonus may only give federal.
+A: Strategy: (1) Section 179 comes FIRST — up to the annual limit ($2,560,000 for 2026) and business income, (2) bonus applies to remaining cost (100% if acquired after January 19, 2025), (3) MACRS applies to any amount not covered. With 100% bonus, many contractors use 179 mainly for state tax. Section 179 advantage: many states conform to 179 but not bonus depreciation. So 179 gives both federal AND state deductions, while bonus may only give federal.
 
 **Card 339**
 Q: A construction partnership allocates 60% of income to Partner A and 40% to Partner B. The partnership has $2M of QBI, $800K of W-2 wages, and $3M of UBIA. Calculate each partner's QBI deduction components.
@@ -1421,11 +1427,11 @@ A: Partner A: QBI = $1.2M, W-2 share = $480K, UBIA share = $1.8M. Partner B: QBI
 
 **Card 340**
 Q: What are the consequences of converting a construction LLC (partnership) to an S-Corp?
-A: (1) Must distribute or contribute assets at FMV (potential gain recognition), (2) Liabilities exceeding basis may trigger gain, (3) Loss of allocation flexibility (S-Corp requires pro-rata), (4) Gain SE tax savings (distributions not subject to SE tax), (5) Must pay reasonable compensation (salary) to owner-employees, (6) Subject to S-Corp restrictions (100 shareholders, one class of stock, no foreign shareholders).
+A: (1) Usually treated as contributing the assets and liabilities to a new corporation for stock, which is generally tax-free under Section 351, (2) Gain is triggered if liabilities exceed the tax basis of the assets (Section 357(c)), (3) Loss of allocation flexibility (S-Corp requires pro-rata), (4) Distributions are not subject to SE tax, (5) Must pay reasonable compensation (salary) to owner-employees, (6) Subject to S-Corp restrictions (100 shareholders, one class of stock, no foreign shareholders).
 
 **Card 341**
-Q: A contractor is audited by the IRS. The auditor challenges the cost-to-complete estimate on a project, saying it was understated. What are the potential consequences?
-A: (1) Increased taxable income (if costs should have been higher → % was lower → less revenue deferred via PCM), (2) Additional tax owed plus interest, (3) Penalties if the understatement is "substantial" (>10% or $5M), (4) Accuracy-related penalty (20%) if negligent or no reasonable basis, (5) Potential exam of other projects for similar issues, (6) For CCM: could affect when contract is "complete" (if costs were understated, contract may have been complete earlier).
+Q: A contractor on tax PCM is audited by the IRS. The auditor challenges the cost-to-complete estimate on a project, saying it was OVERSTATED. What are the potential consequences?
+A: Overstating cost-to-complete makes % complete too LOW, which defers PCM income. Consequences: (1) higher taxable income and tax for the year, plus interest, (2) a 20% accuracy-related penalty may apply for negligence or a substantial understatement (for individuals, generally more than the greater of 10% of the correct tax or $5,000; corporations have a different test), (3) other jobs may be examined, (4) for CCM, a lower true remaining cost can mean the 95% completion test was met earlier. (If cost-to-complete were *understated*, income would be reported too early and look-back would later favor the taxpayer.)
 
 **Card 342**
 Q: How should a contractor handle sales tax on construction materials in states with varying treatment?
@@ -1433,15 +1439,15 @@ A: Varies dramatically by state: (1) Some states tax contractors as end users �
 
 **Card 343**
 Q: What is the difference between a "positive" and "negative" Section 481(a) adjustment?
-A: Positive adjustment = the method change INCREASES income (e.g., switching from CCM to PCM brings deferred income forward). Spread over 4 tax years (25% per year). Negative adjustment = the method change DECREASES income. Take the ENTIRE deduction in the year of change. Asymmetric treatment — IRS gets paid sooner but gives refunds immediately.
+A: Positive adjustment = the method change INCREASES income (e.g., switching from cash to accrual brings in uncollected receivables). Spread over 4 tax years (25% per year). Negative adjustment = the method change DECREASES income. Take the ENTIRE deduction in the year of change. Both rules favor the taxpayer: extra income is spread, extra deductions come at once.
 
 **Card 344**
 Q: How does a construction company's choice of fiscal year-end affect tax planning?
-A: Most use calendar year (12/31), but some choose a fiscal year aligned with their construction season: (1) 3/31 year-end → WIP is typically low (winter slowdown) → cleaner financial statements for bonding, (2) 6/30 or 9/30 → may split high-revenue months across fiscal years, (3) Tax filing deadlines differ. S-Corps and partnerships are required to use calendar year unless they can show a business purpose.
+A: Most use calendar year (12/31), but some choose a fiscal year aligned with their construction season: (1) 3/31 year-end → WIP is typically low (winter slowdown) → cleaner financial statements for bonding, (2) 6/30 or 9/30 → may split high-revenue months across fiscal years, (3) Tax filing deadlines differ. S-Corps must generally use the calendar year and partnerships the year of their majority partners, unless they show a business purpose or make a Section 444 election.
 
 **Card 345**
 Q: What is "exempt contract" status for small contractors?
-A: Contracts that qualify for CCM treatment: (1) contractor meets the $29M small contractor test, AND (2) the contract is expected to be completed within 2 years from commencement, OR it's a home construction contract. Exempt contracts are exempt from mandatory PCM.
+A: Contracts exempt from mandatory PCM: (1) the contractor meets the small contractor test ($32M for 2026) AND expects the contract to finish within 2 years of commencement, OR (2) it's a home construction contract, OR (3) it's a residential construction contract entered into in a tax year beginning after July 4, 2025. The last two apply at any contractor size.
 
 **Card 346**
 Q: A contractor doing work in 5 states has employees in 3 of those states. What payroll and withholding obligations exist?
@@ -1449,7 +1455,7 @@ A: (1) Withhold income tax for each state where employees work (not just where t
 
 **Card 347**
 Q: What is the "residential construction" exception to mandatory PCM?
-A: Contracts where at least 80% of the estimated total contract costs are reasonably expected to be attributable to construction of dwellings (including common areas in multi-family). These contracts can use the PCM with a special formula (70% PCM / 30% CCM blend, or "40/60" method) regardless of contractor size.
+A: Current law: for contracts entered into in tax years beginning after July 4, 2025 (calendar-year contractors: from January 1, 2026), residential construction contracts, where at least 80% of estimated cost is for dwelling units such as apartments, condos, and dorm-like housing, are fully exempt from mandatory PCM at any contractor size. Older contracts for buildings with more than 4 units: larger contractors could use the 70% PCM / 30% capitalized-cost method, which was repealed for new contracts. ([IRC § 460](https://www.law.cornell.edu/uscode/text/26/460), [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf))
 
 **Card 348**
 Q: How do guaranteed payments to partners affect the QBI deduction for a construction partnership?
@@ -1457,7 +1463,7 @@ A: Guaranteed payments are: (1) deductible by the partnership (reduce QBI), (2) 
 
 **Card 349**
 Q: What is the "real property trade or business" election and when would a contractor make it?
-A: Under 163(j), a contractor can elect to be treated as a "real property trade or business" to EXEMPT their business interest from the 30% ATI limitation. Trade-off: must use ADS depreciation for real property (40-year life, no bonus depreciation on buildings). Make this election when: interest expense is large, the contractor has little real property to depreciate, and the interest deduction exceeds the lost depreciation benefit.
+A: Under 163(j), a contractor can elect to be treated as a "real property trade or business" to EXEMPT their business interest from the 30% ATI limitation. Trade-off: must use ADS depreciation for nonresidential real, residential rental, and qualified improvement property (e.g., 40-year life for buildings, no bonus on QIP). Generally irrevocable. Make this election when: interest expense is large, the contractor has little real property to depreciate, and the interest deduction exceeds the lost depreciation benefit.
 
 **Card 350**
 Q: A contractor has a K-1 showing $300K ordinary income from a construction JV. They also contributed $100K to the JV and their basis is $150K. Can they deduct a $200K loss next year if the JV has losses?
@@ -1475,31 +1481,31 @@ A: (1) Built-in gains tax: for 5 years after conversion, gains on assets held at
 
 **Card 353**
 Q: A contractor is evaluating an asset purchase vs stock purchase for acquiring a $10M subcontractor. Compare the tax implications.
-A: Asset purchase: (1) Buyer gets stepped-up basis in assets (better depreciation), (2) Buyer avoids inheriting unknown liabilities, (3) Goodwill amortizable over 15 years (Section 197), (4) Seller has double taxation if C-Corp (corporate gain + shareholder gain). Stock purchase: (1) No basis step-up (old depreciation continues), (2) Buyer inherits all liabilities (known and unknown), (3) Section 338(h)(10) election can convert stock purchase to deemed asset purchase (get step-up without actual asset transfer), (4) Seller gets capital gains treatment. Usually: buyer prefers asset purchase; seller prefers stock purchase.
+A: Asset purchase: (1) Buyer gets stepped-up basis in assets (better depreciation), (2) Buyer avoids inheriting unknown liabilities, (3) Goodwill amortizable over 15 years (Section 197), (4) Seller has double taxation if C-Corp (corporate gain + shareholder gain). Stock purchase: (1) No basis step-up (old depreciation continues), (2) Buyer inherits all liabilities (known and unknown), (3) if the target is an S-Corp or a corporate subsidiary, a Section 338(h)(10) election can convert stock purchase to deemed asset purchase (get step-up without actual asset transfer), (4) Seller gets capital gains treatment. Usually: buyer prefers asset purchase; seller prefers stock purchase.
 
 **Card 354**
 Q: How does the Alternative Minimum Tax (AMT) interact with construction accounting methods?
-A: For AMT purposes, long-term contracts must use PCM — even if the taxpayer uses CCM for regular tax. This creates a timing difference: (1) AMT income includes PCM revenue, (2) Regular tax income uses CCM (no revenue until completion), (3) The difference = AMT adjustment, (4) May trigger AMT liability in years when large contracts are in progress but not complete. The credit can be used in future years when contracts complete and regular tax exceeds AMT.
+A: AMT now matters mainly for individuals, including owners of pass-through contractors. For AMT, long-term contracts must use PCM — even if a small contractor uses CCM for regular tax. Home construction contracts are excepted, and so are residential construction contracts entered into in tax years beginning after July 4, 2025 ([IRC § 56(a)(3)](https://uscode.house.gov/us/usc/119-162not155/t26/s56/)). This creates a timing difference: (1) AMT income includes PCM revenue, (2) Regular tax income uses CCM (no revenue until completion), (3) The difference = AMT adjustment, (4) May trigger AMT liability in years when large contracts are in progress but not complete. The credit can be used in future years when contracts complete and regular tax exceeds AMT.
 
 **Card 355**
 Q: A construction company has $5M in suspended passive losses from a JV investment. The managing partner retires from the JV. What happens to the suspended losses?
 A: If the partner disposes of their ENTIRE interest in a fully taxable transaction → all suspended passive losses are deductible in the year of disposition (not just against passive income). If partial disposition → losses remain suspended. If disposition to a related party → losses remain suspended until the related party disposes to an unrelated party.
 
 **Card 356**
-Q: A contractor earns $3M from construction work and has $800K in business interest expense. ATI = $2M. The contractor's average gross receipts = $35M (exceeds $29M threshold). What is the interest deduction?
-A: 30% × $2M ATI = $600K deductible. $800K − $600K = $200K disallowed (carried forward). The contractor should consider: (1) reducing debt, (2) electing real property trade or business (sacrifice ADS depreciation for unlimited interest), (3) Whether the carried-forward interest will be usable in future years.
+Q: A contractor earns $3M from construction work and has $800K in business interest expense. ATI = $2M. The contractor's average gross receipts = $35M (exceeds the $32M threshold for 2026). What is the interest deduction?
+A: 30% × $2M ATI = $600K deductible. $800K − $600K = $200K disallowed (carried forward). The contractor should consider: (1) reducing debt, (2) electing real property trade or business (accept slower ADS depreciation on real property in exchange for no interest limit), (3) Whether the carried-forward interest will be usable in future years.
 
 **Card 357**
-Q: What is the "required payment" concept in the look-back method?
-A: When filing Form 8697, if the look-back calculation shows a net underpayment (taxpayer should have paid more in prior years), the taxpayer must pay the look-back interest with the return. If it shows a net overpayment, the taxpayer receives interest. The interest is NOT deductible business interest — it's a tax-related interest.
+Q: Who pays whom when Form 8697 is filed, and is the interest deductible?
+A: When filing Form 8697, if the look-back calculation shows a net underpayment (taxpayer should have paid more in prior years), the taxpayer must pay the look-back interest with the return. If it shows a net overpayment, the taxpayer receives interest. IRS instructions have long said the interest is deductible by corporations but not by individuals.
 
 **Card 358**
 Q: A contractor has a fiscal year ending 3/31. They complete a long-term contract in February (within the fiscal year). Is look-back required?
 A: Only if PCM was used. If PCM and the contract spanned multiple fiscal years → yes, look-back is required upon completion. If the contractor is a small contractor using CCM → no look-back required (look-back only applies to PCM contracts).
 
 **Card 359**
-Q: How should a JV partnership handle the PCM/CCM determination when the JV itself meets the $29M test but one partner individually exceeds $29M?
-A: The gross receipts test is applied at the ENTITY level (the JV partnership), not the partner level. If the JV has ≤$29M average gross receipts, the JV can use CCM. However, for the partner's own contracts (outside the JV), that partner uses their own gross receipts test. The JV's gross receipts are included in each partner's gross receipts test (aggregation rules).
+Q: How should a JV partnership handle the PCM/CCM determination when the JV itself meets the gross receipts test but one partner individually exceeds it?
+A: The gross receipts test is applied at the ENTITY level (the JV partnership), not the partner level. If the JV's average is at or under the threshold ($32M for 2026), the JV can use CCM on contracts expected to finish within 2 years. However, for the partner's own contracts (outside the JV), that partner uses their own gross receipts test. BUT if a partner and the JV are under common control (generally more than 50%), their receipts are aggregated, and the JV can fail because of that partner.
 
 **Card 360**
 Q: A contractor sells a piece of equipment for $200K. Original cost $500K, accumulated depreciation $400K (book value $100K). Prior bonus depreciation = $300K. What are the tax consequences?
@@ -1507,7 +1513,7 @@ A: Gain = $200K − $100K (tax basis) = $100K. Section 1245 recapture: depreciat
 
 **Card 361**
 Q: A contractor wants to maximize their QBI deduction. They currently pay the owner $150K salary and take $400K in S-Corp distributions. What's the risk?
-A: IRS may argue the $150K salary is not "reasonable compensation." If challenged, IRS could reclassify some distributions as wages → increases W-2 wages (which actually helps the QBI W-2 limitation). But also increases payroll taxes (FICA/Medicare). The balance: salary must be reasonable for the work performed. Construction company owners working full-time with $550K total comp should probably have salary in the $200-300K range.
+A: IRS may argue the $150K salary is not "reasonable compensation." If challenged, IRS could reclassify some distributions as wages → increases W-2 wages (which actually helps the QBI W-2 limitation). But also increases payroll taxes (FICA/Medicare). The balance: salary must be reasonable for the work performed. Construction company owners working full-time with $550K total comp need a documented, market-based salary study; there is no safe percentage.
 
 **Card 362**
 Q: How does the TCJA's elimination of the domestic production activities deduction (Section 199) affect construction companies?
@@ -1515,7 +1521,7 @@ A: Pre-TCJA: construction companies could deduct 9% of qualified production acti
 
 **Card 363**
 Q: A contractor's daughter inherits a 30% interest in the construction S-Corp upon the father's death. What tax consequences arise?
-A: (1) Stepped-up basis to FMV at date of death (no capital gains tax on appreciation), (2) Inherited S-Corp stock maintains S-Corp eligibility (individual is an eligible shareholder), (3) Estate tax may apply if estate exceeds exemption ($13.61M in 2024), (4) If the daughter is not involved in the business, her income may be "passive" (different tax treatment), (5) QBI deduction availability depends on her material participation.
+A: (1) Stepped-up basis to FMV at date of death (no capital gains tax on appreciation), (2) Inherited S-Corp stock maintains S-Corp eligibility (individual is an eligible shareholder), (3) Estate tax may apply if estate exceeds exemption ($15M for deaths in 2026, $15.48M for 2027), (4) If the daughter is not involved in the business, her income may be "passive" (different tax treatment), (5) She may claim the QBI deduction on her share of qualified income even if she is not active in the business; it depends on her own taxable income and her share of the company's W-2 wages and UBIA.
 
 **Card 364**
 Q: A contractor elects the real property trade or business under 163(j). They have a $10M office building with 39-year MACRS life. What changes?
@@ -1523,7 +1529,7 @@ A: Must use ADS depreciation: (1) office building goes from 39-year MACRS to 40-
 
 **Card 365**
 Q: How does a cost segregation study benefit a construction company?
-A: Identifies building components that qualify for shorter depreciation lives: (1) Electrical systems for equipment → 5 or 7-year property instead of 39-year, (2) Site improvements → 15-year, (3) Decorative features → 5-7 year. Combined with bonus depreciation (60% in 2024), can accelerate significant deductions. Particularly valuable for contractors who build their own facilities.
+A: Identifies building components that qualify for shorter depreciation lives: (1) Electrical systems for equipment → 5 or 7-year property instead of 39-year, (2) Site improvements → 15-year, (3) Decorative features → 5-7 year. Combined with bonus depreciation (100% for property acquired after January 19, 2025), can accelerate significant deductions. Particularly valuable for contractors who build their own facilities.
 
 **Card 366**
 Q: A multi-state contractor has nexus in 8 states. State A uses single-factor apportionment (sales only). State B uses 3-factor (property, payroll, sales). How does this affect where the contractor pays more tax?
@@ -1534,16 +1540,16 @@ Q: What is a "comfort letter" from a CPA in the context of contractor bonding an
 A: The surety may request a CPA's confirmation of: (1) the contractor's tax position (accrual basis, method of accounting), (2) contingent tax liabilities, (3) reasonableness of deferred tax assets. This isn't a formal "comfort letter" (that's a securities term) — it's a professional inquiry letter. The CPA confirms the contractor's tax methods and any material tax exposures.
 
 **Card 368**
-Q: A contractor uses CCM and has a $20M contract that spans 3 years. In Year 3, the contract is completed. What is the tax income impact in Year 3?
+Q: A small contractor properly uses CCM for a $20M contract that touches 3 tax years (for example, expected at signing to finish within 24 months, or a home construction contract). In Year 3, the contract is completed. What is the tax income impact in Year 3?
 A: ALL contract revenue and costs are recognized in Year 3: Revenue = $20M, Total costs = whatever actual costs are. If costs = $17M, then $3M GP all in Year 3. This creates a "lumpy" tax profile — zero income from this contract in Years 1-2, then $3M in Year 3. This is the tax DEFERRAL benefit of CCM — but Year 3 has a large tax payment. Cash flow planning is critical.
 
 **Card 369**
 Q: What is the "simplified marginal impact" look-back method?
-A: An alternative to the regular look-back method: instead of recalculating actual tax for each year, use a simplified computation based on the highest marginal tax rate. Reduces the computational burden. Available as an election. Less precise but much easier to compute. Most smaller contractors use this simplified method.
+A: A shortcut version of look-back: instead of recalculating each prior year's actual tax, apply the highest marginal rate to the income differences. Taxpayers may elect it. Pass-through entities that are not closely held must use it at the entity level for contracts with mostly US-source income; owners of closely held pass-throughs do their own look-back. ([Form 8697 instructions](https://www.irs.gov/instructions/i8697))
 
 **Card 370**
 Q: A construction LLC is taxed as a partnership. Two members each own 50%. One member wants to sell their interest to an outside party. What are the tax implications?
-A: Selling member: (1) Capital gain/loss on the sale (FMV minus adjusted basis), (2) Ordinary income recapture on "hot assets" (unrealized receivables, inventory — Section 751), (3) Must have adequate basis to recognize loss. Buying member: (1) Gets basis = purchase price, (2) May elect Section 754 basis step-up (inside basis adjusts to match outside basis). (3) Partnership continues — no termination for technical termination under TCJA.
+A: Selling member: (1) Capital gain/loss on the sale (FMV minus adjusted basis), (2) Ordinary income recapture on "hot assets" (unrealized receivables, inventory — Section 751), (3) Must have adequate basis to recognize loss. Buying member: (1) Gets basis = purchase price, (2) May elect Section 754 basis step-up (inside basis adjusts to match outside basis). (3) Partnership continues — the old "technical termination" rule was repealed by the TCJA.
 
 **Card 371**
 Q: How does state conformity to federal tax law affect construction contractors?
@@ -1559,11 +1565,11 @@ A: Purchase: (1) Section 179 + bonus depreciation → large Year 1 deduction, (2
 
 **Card 374**
 Q: What is the "mixed-service" cost allocation method under UNICAP (263A)?
-A: For contractors subject to UNICAP (large contractors over $29M): must allocate certain indirect costs to contracts: (1) Labor costs (direct + indirect), (2) Materials (direct), (3) Allocable mixed-service costs (departments that support both production and non-production — e.g., HR, accounting). Method: allocate the portion of mixed-service costs that relate to production activities to contracts. Adds complexity but required for large contractors.
+A: For contractors subject to UNICAP (over the $32M threshold for 2026): must allocate certain indirect costs to contracts: (1) Labor costs (direct + indirect), (2) Materials (direct), (3) Allocable mixed-service costs (departments that support both production and non-production — e.g., HR, accounting). Method: allocate the portion of mixed-service costs that relate to production activities to contracts. Adds complexity but required for large contractors.
 
 **Card 375**
 Q: A construction company is winding down. They have 3 CCM contracts in progress. What are the tax implications of the wind-down?
-A: (1) As each CCM contract completes → full revenue/cost recognition in year of completion, (2) If the entity dissolves before contracts complete → may trigger constructive completion, (3) All deferred income under CCM comes into income, (4) Section 481(a) adjustment may be required if changing from CCM, (5) Final return must account for all contract-related income, (6) Partners/shareholders will receive K-1s with potentially large income in the final year. Plan distributions and year-end timing carefully.
+A: (1) As each CCM contract completes → full revenue/cost recognition in year of completion, (2) If the entity dissolves before contracts complete → may trigger constructive completion, (3) All deferred income under CCM comes into income, (4) Changing away from CCM does not speed this up: the change applies to new contracts only (cut-off basis, no Section 481(a) adjustment), so contracts already on CCM stay on it, (5) Final return must account for all contract-related income, (6) Partners/shareholders will receive K-1s with potentially large income in the final year. Plan distributions and year-end timing carefully.
 
 ---
 
@@ -1576,8 +1582,8 @@ Q: What are the 5 components of the COSO Internal Control Framework?
 A: (1) Control Environment, (2) Risk Assessment, (3) Control Activities, (4) Information & Communication, (5) Monitoring. Together they provide a framework for designing and evaluating internal controls.
 
 **Card 377**
-Q: What is the most common type of fraud in construction?
-A: Billing schemes (fictitious or inflated vendor invoices, duplicate payments), followed by payroll fraud (ghost employees, inflated hours). Construction is particularly vulnerable due to: multiple job sites, large subcontractor payments, material purchases, and complex billing.
+Q: What are the most common types of fraud in construction?
+A: The ACFE's *Report to the Nations* studies regularly place corruption (kickbacks, conflicts of interest) and billing schemes (fictitious, inflated, or duplicate invoices) among the most common in construction, along with payroll fraud (ghost employees, inflated hours). Construction is vulnerable because of multiple job sites, large subcontractor payments, material purchases, and complex billing. ([ACFE](https://www.acfe.com/report-to-the-nations))
 
 **Card 378**
 Q: What is bid rigging?
@@ -1597,7 +1603,7 @@ A: Separating authorization, custody, and record-keeping to prevent fraud. Chall
 
 **Card 382**
 Q: What is bonding capacity and what drives it?
-A: The maximum dollar value of bonded work a surety will support. Driven by: (1) net worth (equity), (2) working capital, (3) WIP profile, (4) management experience, (5) profitability track record, (6) bank relationships, (7) financial statement quality. Rule of thumb: aggregate = ~10× net worth.
+A: The maximum dollar value of bonded work a surety will support. Driven by: (1) net worth (equity), (2) working capital, (3) WIP profile, (4) management experience, (5) profitability track record, (6) bank relationships, (7) financial statement quality. Rules of thumb: aggregate about 10× net worth and 10-20× adjusted working capital, with the lower result governing.
 
 **Card 383**
 Q: What is the role of cash management in a construction company?
@@ -1667,14 +1673,11 @@ A: A construction audit often involves: (1) detailed review of job costs and cha
 
 **Card 399**
 Q: What cyber insurance should a construction company carry?
-A: (1) First-party coverage: costs of responding to a breach (forensics, notification, business interruption), (2) Third-party coverage: liability to others (customer data breach, regulatory fines), (3) Social engineering coverage: losses from BEC/wire fraud, (4) Ransomware coverage: ransom payments and recovery costs. Construction-specific: emphasize social engineering (wire fraud is the #1 cyber loss in construction).
+A: (1) First-party coverage: costs of responding to a breach (forensics, notification, business interruption), (2) Third-party coverage: liability to others (customer data breach, regulatory fines), (3) Social engineering coverage: losses from BEC/wire fraud, (4) Ransomware coverage: ransom payments and recovery costs. Construction-specific: emphasize social engineering (large wire payments and many payees make contractors a target).
 
 **Card 400**
 Q: A contractor's bank line of credit has a borrowing base formula: 80% of eligible receivables minus over-billings. Receivables = $5M (of which $500K is >90 days). Over-billings = $1.2M. What's the borrowing base?
 A: Eligible receivables = $5M − $500K (>90 days excluded) = $4.5M. Borrowing base = 80% × $4.5M − $1.2M = $3.6M − $1.2M = $2.4M. The contractor can draw up to $2.4M on the line. Note how over-billings REDUCE borrowing capacity — over-billing is already cash received that isn't earned, so the bank doesn't count it.
-
-**Card 401-410**
-*(Cards covering: insurance coverage gap analysis, contract risk mitigation strategies, COSO monitoring activities for construction, IT general controls for ERP systems, personal indemnity implications, subcontractor prequalification, environmental liability risk, and workers' comp claims management.)*
 
 **Card 401**
 Q: What are the key elements of a subcontractor prequalification program?
@@ -1736,7 +1739,7 @@ A: (1) Adequate insurance shows risk management maturity, (2) High EMR (>1.0) si
 
 **Card 415**
 Q: A contractor's auditor identifies a "material weakness" in internal controls. What are the consequences?
-A: (1) The auditor reports the material weakness in the audit report, (2) Surety may reduce bonding capacity or increase scrutiny, (3) Bank may add covenants or restrict borrowing, (4) Potential financial statement misstatement risk, (5) Increased audit fees (more testing needed), (6) Reputational damage with clients and sureties. The contractor must: (1) remediate the weakness immediately, (2) report corrective actions to surety and bank, (3) test the new controls.
+A: (1) The auditor communicates it in writing to management and those charged with governance (a private company's audit report itself doesn't list it); sureties and banks often ask for that letter, (2) Surety may reduce bonding capacity or increase scrutiny, (3) Bank may add covenants or restrict borrowing, (4) Potential financial statement misstatement risk, (5) Increased audit fees (more testing needed), (6) Reputational damage with clients and sureties. The contractor must: (1) remediate the weakness immediately, (2) report corrective actions to surety and bank, (3) test the new controls.
 
 **Card 416**
 Q: A construction company owner personally guarantees all surety bonds. The company is struggling financially. What personal risks does the owner face?
@@ -1772,11 +1775,11 @@ A: (1) Payroll records by employee classification (office, field labor by trade,
 
 **Card 424**
 Q: A contractor has a $2M dispute with the project owner over change order pricing. Compare mediation, arbitration, and litigation as resolution strategies.
-A: Mediation: (1) Non-binding — mediator facilitates settlement, cannot impose decision, (2) Fastest (weeks, not months), (3) Cheapest ($5K-$25K typically), (4) Preserves relationships — collaborative process, (5) Confidential, (6) Success rate ~70-80%. Arbitration: (1) Binding — arbitrator's decision is final with very limited appeal rights, (2) Moderate timeline (3-9 months), (3) Moderate cost ($25K-$100K), (4) Arbitrators can be construction-industry experts, (5) Generally confidential, (6) Less formal discovery than litigation. Litigation: (1) Binding but appealable, (2) Slowest (1-3+ years), (3) Most expensive ($100K-$500K+), (4) Public record, (5) Full discovery rights, (6) Jury/judge may lack construction knowledge. Best practice for a $2M claim: attempt mediation first (low cost, preserves relationship), then arbitrate if mediation fails. Reserve litigation for fraud or cases where you need precedent.
+A: Mediation: (1) Non-binding — mediator facilitates settlement, cannot impose decision, (2) Fastest (weeks, not months), (3) Cheapest ($5K-$25K typically), (4) Preserves relationships — collaborative process, (5) Confidential, (6) Many cases settle. Arbitration: (1) Binding — arbitrator's decision is final with very limited appeal rights, (2) Moderate timeline (3-9 months), (3) Moderate cost ($25K-$100K), (4) Arbitrators can be construction-industry experts, (5) Generally confidential, (6) Less formal discovery than litigation. Litigation: (1) Binding but appealable, (2) Slowest (1-3+ years), (3) Most expensive ($100K-$500K+), (4) Public record, (5) Full discovery rights, (6) Jury/judge may lack construction knowledge. Best practice for a $2M claim: attempt mediation first (low cost, preserves relationship), then arbitrate if mediation fails. Reserve litigation for fraud or cases where you need precedent. First check what the contract requires. (Times and costs here are rough estimates and vary widely.)
 
 **Card 425**
 Q: What advanced cybersecurity controls should a construction company implement beyond basic antivirus and firewalls?
-A: (1) Multi-Factor Authentication (MFA) — require on all financial systems, email, and VPN access; prevents credential theft from being catastrophic, (2) Endpoint Detection and Response (EDR) — monitors laptops and mobile devices for suspicious behavior, critical for field devices on untrusted networks, (3) Zero Trust Architecture — never assume internal network is safe; verify every access request regardless of location; especially important with field offices and remote workers, (4) Incident Response Team — designate roles (IT lead, CFO, legal counsel, communications) with a documented playbook for ransomware, data breach, or wire fraud, (5) Email security — DMARC/DKIM/SPF to prevent spoofing, plus anti-phishing training (construction is heavily targeted for wire fraud on payment requests), (6) Network segmentation — isolate accounting systems from general office and field networks, (7) Privileged Access Management — limit who can authorize wire transfers, change vendor banking info, or access payroll, (8) Regular penetration testing — at least annually, simulate attacks on your systems. Cost: expect 2-4% of IT budget for cybersecurity. The average ransomware attack costs a mid-size company $1.5M+ in downtime and recovery.
+A: (1) Multi-Factor Authentication (MFA) — require on all financial systems, email, and VPN access; prevents credential theft from being catastrophic, (2) Endpoint Detection and Response (EDR) — monitors laptops and mobile devices for suspicious behavior, critical for field devices on untrusted networks, (3) Zero Trust Architecture — never assume internal network is safe; verify every access request regardless of location; especially important with field offices and remote workers, (4) Incident Response Team — designate roles (IT lead, CFO, legal counsel, communications) with a documented playbook for ransomware, data breach, or wire fraud, (5) Email security — DMARC/DKIM/SPF to prevent spoofing, plus anti-phishing training (construction is heavily targeted for wire fraud on payment requests), (6) Network segmentation — isolate accounting systems from general office and field networks, (7) Privileged Access Management — limit who can authorize wire transfers, change vendor banking info, or access payroll, (8) Regular penetration testing — at least annually, simulate attacks on your systems. Budget for it as a separate line in the IT budget, sized to your risk.
 
 ---
 
@@ -1786,7 +1789,7 @@ A: (1) Multi-Factor Authentication (MFA) — require on all financial systems, e
 
 **Card 426**
 Q: Name the major construction ERP systems.
-A: (1) Sage 300 CRE (formerly Timberline), (2) Viewpoint Vista/Spectrum, (3) Procore (financial management), (4) CMiC, (5) Foundation Software, (6) COINS, (7) ComputerEase. Each targets different company sizes and construction types.
+A: (1) Sage 300 CRE (formerly Timberline), (2) Viewpoint Vista/Spectrum (Trimble), (3) CMiC, (4) Foundation Software, (5) COINS, (6) ComputerEase (Deltek). Procore is a project management platform with financial tools that connects to these systems. Each targets different company sizes and construction types.
 
 **Card 427**
 Q: What is BIM (Building Information Modeling)?
@@ -1868,7 +1871,7 @@ A: (1) AI/ML for cost estimating and risk analysis, (2) IoT sensors for equipmen
 
 **Card 446**
 Q: What should a construction company's cybersecurity incident response plan include?
-A: (1) Detection — how will you know you've been breached? Monitor for unusual login attempts, unexpected wire transfers, ransomware encryption activity, (2) Containment — isolate affected systems immediately; disconnect compromised devices from network, (3) Notification chain — IT lead → CFO → CEO → legal counsel → insurance carrier (cyber policy has 24-72 hour notification requirements), (4) Communication — prepared statements for clients, subs, and employees; do NOT disclose details publicly until investigation is complete, (5) Evidence preservation — do not wipe systems; forensic investigators need intact data, (6) Recovery — restore from clean backups (tested regularly), rebuild compromised systems, (7) Post-incident review — how did it happen, what controls failed, what changes are needed, (8) Regulatory compliance — notify affected individuals if PII was exposed (state breach notification laws vary). Assign roles BEFORE an incident — during a crisis is too late to figure out who does what.
+A: (1) Detection — how will you know you've been breached? Monitor for unusual login attempts, unexpected wire transfers, ransomware encryption activity, (2) Containment — isolate affected systems immediately; disconnect compromised devices from network, (3) Notification chain — IT lead → CFO → CEO → legal counsel → insurance carrier (cyber policies set short notice deadlines; know yours), (4) Communication — prepared statements for clients, subs, and employees; do NOT disclose details publicly until investigation is complete, (5) Evidence preservation — do not wipe systems; forensic investigators need intact data, (6) Recovery — restore from clean backups (tested regularly), rebuild compromised systems, (7) Post-incident review — how did it happen, what controls failed, what changes are needed, (8) Regulatory compliance — notify affected individuals if PII was exposed (state breach notification laws vary). Assign roles BEFORE an incident — during a crisis is too late to figure out who does what.
 
 **Card 447**
 Q: A $75M contractor is migrating from a legacy accounting system to a modern ERP. What construction-specific data migration risks should the CFO prioritize?
@@ -1880,7 +1883,7 @@ A: (1) 3-2-1 rule — 3 copies of data, on 2 different media types, with 1 offsi
 
 **Card 449**
 Q: How long should a construction company retain various financial and project records?
-A: (1) Tax returns and supporting documents — 7 years minimum (IRS statute of limitations is generally 3 years, but 6 years if income understated by >25%; keep 7 for safety), (2) Certified payroll records — 3 years after project completion (Davis-Bacon requirement), (3) Project contracts and change orders — 10 years after project completion (statute of repose for construction defects varies by state, typically 6-12 years), (4) Insurance policies — permanently (completed operations claims can arise years later), (5) Corporate records (meeting minutes, articles) — permanently, (6) Employee records — 7 years after termination, (7) Accounts payable records and lien waivers — 10 years after project completion, (8) WIP schedules and job cost reports — 7 years (support tax positions and bonding applications), (9) Equipment records — life of asset plus 7 years. Store electronically with proper indexing. Physical records should be scanned before destruction.
+A: (1) Tax returns and supporting documents — 7 years minimum (IRS statute of limitations is generally 3 years, but 6 years if income understated by >25%; keep 7 for safety), (2) Certified payroll records — at least 3 years after the work is completed (Davis-Bacon requirement), (3) Project contracts and change orders — 10 years after project completion (statute of repose for construction defects varies by state, typically 6-12 years), (4) Insurance policies — permanently (completed operations claims can arise years later), (5) Corporate records (meeting minutes, articles) — permanently, (6) Employee records — 7 years after termination, (7) Accounts payable records and lien waivers — 10 years after project completion, (8) WIP schedules and job cost reports — 7 years (support tax positions and bonding applications), (9) Equipment records — life of asset plus 7 years. Store electronically with proper indexing. Physical records should be scanned before destruction.
 
 **Card 450**
 Q: A contractor wants to deploy mobile technology on job sites. What financial and operational considerations should the CFO evaluate?
@@ -1888,7 +1891,7 @@ A: (1) Time capture — mobile time entry eliminates manual timesheets, improvin
 
 **Card 451**
 Q: How should a construction CFO build a business case for a major technology investment?
-A: (1) Quantify current costs — how much time does the manual process consume? What errors occur? What's the cost of those errors?, (2) Hard ROI — labor savings (hours × burdened rate), error reduction (quantify rework, billing corrections), faster billing (reduced DSO × average daily revenue × cost of capital), (3) Soft ROI — better decision-making from real-time data, improved client satisfaction, competitive advantage in prequalification, (4) Total cost of ownership — license/subscription + implementation + training + ongoing support + hardware + productivity loss during transition, (5) Payback period — construction companies should target 18-24 month payback for major IT investments, (6) Risk of NOT investing — competitors are adopting; falling behind on technology means losing bids on projects that require digital collaboration, (7) Benchmark: CFMA data shows technology spending at 1.5-3% of revenue for construction companies. Present to ownership with a 3-year cash flow projection showing breakeven.
+A: (1) Quantify current costs — how much time does the manual process consume? What errors occur? What's the cost of those errors?, (2) Hard ROI — labor savings (hours × burdened rate), error reduction (quantify rework, billing corrections), faster billing (reduced DSO × average daily revenue × cost of capital), (3) Soft ROI — better decision-making from real-time data, improved client satisfaction, competitive advantage in prequalification, (4) Total cost of ownership — license/subscription + implementation + training + ongoing support + hardware + productivity loss during transition, (5) Payback period — construction companies should target 18-24 month payback for major IT investments, (6) Risk of NOT investing — competitors are adopting; falling behind on technology means losing bids on projects that require digital collaboration, (7) Benchmark against current published industry survey data, not a remembered percentage. Present to ownership with a 3-year cash flow projection showing breakeven.
 
 **Card 452**
 Q: How are AI and machine learning being applied in construction finance, and what should a CFO understand?
@@ -1900,11 +1903,11 @@ A: (1) Integration with ERP/accounting — does cost data flow automatically fro
 
 **Card 454**
 Q: What should a construction company budget for IT, and what benchmarks apply?
-A: CFMA benchmarks: (1) Total IT spending: 1.5-3.0% of revenue (lower end for heavy/highway, higher for specialty and GCs), (2) For a $50M contractor, that's $750K-$1.5M annually, (3) Breakdown: ~40% personnel (IT staff or outsourced managed services), ~25% software licenses/subscriptions, ~20% hardware and infrastructure, ~15% projects and upgrades, (4) Cybersecurity: should be 10-15% of IT budget (rising annually), (5) Staffing rule of thumb: 1 IT person per 75-100 employees, or outsource to a managed services provider at $100-$200/user/month, (6) Capital vs. operating: cloud subscriptions (OpEx) are replacing hardware purchases (CapEx), affecting budgeting and tax treatment, (7) Red flags: IT spend below 1% signals underinvestment that creates risk; above 4% may indicate inefficiency. Budget IT like equipment — it's infrastructure that enables revenue.
+A: Illustrative planning ranges (not published benchmarks; compare with current survey data): (1) Total IT spending: 1.5-3.0% of revenue, (2) For a $50M contractor, that's $750K-$1.5M annually, (3) Breakdown: ~40% personnel (IT staff or outsourced managed services), ~25% software licenses/subscriptions, ~20% hardware and infrastructure, ~15% projects and upgrades, (4) Cybersecurity: should be 10-15% of IT budget (rising annually), (5) Staffing rule of thumb: 1 IT person per 75-100 employees, or outsource to a managed services provider at $100-$200/user/month, (6) Capital vs. operating: cloud subscriptions (OpEx) are replacing hardware purchases (CapEx), affecting budgeting and tax treatment, (7) Red flags: IT spend below 1% signals underinvestment that creates risk; above 4% may indicate inefficiency. Budget IT like equipment — it's infrastructure that enables revenue.
 
 **Card 455**
 Q: Describe the ideal data flow architecture from estimating through project completion in a construction company.
-A: (1) Estimating software (e.g., HCSS, ProEst, Sage Estimating) creates the cost estimate by cost code → (2) Won bid transfers to ERP as the original budget (job cost structure mirrors estimate), (3) Subcontracts and POs are entered against budget line items → committed costs visible, (4) Field captures labor (timekeeping), materials (receiving), and equipment (dispatch) daily → posted to job cost, (5) PM enters percent complete and cost-to-complete adjustments monthly → WIP schedule generates, (6) Billing module generates pay applications from schedule of values and % complete, (7) Revenue recognition engine applies percentage-of-completion method using EAC from WIP, (8) Executive dashboards pull from all systems for real-time profitability. Key principle: data enters ONCE and flows through — no re-keying. Every manual handoff is an error opportunity. Integration failures between estimating and accounting are the #1 cause of profit fade surprise.
+A: (1) Estimating software (e.g., HCSS, ProEst, Sage Estimating) creates the cost estimate by cost code → (2) Won bid transfers to ERP as the original budget (job cost structure mirrors estimate), (3) Subcontracts and POs are entered against budget line items → committed costs visible, (4) Field captures labor (timekeeping), materials (receiving), and equipment (dispatch) daily → posted to job cost, (5) PM enters percent complete and cost-to-complete adjustments monthly → WIP schedule generates, (6) Billing module generates pay applications from schedule of values and % complete, (7) Revenue recognition engine applies percentage-of-completion method using EAC from WIP, (8) Executive dashboards pull from all systems for real-time profitability. Key principle: data enters ONCE and flows through — no re-keying. Every manual handoff is an error opportunity. Poor handoff between estimating and accounting is a common source of profit fade surprises.
 
 **Card 456**
 Q: A contractor is moving financial systems to the cloud. What security considerations are specific to construction?
@@ -1912,7 +1915,7 @@ A: (1) Data residency — where is your data physically stored? Some government 
 
 **Card 457**
 Q: How can IoT (Internet of Things) technology on construction sites affect financial performance?
-A: (1) Equipment telematics — GPS and engine sensors track utilization, idle time, and maintenance needs; a 10% improvement in utilization on a $5M fleet saves $500K/year in avoided rental costs, (2) Environmental monitoring — concrete cure temperature sensors reduce rework from failed pours ($10K-$50K per incident), (3) Safety wearables — detect falls, heat stress, and proximity to equipment; reducing one serious injury saves $50K-$200K in direct costs plus EMR impact, (4) Material tracking — RFID tags on high-value materials reduce theft (construction material theft costs the industry $1B+ annually), (5) Fuel monitoring — sensors detect theft and optimize consumption, typically saving 5-10% of fuel costs, (6) Challenges: (a) connectivity on remote sites, (b) data overload without analytics to interpret it, (c) device management across many sites, (d) initial investment $500-$5K per monitored asset. The CFO's role: require ROI analysis before deployment and ensure data feeds into job cost reporting.
+A: (1) Equipment telematics — GPS and engine sensors track utilization, idle time, and maintenance needs; better utilization can avoid rentals or allow idle units to be sold; e.g., avoiding one $15K/month rental for 6 months saves $90K, (2) Environmental monitoring — concrete cure temperature sensors reduce rework from failed pours ($10K-$50K per incident), (3) Safety wearables — detect falls, heat stress, and proximity to equipment; reducing one serious injury saves $50K-$200K in direct costs plus EMR impact, (4) Material tracking — RFID tags on high-value materials reduce theft (theft is a recurring jobsite loss), (5) Fuel monitoring — sensors detect theft and optimize consumption, typically saving 5-10% of fuel costs, (6) Challenges: (a) connectivity on remote sites, (b) data overload without analytics to interpret it, (c) device management across many sites, (d) initial investment $500-$5K per monitored asset. The CFO's role: require ROI analysis before deployment and ensure data feeds into job cost reporting.
 
 **Card 458**
 Q: What is digital twin technology and what are its financial implications for construction?
@@ -1946,7 +1949,7 @@ A: (1) Revenue per employee, (2) Overhead rate (G&A / revenue), (3) Net profit m
 
 **Card 464**
 Q: What is Davis-Bacon Act and who must comply?
-A: Federal law requiring contractors on federally funded construction projects to pay workers the "prevailing wage" (wage + benefits) as determined by the DOL for each trade and geographic area. Applies to federal projects over $2,000. Compliance requires certified payroll reports.
+A: Federal law requiring contractors on federal construction contracts to pay workers the "prevailing wage" (wage + benefits) as determined by the DOL for each trade and geographic area. Applies to contracts over $2,000, and through the Related Acts to many federally *assisted* projects such as federal-aid highways. Compliance requires weekly certified payroll. In June 2026 a federal court vacated parts of DOL's 2023 rule (including automatic incorporation of omitted clauses); the rest stands ([AGC](https://www.agc.org/news/2026/06/24/biden-era-effort-expand-davis-bacon-rules-beyond-construction-vacated-federal-court-after-agc-and)).
 
 **Card 465**
 Q: What is succession planning for a construction company?
@@ -1954,7 +1957,7 @@ A: Planning for leadership transition when owners retire. Options: (1) sell to e
 
 **Card 466**
 Q: What is an ESOP (Employee Stock Ownership Plan)?
-A: A qualified retirement plan that owns company stock, giving employees ownership. Benefits for construction: (1) tax-deductible contributions, (2) owner can defer capital gains (Section 1042), (3) motivates employees, (4) gradual transition of ownership. Challenges: valuation costs, administrative complexity, ERISA requirements.
+A: A qualified retirement plan that owns company stock, giving employees ownership. Benefits for construction: (1) tax-deductible contributions, (2) owner of a C-Corp can defer capital gains (Section 1042), (3) motivates employees, (4) gradual transition of ownership. Challenges: valuation costs, administrative complexity, ERISA requirements.
 
 **Card 467**
 Q: What is a line of credit and how do construction companies use it?
@@ -1974,7 +1977,7 @@ A: (1) Asset-based (value = FMV of assets − liabilities), (2) Income approach 
 
 **Card 471**
 Q: What is "prevailing wage" and what does it include?
-A: The wage rate + fringe benefits that the DOL determines are paid to the majority of workers in each trade in each geographic area. Includes: base hourly rate + benefits (health insurance, retirement, vacation, training). Contractors on federal projects must pay at least the prevailing wage and submit certified payroll.
+A: The wage rate + fringe benefits that the DOL determines prevail for each trade in each area. Under DOL's 2023 rule: the rate paid to a majority; if none, the rate paid to at least 30%; if none, a weighted average. Includes: base hourly rate + benefits (health insurance, retirement, vacation, training). Contractors on covered projects must pay at least the prevailing wage and submit certified payroll.
 
 **Card 472**
 Q: What is the difference between "union" (organized labor) and "open shop" (merit shop)?
@@ -1985,7 +1988,7 @@ Q: What is a "key person" risk for a construction company?
 A: The risk that losing one or more critical individuals would significantly harm the business. Common key persons: owner, lead estimator, top superintendent, key customer relationships. Mitigation: succession planning, cross-training, non-compete agreements, key person life insurance, management development programs.
 
 **Card 474**
-Q: What is the CFMA Annual Financial Survey?
+Q: What is the CFMA Construction Financial Benchmarker (formerly the Annual Financial Survey)?
 A: CFMA's annual benchmarking study of construction financial data. Provides industry averages for: financial ratios, overhead rates, profit margins, and other KPIs by contractor type and size. Essential for benchmarking your company's performance against peers.
 
 **Card 475**
@@ -2006,7 +2009,7 @@ A: (1) Financial statements (3-5 years), (2) WIP schedule accuracy (audit estima
 
 **Card 479**
 Q: What is the "overhead rate" benchmark for different types of contractors?
-A: CFMA benchmarks (approximate): General contractors: 5-10% of revenue, Specialty contractors: 8-15%, Heavy/highway: 6-12%, Industrial: 8-15%. Higher overhead rate isn't necessarily bad — if it supports higher margin work. But overhead that climbs faster than revenue is a red flag.
+A: Illustrative ranges only (use CFMA's current Construction Financial Benchmarker for real comparisons): General contractors: 5-10% of revenue, Specialty contractors: 8-15%, Heavy/highway: 6-12%, Industrial: 8-15%. Higher overhead rate isn't necessarily bad — if it supports higher margin work. But overhead that climbs faster than revenue is a red flag.
 
 **Card 480**
 Q: What is "backlog fade"?
@@ -2032,7 +2035,7 @@ A: Additional purchase price payments tied to post-acquisition performance. Exam
 
 **Card 485**
 Q: How does revenue per employee differ across contractor types?
-A: Approximate benchmarks: Heavy/highway: $200K-$400K (equipment-intensive, fewer people). General contractors: $300K-$600K (depends on self-perform vs sub-out). Specialty contractors: $150K-$300K (labor-intensive). Higher isn't always better — a GC that subs everything may have high revenue per employee but lower margins.
+A: Approximate benchmarks: Heavy/highway: $250K-$500K (equipment-intensive, fewer people). General contractors: $200K-$400K if self-performing, $500K-$1M+ if subbing out most work. Specialty contractors: $150K-$300K (labor-intensive). Higher isn't always better — a GC that subs everything may have high revenue per employee but lower margins.
 
 **Card 486**
 Q: What is the "rule of thumb" valuation for a construction company?
@@ -2048,15 +2051,15 @@ A: Seller agrees not to compete with the buyer for a specified period (typically
 
 **Card 489**
 Q: A construction company owner wants to sell using an installment sale. How does this work and what are the tax advantages?
-A: An installment sale (IRC Section 453) spreads the gain recognition over the payment period rather than recognizing it all in the year of sale. Example: sell company for $10M with $2M down and $2M/year for 4 years. Each payment consists of three components: (1) return of basis (non-taxable), (2) capital gain (taxed at favorable rates, currently 20% + 3.8% NIIT), (3) interest income (ordinary rates). Tax advantages: (1) defers tax liability, (2) keeps seller in lower brackets each year, (3) reduces exposure to state income tax if seller relocates to a no-income-tax state after sale. Risks: buyer default (seller may need to repossess), buyer business failure, and the installment sale may not work for C corporations (double tax issue). Require personal guarantees and security interests in the business assets.
+A: An installment sale (IRC Section 453) spreads the gain recognition over the payment period rather than recognizing it all in the year of sale. Example: sell company for $10M with $2M down and $2M/year for 4 years. Each payment consists of three components: (1) return of basis (non-taxable), (2) capital gain (top federal rate 20%; the 3.8% NIIT may also apply, but often not to an owner active in an S-Corp or partnership), (3) interest income (ordinary rates). Tax advantages: (1) defers tax liability, (2) keeps seller in lower brackets each year, (3) reduces exposure to state income tax if seller relocates to a no-income-tax state after sale. Limits: depreciation recapture in an asset sale is taxed in the year of sale even if no cash is received, and an interest charge can apply when installment obligations outstanding at year-end exceed $5M (Section 453A; here $8M would be). Risks: buyer default (seller may need to repossess), buyer business failure, and the installment sale may not work for C corporations (double tax issue). Require personal guarantees and security interests in the business assets.
 
 **Card 490**
 Q: What is a Section 1042 ESOP rollover and why is it attractive for construction company owners?
-A: Under IRC Section 1042, if the owner sells at least 30% of the company's stock to an ESOP (Employee Stock Ownership Plan), the owner can defer ALL capital gains tax by reinvesting proceeds into Qualified Replacement Property (QRP — stocks/bonds of U.S. operating companies) within 12 months. Requirements: (1) must be a C corporation (S corps don't qualify), (2) ESOP must hold the stock for at least 3 years, (3) seller must have held the stock for at least 3 years. Benefits for construction: (1) complete capital gains tax deferral (potentially permanent if held until death — stepped-up basis), (2) ESOP creates employee ownership culture (improves retention in tight labor market), (3) company gets tax deductions for ESOP contributions, (4) S corporation ESOPs pay no federal income tax on ESOP-owned portion. Drawback: the owner gives up control and the company takes on debt to fund the ESOP purchase.
+A: Under IRC Section 1042, if the owner sells stock to an ESOP (Employee Stock Ownership Plan) that owns at least 30% of the company after the sale, the owner can defer ALL capital gains tax by reinvesting proceeds into Qualified Replacement Property (QRP — stocks/bonds of U.S. operating companies) within the period from 3 months before to 12 months after the sale. Requirements: (1) must be a C corporation (for sales after December 31, 2027, S-Corp stock also qualifies, but only up to 10% of the amount realized, under [SECURE 2.0 § 114](https://www.foley.com/en/insights/publications/2023/11/secure-2-important-esop-updates)), (2) ESOP must hold the stock for at least 3 years, (3) seller must have held the stock for at least 3 years. Benefits for construction: (1) complete capital gains tax deferral (potentially permanent if held until death — stepped-up basis), (2) ESOP creates employee ownership culture (improves retention in tight labor market), (3) company gets tax deductions for ESOP contributions, (4) S corporation ESOPs pay no federal income tax on ESOP-owned portion. Drawback: the owner gives up some or all ownership and the company takes on debt to fund the ESOP purchase.
 
 **Card 491**
 Q: A buyer is acquiring a construction company. From the SELLER's perspective, why is a stock sale generally preferred over an asset sale?
-A: Stock sale advantages for seller: (1) Capital gains treatment — entire gain is taxed at favorable capital gains rates (20% + 3.8% NIIT), (2) Single level of tax — no double taxation issue (in an asset sale of a C corp, the corporation pays tax on asset gain, then shareholders pay tax on liquidating distribution), (3) Clean exit — seller transfers stock and walks away; buyer assumes ALL liabilities (known and unknown), (4) Simplicity — fewer documents than asset sale (no individual asset transfers, no sales tax on tangible assets). Buyer pushback: buyers prefer asset sales for the step-up in basis (higher depreciation/amortization deductions). The tax difference can be 10-20% of the purchase price. Negotiation strategy: seller may accept a lower price in a stock sale that nets the same after-tax proceeds, or buyer may pay a premium in a stock sale to compensate the seller for the buyer's lost tax benefit.
+A: Stock sale advantages for seller: (1) Capital gains treatment — gain is generally taxed at long-term capital gains rates (top rate 20%, plus 3.8% NIIT where it applies), (2) Single level of tax — no double taxation issue (in an asset sale of a C corp, the corporation pays tax on asset gain, then shareholders pay tax on liquidating distribution), (3) Clean exit — seller transfers stock and walks away; buyer assumes ALL liabilities (known and unknown), (4) Simplicity — fewer documents than asset sale (no individual asset transfers, no sales tax on tangible assets). Buyer pushback: buyers prefer asset sales for the step-up in basis (higher depreciation/amortization deductions). The tax difference can be 10-20% of the purchase price. Negotiation strategy: seller may accept a lower price in a stock sale that nets the same after-tax proceeds, or buyer may pay a premium in an *asset* sale to compensate the seller for the extra tax, because the buyer gains the step-up.
 
 **Card 492**
 Q: What is an earnout structure in a construction company acquisition, and how should the seller evaluate it?
@@ -2064,11 +2067,11 @@ A: An earnout ties a portion of the purchase price to future performance metrics
 
 **Card 493**
 Q: How is the value of a non-compete agreement determined in a construction company sale, and what are the tax implications?
-A: Valuation methods: (1) Income approach — estimate the revenue/profit the seller could capture if they competed, discounted to present value, (2) Market data — what percentage of the total purchase price is typically allocated to non-competes in construction deals (usually 5-15%), (3) Factor analysis — seller's age, health, personal relationships, geographic scope, duration of restriction. Tax implications: (1) Payments for non-competes are ORDINARY INCOME to the seller (taxed at rates up to 37% + 3.8% NIIT), NOT capital gains, (2) For the buyer, non-compete payments are amortizable over 15 years under Section 197, (3) IRS closely scrutinizes the allocation — if the non-compete is artificially low, IRS may reallocate from goodwill (capital gain to seller) to non-compete (ordinary income). The seller wants to MINIMIZE the non-compete allocation; the buyer wants to MAXIMIZE it (faster amortization). This is a major negotiation point in every deal.
+A: Valuation methods: (1) Income approach — estimate the revenue/profit the seller could capture if they competed, discounted to present value, (2) Market data — what percentage of the total purchase price is typically allocated to non-competes in construction deals (usually 5-15%), (3) Factor analysis — seller's age, health, personal relationships, geographic scope, duration of restriction. Tax implications: (1) Payments for non-competes are ORDINARY INCOME to the seller (taxed at rates up to 37%), NOT capital gains, (2) For the buyer, non-compete payments are amortizable over 15 years under Section 197, (3) IRS closely scrutinizes the allocation — if the non-compete is artificially low, IRS may reallocate from goodwill (capital gain to seller) to non-compete (ordinary income). The seller wants to MINIMIZE the non-compete allocation. The buyer is often neutral on tax, because goodwill bought in the same deal is also amortized over 15 years, but cares about enforceability. Both parties should report the same allocation.
 
 **Card 494**
 Q: What steps should a construction company owner take 3-5 years before a planned sale to maximize value?
-A: (1) Clean up the financials — get audited financial statements (sureties and buyers both require them), eliminate personal expenses run through the company, normalize owner compensation to market rate, (2) Reduce customer concentration — if one client is >25% of revenue, diversify; buyers discount concentrated revenue, (3) Build management depth — if the company can't function without the owner, it's worth less; hire and develop a #2 and strong PMs, (4) Resolve all litigation — pending lawsuits create uncertainty and reduce value, (5) Lock in backlog — secure multi-year contracts or master service agreements to show revenue visibility, (6) Optimize working capital — reduce DSO, manage WIP to show consistent under-billings, (7) Upgrade technology — modern systems signal a well-run company, (8) Document processes — operations manuals, estimating databases, and safety programs have transferable value, (9) Address deferred maintenance on equipment, (10) Consult M&A advisor and tax counsel early to structure optimally.
+A: (1) Clean up the financials — get audited financial statements (sureties and buyers both require them), eliminate personal expenses run through the company, normalize owner compensation to market rate, (2) Reduce customer concentration — if one client is >25% of revenue, diversify; buyers discount concentrated revenue, (3) Build management depth — if the company can't function without the owner, it's worth less; hire and develop a #2 and strong PMs, (4) Resolve all litigation — pending lawsuits create uncertainty and reduce value, (5) Lock in backlog — secure multi-year contracts or master service agreements to show revenue visibility, (6) Optimize working capital — reduce DSO, bill promptly so under-billings stay small and supported, (7) Upgrade technology — modern systems signal a well-run company, (8) Document processes — operations manuals, estimating databases, and safety programs have transferable value, (9) Address deferred maintenance on equipment, (10) Consult M&A advisor and tax counsel early to structure optimally.
 
 **Card 495**
 Q: Walk through the concept of a DCF (Discounted Cash Flow) valuation for a construction company. What makes construction DCF challenging?
@@ -2080,7 +2083,7 @@ A: Market comparables ("comps") use transaction data from similar company sales.
 
 **Card 497**
 Q: What is a "backlog premium" in construction company valuation and when is it justified?
-A: A backlog premium adds value above the baseline multiple for a company with a strong, profitable backlog. Justified when: (1) backlog represents contracted work with signed agreements (not just proposals), (2) historical profit fade is minimal (backlog margins actually materialize), (3) backlog is diversified across clients and project types, (4) remaining duration provides 12-24+ months of revenue visibility. Quantification: take the expected gross profit from backlog, discount at a risk-adjusted rate (25-35% for construction), and add to the baseline value. Example: $40M backlog with 8% average margin = $3.2M expected gross profit; discounted at 30% = ~$2.5M backlog premium. Warning signs that REDUCE backlog value: concentrated in one client, disputed change orders embedded in projections, projects with significant over-billings (future cash flow already collected), and aging backlog (old projects that aren't progressing).
+A: A backlog premium adds value above the baseline multiple for a company with a strong, profitable backlog. Justified when: (1) backlog represents contracted work with signed agreements (not just proposals), (2) historical profit fade is minimal (backlog margins actually materialize), (3) backlog is diversified across clients and project types, (4) remaining duration provides 12-24+ months of revenue visibility. Quantification: take the expected gross profit from backlog, discount at a risk-adjusted rate (25-35% for construction), and add to the baseline value. Example: $40M backlog with 8% average margin = $3.2M expected gross profit; discounted at 30% = ~$2.5M backlog premium. Don't count the same earnings twice if the baseline multiple already assumes a normal backlog. Warning signs that REDUCE backlog value: concentrated in one client, disputed change orders embedded in projections, projects with significant over-billings (future cash flow already collected), and aging backlog (old projects that aren't progressing).
 
 **Card 498**
 Q: What is a "key person discount" in construction valuation and how is it quantified?
@@ -2112,15 +2115,15 @@ A: What to understand: (1) Personal guarantees make ALL personal assets (home, s
 
 **Card 505**
 Q: What is borrowing base optimization, and how can a contractor improve their borrowing availability?
-A: Borrowing availability = eligible receivables × advance rate, minus outstanding draws. Optimization strategies: (1) Invoice promptly — bill on the earliest date permitted by the contract; every day of delay reduces the borrowing base, (2) Collect aggressively — move receivables from 60-90 days (often excluded) back to current (eligible), (3) Resolve disputed invoices — banks exclude disputed amounts from the borrowing base, (4) Negotiate advance rates — demonstrate low bad debt history to justify 85% vs. 75% advance rate, (5) Include retention — if your retention collection rate is >95%, argue for partial inclusion (50-60% advance rate on retention), (6) Reduce over-billings — some banks reduce eligible receivables by the amount of over-billings, (7) Submit borrowing base certificates on time — late submissions can freeze draws, (8) Maintain clean AR aging — don't let old, uncollectible receivables linger; write them off and clean the aging report. Impact: improving DSO by 10 days on $50M revenue frees approximately $1.4M in borrowing capacity.
+A: Borrowing availability = eligible receivables × advance rate, minus outstanding draws. Optimization strategies: (1) Invoice promptly — bill on the earliest date permitted by the contract; every day of delay reduces the borrowing base, (2) Collect aggressively — move receivables from 60-90 days (often excluded) back to current (eligible), (3) Resolve disputed invoices — banks exclude disputed amounts from the borrowing base, (4) Negotiate advance rates — demonstrate low bad debt history to justify 85% vs. 75% advance rate, (5) Include retention — if your retention collection rate is >95%, argue for partial inclusion (50-60% advance rate on retention), (6) Reduce over-billings — some banks reduce eligible receivables by the amount of over-billings, (7) Submit borrowing base certificates on time — late submissions can freeze draws, (8) Maintain clean AR aging — don't let old, uncollectible receivables linger; write them off and clean the aging report. Impact: improving DSO by 10 days on $50M revenue frees approximately $1.4M in cash, which reduces how much you need to borrow.
 
 **Card 506**
 Q: How should a contractor manage banking relationships during a construction industry downturn?
-A: (1) Communicate early and often — the worst thing to do is go silent when financials deteriorate; bankers hate surprises, (2) Present a realistic plan — show the bank you understand the problem and have a plan: overhead reductions, backlog protection, cash preservation, (3) Request covenant modifications proactively — ask for temporary relief BEFORE you violate covenants; waiting until after violation puts you in technical default, (4) Provide enhanced reporting — monthly financials, weekly cash flow forecasts, and updated WIP schedules demonstrate you're managing actively, (5) Preserve the line — don't draw the line to zero during a downturn; banks can reduce or revoke lines, and having cash reserves prevents that conversation, (6) Diversify banking — having relationships with 2-3 banks provides options; being dependent on one bank during a downturn is vulnerable, (7) Engage your CPA — having your external accountant attend bank meetings adds credibility, (8) Know your alternatives — SBA loans, bonding company credit facilities, and private lenders are backup options. Banks don't want to call loans — they want a path to repayment.
+A: (1) Communicate early and often — the worst thing to do is go silent when financials deteriorate; bankers hate surprises, (2) Present a realistic plan — show the bank you understand the problem and have a plan: overhead reductions, backlog protection, cash preservation, (3) Request covenant modifications proactively — ask for temporary relief BEFORE you violate covenants; waiting until after violation puts you in technical default, (4) Provide enhanced reporting — monthly financials, weekly cash flow forecasts, and updated WIP schedules demonstrate you're managing actively, (5) Preserve the line — don't use up all your availability early in a downturn; banks can reduce or revoke lines, and having cash reserves prevents that conversation, (6) Diversify banking — having relationships with 2-3 banks provides options; being dependent on one bank during a downturn is vulnerable, (7) Engage your CPA — having your external accountant attend bank meetings adds credibility, (8) Know your alternatives — SBA loans, bonding company credit facilities, and private lenders are backup options. Banks don't want to call loans — they want a path to repayment.
 
 **Card 507**
 Q: What CFMA financial benchmarks should a construction CFO monitor annually, and how are they used?
-A: CFMA publishes the Annual Financial Survey with benchmarks by contractor type and size. Key metrics: (1) Profitability — gross profit margin (GCs: 8-15%, specialty: 15-30%), net profit margin (GCs: 2-5%, specialty: 3-8%), (2) Liquidity — current ratio (1.2-1.5×), quick ratio (1.0-1.3×), (3) Leverage — debt-to-equity (0.5-2.0×), (4) Efficiency — revenue per employee (varies by type), DSO (45-75 days), (5) Working capital — working capital to revenue (5-10%), (6) Overhead rate — G&A as % of revenue (5-15% depending on type). How to use: (1) compare your company to peers (same size, type, geography), (2) identify outliers — if your overhead rate is 18% and peers are at 10%, investigate why, (3) present to surety and bank — showing performance vs. benchmarks demonstrates financial sophistication, (4) set internal targets — "we will achieve top-quartile performance in DSO within 2 years." Subscribe to the full survey and review it annually at the management team meeting.
+A: CFMA publishes the Construction Financial Benchmarker with results by contractor type and size. Key metrics (ranges here are illustrative, not CFMA's figures): (1) Profitability — gross profit margin (GCs: 8-15%, specialty: 15-30%), net profit margin (GCs: 2-5%, specialty: 3-8%), (2) Liquidity — current ratio (1.2-1.5×), quick ratio (1.0-1.3×), (3) Leverage — debt-to-equity (0.5-2.0×), (4) Efficiency — revenue per employee (varies by type), DSO (45-75 days), (5) Working capital — working capital to revenue (5-10%), (6) Overhead rate — G&A as % of revenue (5-15% depending on type). How to use: (1) compare your company to peers (same size, type, geography), (2) identify outliers — if your overhead rate is 18% and peers are at 10%, investigate why, (3) present to surety and bank — showing performance vs. benchmarks demonstrates financial sophistication, (4) set internal targets — "we will achieve top-quartile performance in DSO within 2 years." Get the full survey and review it annually at the management team meeting.
 
 **Card 508**
 Q: A contractor's overhead rate has crept from 8% to 14% over three years while revenue has been flat. How should the CFO diagnose and address this?
@@ -2128,7 +2131,7 @@ A: Diagnosis: (1) Break overhead into components — office salaries, rent/occup
 
 **Card 509**
 Q: What is a reasonable revenue per employee target for different types of construction companies, and why does it matter?
-A: Benchmarks: (1) General contractors (sub-out model): $500K-$1M+ per employee — higher because GC manages subs rather than employing field labor, (2) General contractors (self-perform): $200K-$400K per employee, (3) Specialty contractors: $150K-$300K per employee (labor-intensive), (4) Heavy/highway: $250K-$500K per employee (equipment-intensive). Why it matters: (1) Revenue per employee is a productivity proxy — declining ratio means you're adding people faster than revenue, (2) Directly affects overhead absorption — more revenue per person means lower overhead rate, (3) Bonding companies track this metric as part of underwriting, (4) Helps evaluate acquisition targets — a target with $100K/employee may have a bloated workforce. Action: calculate quarterly, trend over 3 years, and benchmark against CFMA data. If declining, investigate: are you hoarding labor in a tight market? Adding overhead staff prematurely? Bidding lower-productivity work?
+A: Illustrative ranges: (1) General contractors (sub-out model): $500K-$1M+ per employee — higher because GC manages subs rather than employing field labor, (2) General contractors (self-perform): $200K-$400K per employee, (3) Specialty contractors: $150K-$300K per employee (labor-intensive), (4) Heavy/highway: $250K-$500K per employee (equipment-intensive). Why it matters: (1) Revenue per employee is a productivity proxy — declining ratio means you're adding people faster than revenue, (2) Directly affects overhead absorption — more revenue per person means lower overhead rate, (3) Bonding companies track this metric as part of underwriting, (4) Helps evaluate acquisition targets — a target with $100K/employee may have a bloated workforce. Action: calculate quarterly, trend over 3 years, and benchmark against CFMA data. If declining, investigate: are you hoarding labor in a tight market? Adding overhead staff prematurely? Bidding lower-productivity work?
 
 **Card 510**
 Q: What metrics indicate a healthy vs. unhealthy backlog for a construction company?
@@ -2136,11 +2139,11 @@ A: Healthy backlog indicators: (1) Backlog-to-revenue ratio of 1.0-2.0× (12-24 
 
 **Card 511**
 Q: What are WIP "health indicators" that a construction CFO should track beyond the standard over/under billing analysis?
-A: (1) Cost-to-complete reasonability — compare remaining cost estimates to original budget remaining; are PMs updating estimates or just using original numbers?, (2) Profit fade trend — track the change in estimated final margin from month to month; consistent fading signals PM optimism bias, (3) Billing-to-cost ratio — should approximate the project's gross margin; if billing is significantly ahead of cost, investigate whether work is truly progressing, (4) Aging of under-billings — under-billings >90 days old may indicate billing disputes or unapproved work, (5) Change order pipeline — what percentage of the estimated final revenue is from unapproved COs? Above 5% is risky, (6) Labor productivity — actual labor hours vs. estimated; declining productivity means cost-to-complete is understated, (7) Subcontractor exposure — committed sub costs vs. sub billings received; a sub that's 90% complete on their scope but only 70% billed may surprise you, (8) Concentration — any single project representing >30% of total WIP creates outsized risk. Build a monthly WIP dashboard with red/yellow/green flags for each indicator.
+A: (1) Cost-to-complete reasonability — compare remaining cost estimates to original budget remaining; are PMs updating estimates or just using original numbers?, (2) Profit fade trend — track the change in estimated final margin from month to month; consistent fading signals PM optimism bias, (3) Billing-to-cost ratio — billings to date ÷ costs to date should be near contract price ÷ total estimated cost (e.g., $10M ÷ $8M = 1.25); if billing is significantly ahead of cost, investigate whether work is truly progressing, (4) Aging of under-billings — under-billings >90 days old may indicate billing disputes or unapproved work, (5) Change order pipeline — what percentage of the estimated final revenue is from unapproved COs? Above 5% is risky, (6) Labor productivity — actual labor hours vs. estimated; declining productivity means cost-to-complete is understated, (7) Subcontractor exposure — committed sub costs vs. sub billings received; a sub that's 90% complete on their scope but only 70% billed may surprise you, (8) Concentration — any single project representing >30% of total WIP creates outsized risk. Build a monthly WIP dashboard with red/yellow/green flags for each indicator.
 
 **Card 512**
 Q: What is the cash conversion cycle for a construction company, and how should the CFO optimize it?
-A: Cash conversion cycle = Days Sales Outstanding (DSO) + Days in Under-Billings − Days Payable Outstanding (DPO). It measures how many days of working capital are tied up in operations. Construction typical: DSO (45-75 days) + Under-billing days (15-30) − DPO (30-45 days) = 30-60 day cash conversion cycle. Optimization strategies: (1) Reduce DSO — invoice on the earliest contractual date, follow up on collections weekly not monthly, offer small discounts for early payment on private work, (2) Minimize under-billings — front-load schedule of values where possible (legitimately), ensure change orders are billed promptly, (3) Manage DPO strategically — pay subs within terms to maintain relationships, but don't pay early unless capturing a discount; use payment terms as a working capital tool, (4) Retention timing — pursue early release of retention at substantial completion, (5) Monitor weekly — cash conversion cycle can swing 20-30 days in a single month based on project timing. A 10-day improvement on $50M revenue frees ~$1.4M in working capital.
+A: Cash conversion cycle = Days Sales Outstanding (DSO) + Days in Under-Billings − Days Payable Outstanding (DPO). It measures how many days of working capital are tied up in operations. Construction typical: DSO (45-75 days) + Under-billing days (15-30) − DPO (30-45 days) = 30-60 day cash conversion cycle. Optimization strategies: (1) Reduce DSO — invoice on the earliest contractual date, follow up on collections weekly not monthly, offer small discounts for early payment on private work, (2) Minimize under-billings — use an accurate schedule of values that bills mobilization and early work promptly (overstated values can be a false claim on public work), ensure change orders are billed promptly, (3) Manage DPO strategically — pay subs within terms to maintain relationships, but don't pay early unless capturing a discount; use payment terms as a working capital tool, (4) Retention timing — pursue early release of retention at substantial completion, (5) Monitor weekly — cash conversion cycle can swing 20-30 days in a single month based on project timing. A 10-day improvement on $50M revenue frees ~$1.4M in working capital.
 
 **Card 513**
 Q: A specialty contractor is struggling to recruit skilled craft labor. What financial strategies can the CFO implement to support recruitment?
@@ -2148,7 +2151,7 @@ A: (1) Compensation analysis — benchmark wages against union rates and local c
 
 **Card 514**
 Q: How should a construction company structure an apprenticeship program, and what are the financial implications?
-A: Structure: (1) Register with the DOL or state apprenticeship agency (provides credibility and may unlock funding), (2) Define progressive wage scale — typically start at 50-60% of journeyman rate, increasing annually to 90-100% by completion, (3) Assign mentors — 1 mentor per 2-3 apprentices (mentor gets a small pay premium), (4) Combine classroom and on-the-job training — 144+ hours of classroom per year with 2,000+ hours of OJT, (5) Duration: 3-5 years depending on the trade. Financial implications: (1) Cost per apprentice: $5K-$15K/year in training costs above wages, (2) Apprentice wages are 30-50% lower than journeyman wages — significant labor cost advantage on projects, (3) Tax credits: many states offer $1K-$2.5K/year per apprentice in tax credits, (4) Retention: apprentices who complete your program are 2-3× more likely to stay vs. outside hires, (5) Prevailing wage compliance: apprentices can be paid apprentice rates on Davis-Bacon projects if the program is registered, (6) ROI: typically positive by year 2-3 of the program as apprentices become productive while costing less than hiring experienced workers.
+A: Structure: (1) Register with the DOL or state apprenticeship agency (provides credibility and may unlock funding), (2) Define progressive wage scale — typically start at 50-60% of journeyman rate, increasing annually to 90-100% by completion, (3) Assign mentors — 1 mentor per 2-3 apprentices (mentor gets a small pay premium), (4) Combine classroom and on-the-job training — 144+ hours of classroom per year with 2,000+ hours of OJT, (5) Duration: 3-5 years depending on the trade. Financial implications: (1) Cost per apprentice: $5K-$15K/year in training costs above wages, (2) Apprentice wages are 30-50% lower than journeyman wages — significant labor cost advantage on projects, (3) Tax credits: many states offer $1K-$2.5K/year per apprentice in tax credits, (4) Retention: apprentices who complete your program are 2-3× more likely to stay vs. outside hires, (5) Prevailing wage compliance: apprentices can be paid apprentice rates on Davis-Bacon projects if the program is registered and the allowed apprentice ratio is met, (6) ROI: typically positive by year 2-3 of the program as apprentices become productive while costing less than hiring experienced workers.
 
 **Card 515**
 Q: A $100M contractor has 20% annual turnover in project management staff. What is the financial impact, and what retention strategies should the CFO support?
@@ -2160,11 +2163,11 @@ A: (1) Total labor cost analysis — current wage + benefits + pension/annuity c
 
 **Card 517**
 Q: A construction company hires workers with H-2B visas for seasonal projects. What compliance and financial considerations apply?
-A: Compliance: (1) H-2B is for temporary NON-agricultural workers — must demonstrate temporary need (seasonal, peak load, intermittent, or one-time), (2) Must file with DOL for labor certification — prove no qualified U.S. workers are available, (3) Annual cap of 66,000 visas nationwide — oversubscribed, so timing is critical, (4) Must pay the higher of prevailing wage or actual wage (no cost savings on wages), (5) Workers can only work for the petitioning employer during the visa period, (6) Must provide transportation and housing if not available locally. Financial considerations: (1) Legal/filing costs: $5K-$15K per filing for a group of workers, (2) Transportation: international travel + local transport can run $2K-$5K per worker, (3) Housing: if required, $500-$1,500/month per worker, (4) Total cost per H-2B worker may be 15-25% MORE than domestic hire when all costs are included, (5) BUT — the real value is workforce reliability: having guaranteed workers for seasonal peaks vs. scrambling in a tight labor market, (6) Compliance risk: ICE audits can result in fines of $2K-$25K per violation. Maintain meticulous records.
+A: Compliance: (1) H-2B is for temporary NON-agricultural workers — must demonstrate temporary need (seasonal, peak load, intermittent, or one-time), (2) Must file with DOL for labor certification — prove no qualified U.S. workers are available, (3) Annual cap of 66,000 visas nationwide, sometimes supplemented by rule — oversubscribed, so timing is critical, (4) Must offer and pay at least the highest of the prevailing wage or the federal, state, or local minimum wage (no cost savings on wages), (5) Workers can only work for the petitioning employer during the visa period, (6) Must generally cover inbound travel once 50% of the job order is worked, and the trip home for workers who finish or are dismissed early ([DOL Fact Sheet 78F](https://www.dol.gov/whd/regs/compliance/whdfs78f.htm)). Employer-provided housing is generally not required for H-2B (that is an H-2A rule), but is often offered. Financial considerations: (1) Legal/filing costs: $5K-$15K per filing for a group of workers, (2) Transportation: international travel + local transport can run $2K-$5K per worker, (3) Housing: if offered, $500-$1,500/month per worker, (4) Total cost per H-2B worker may be 15-25% MORE than domestic hire when all costs are included, (5) BUT — the real value is workforce reliability: having workers for seasonal peaks when visas are approved vs. scrambling in a tight labor market, (6) Compliance risk: violations can bring back pay, civil penalties, and debarment. Maintain meticulous records.
 
 **Card 518**
 Q: How should a construction CFO calculate the ROI of the company's safety program?
-A: Direct cost savings: (1) Workers' comp premiums — improving EMR from 1.2 to 0.8 on a $50M payroll could save $200K-$500K annually in premiums, (2) Reduced claims costs — average cost of a lost-time injury: $40K-$60K (medical + indemnity), (3) OSHA penalty avoidance — serious violations: $16,131 each; willful: $161,323 each (2024 amounts, adjusted annually). Indirect cost savings (typically 3-5× direct costs): (1) Productivity — safe crews are productive crews (fewer disruptions), (2) Rework elimination — injuries often damage work in progress, (3) Equipment damage reduction, (4) Reduced project delays. Revenue impact: (1) EMR < 1.0 required for prequalification on most large projects — poor safety literally locks you out of work, (2) Clients increasingly require detailed safety metrics as bid criteria, (3) Lower insurance costs improve bid competitiveness. Calculation: Total program cost (safety staff + training + equipment + incentives) vs. (premium savings + avoided claim costs + revenue enabled by qualifying for work). Most mature safety programs show 3-6× ROI. Present to ownership as an investment, not an expense.
+A: Direct cost savings: (1) Workers' comp premiums — improving EMR from 1.2 to 0.8 on a $50M payroll could save $200K-$500K annually in premiums, (2) Reduced claims costs — average cost of a lost-time injury: $40K-$60K (medical + indemnity), (3) OSHA penalty avoidance — maximum $16,550 per serious violation and $165,514 per willful or repeated violation (2025 amounts, [unchanged for 2026](https://www.osha.gov/memos/2026-05-21/2026-annual-adjustments-osha-civil-penalties)). Indirect cost savings (typically 3-5× direct costs): (1) Productivity — safe crews are productive crews (fewer disruptions), (2) Rework elimination — injuries often damage work in progress, (3) Equipment damage reduction, (4) Reduced project delays. Revenue impact: (1) many owners require an EMR at or below 1.0 to prequalify — poor safety can lock you out of work, (2) Clients increasingly require detailed safety metrics as bid criteria, (3) Lower insurance costs improve bid competitiveness. Calculation: Total program cost (safety staff + training + equipment + incentives) vs. (premium savings + avoided claim costs + revenue enabled by qualifying for work). Present to ownership as an investment, not an expense.
 
 **Card 519**
 Q: A $50M regional contractor wants to expand into an adjacent state. What financial framework should the CFO use to evaluate this decision?
@@ -2172,7 +2175,7 @@ A: (1) Market analysis — is there sufficient demand in the target market? What
 
 **Card 520**
 Q: A general contractor primarily does commercial office buildings and wants to add healthcare construction. What financial risks should the CFO evaluate?
-A: (1) Complexity premium — healthcare projects require specialized knowledge (infection control, medical gas, complex MEP); mistakes are 3-5× more expensive to fix, (2) Insurance — professional liability may be required; CGL limits are typically higher for healthcare; infection control failures can generate enormous claims, (3) Bonding — surety will scrutinize the LACK of healthcare experience; may require a joint venture with an experienced healthcare contractor for the first few projects, (4) Prequalification — healthcare owners require demonstrated experience; you may need to start as a subcontractor to a healthcare GC to build your resume, (5) Regulatory compliance — HIPAA (if working in occupied facilities), Joint Commission requirements, OSHPD (California), state health department approvals, (6) Cash flow — healthcare projects have longer durations (24-48 months) and slower payment cycles (institutional bureaucracy), (7) Estimating risk — without historical cost data in healthcare, your estimates are educated guesses; expect higher contingencies (5-10% vs. 2-3% for familiar work types), (8) Staffing — need to hire or develop PMs and superintendents with healthcare experience. Recommendation: partner via JV on first 2-3 projects to learn before going solo.
+A: (1) Complexity premium — healthcare projects require specialized knowledge (infection control, medical gas, complex MEP); mistakes are 3-5× more expensive to fix, (2) Insurance — professional liability may be required; CGL limits are typically higher for healthcare; infection control failures can generate enormous claims, (3) Bonding — surety will scrutinize the LACK of healthcare experience; may require a joint venture with an experienced healthcare contractor for the first few projects, (4) Prequalification — healthcare owners require demonstrated experience; you may need to start as a subcontractor to a healthcare GC to build your resume, (5) Regulatory compliance — HIPAA (if working in occupied facilities), Joint Commission requirements, HCAI (California, formerly OSHPD), state health department approvals, (6) Cash flow — healthcare projects have longer durations (24-48 months) and slower payment cycles (institutional bureaucracy), (7) Estimating risk — without historical cost data in healthcare, your estimates are educated guesses; expect higher contingencies (5-10% vs. 2-3% for familiar work types), (8) Staffing — need to hire or develop PMs and superintendents with healthcare experience. Recommendation: partner via JV on first 2-3 projects to learn before going solo.
 
 **Card 521**
 Q: A contractor is evaluating whether to enter a joint venture for a $200M infrastructure project. What should the CFO's evaluation framework include?
@@ -2180,7 +2183,7 @@ A: Financial evaluation: (1) Capital requirements — what equity contribution d
 
 **Card 522**
 Q: A contractor is growing rapidly — backlog has doubled in 2 years. How does bonding capacity become a growth constraint, and what strategies can address it?
-A: How bonding constrains growth: (1) Bonding capacity is tied to financial strength (equity, working capital, WIP profile) — these grow slower than backlog, (2) Surety sets single project and aggregate limits; if your $80M aggregate is committed and a $30M opportunity appears, you can't bid it, (3) Rapid growth concerns sureties — they worry the management team can't handle the increased volume. Strategies: (1) Retained earnings — the fastest way to grow equity is to be profitable and NOT distribute all earnings; every $1 retained creates ~$10 in additional bonding capacity, (2) Subordinated debt — loans from owners (documented and subordinated to bank) count as quasi-equity for surety purposes, (3) Treasury stock strategy — if the company holds its own stock, consider retiring it to increase net worth, (4) Clean WIP — minimize over-billings and demonstrate consistent profitability; the surety's confidence in management is as important as the balance sheet, (5) Co-surety — use two surety companies to share larger individual bond requirements, (6) Reinsurance — your surety can get reinsurance for larger individual bonds, (7) Joint ventures — partner with another contractor to share bonding requirements on large projects.
+A: How bonding constrains growth: (1) Bonding capacity is tied to financial strength (equity, working capital, WIP profile) — these grow slower than backlog, (2) Surety sets single project and aggregate limits; if your $80M aggregate is committed and a $30M opportunity appears, you can't bid it, (3) Rapid growth concerns sureties — they worry the management team can't handle the increased volume. Strategies: (1) Retained earnings — the fastest way to grow equity is to be profitable and NOT distribute all earnings; by rule of thumb, every $1 retained supports ~$10 of bonding capacity, (2) Subordinated debt — loans from owners (documented and subordinated to bank) count as quasi-equity for surety purposes, (3) Limit stock redemptions — buying back owners' shares reduces equity (retiring treasury stock already held does not raise net worth), (4) Clean WIP — keep under-billings small, over-billings backed by cash, and demonstrate consistent profitability; the surety's confidence in management is as important as the balance sheet, (5) Co-surety — use two surety companies to share larger individual bond requirements, (6) Reinsurance — your surety can get reinsurance for larger individual bonds, (7) Joint ventures — partner with another contractor to share bonding requirements on large projects.
 
 **Card 523**
 Q: A $30M specialty contractor has grown to $75M in three years. What management scaling challenges should the CFO anticipate?
@@ -2204,7 +2207,7 @@ A: (1) Weekly operations meeting (1 hour) — project status updates (focus on p
 
 **Card 528**
 Q: How should a construction CFO communicate financial results to field staff (superintendents and foremen) who don't have financial backgrounds?
-A: (1) Translate to their language — don't say "the project has a 2.3% cost overrun in CSI division 03"; say "we've spent $45K more on concrete than we planned — that's 30 extra yards at current prices", (2) Focus on what they control — labor productivity (hours/unit installed), material waste, equipment utilization; these are operational metrics that DRIVE financial results, (3) Job cost reports — simplified one-page format: original budget, costs to date, estimate to complete, and variance. Color-code: green = on/under budget, yellow = watch, red = over budget, (4) Visual dashboards — post project scorecards in the job trailer; construction people are visual, (5) Monthly cost meetings — 30 minutes per project, in the field, with the superintendent; review cost report together and discuss upcoming work, (6) Incentive connection — if PMs and supers have profit-sharing or bonus tied to job margins, they'll WANT to understand the numbers, (7) Celebrate wins — when a project beats budget, recognize the field team publicly and financially. The goal is a field superintendent who looks at a cost report and says "my concrete crew is running 15% over on labor hours — I need to figure out why."
+A: (1) Translate to their language — don't say "the project has a 2.3% cost overrun in CSI division 03"; say "we've spent $45K more on concrete than we planned — at about $180 a yard, that's 250 extra yards", (2) Focus on what they control — labor productivity (hours/unit installed), material waste, equipment utilization; these are operational metrics that DRIVE financial results, (3) Job cost reports — simplified one-page format: original budget, costs to date, estimate to complete, and variance. Color-code: green = on/under budget, yellow = watch, red = over budget, (4) Visual dashboards — post project scorecards in the job trailer; construction people are visual, (5) Monthly cost meetings — 30 minutes per project, in the field, with the superintendent; review cost report together and discuss upcoming work, (6) Incentive connection — if PMs and supers have profit-sharing or bonus tied to job margins, they'll WANT to understand the numbers, (7) Celebrate wins — when a project beats budget, recognize the field team publicly and financially. The goal is a field superintendent who looks at a cost report and says "my concrete crew is running 15% over on labor hours — I need to figure out why."
 
 **Card 529**
 Q: How should a construction company owner communicate an ownership transition plan to employees, clients, and bonding/banking partners?
@@ -2216,7 +2219,9 @@ A: Year 1: (1) Identify successor(s) — internal promotion, family member, or e
 
 ---
 
-*This completes 530 flash cards across all 7 CCIFP exam domains. Cards are organized by domain and difficulty tier (Foundational → Intermediate → Advanced). Import into Anki or Quizlet for spaced repetition study.*
+*This completes 530 flash cards across the repository's 7 study modules, which together map to the exam's 8 content areas. Cards are organized by domain and difficulty tier (Foundational → Intermediate → Advanced). Import into Anki or Quizlet for spaced repetition study.*
+
+*Last Updated: December 2026*
 
 **Card Count Summary:**
 | Domain | Cards | Range |

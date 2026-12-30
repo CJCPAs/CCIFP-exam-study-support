@@ -1,8 +1,14 @@
-# Domain 5: Internal Controls & Risk Management (~12% of Exam)
+# Domain 5: Internal Controls & Risk Management
 
-> **The construction industry loses an estimated 5-10% of revenue to fraud, waste, and abuse each year.** This domain tests your ability to design controls that prevent losses, manage risk, and protect the contractor's most critical asset: bonding capacity.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
 
-This domain sits at the intersection of accounting knowledge and operational reality. You need to understand not just *what* controls exist, but *why* they matter specifically for construction companies — where decentralized job sites, high-value materials, subcontractor relationships, and cash flow volatility create a uniquely challenging control environment.
+*Last Updated: December 2026*
+
+> **Exam weight:** "Domain 5" is this repo's module number. In the current [CCIFP exam content outline](https://ccifp.cfma.org/examcontent), this material maps mainly to **Risk Management (13%, about 26 of 200 questions)**. The contract-term sections also support **Legal (9%)**, and the control sections support **Accounting and Reporting (23%)**. The "Exam Alert" boxes below are this guide's study suggestions, not statements about actual exam questions.
+
+> **Organizations across all industries lose an estimated 5% of revenue to fraud each year, according to the ACFE's [2026 Report to the Nations](https://www.acfe.com/en-us/-/media/files/acfe/pdfs/rttn/2026/2026-report-to-the-nations.pdf).** This module tests your ability to design controls that prevent losses, manage risk, and protect the contractor's most critical asset: bonding capacity.
+
+This module sits at the intersection of accounting knowledge and operational reality. You need to understand not just *what* controls exist, but *why* they matter specifically for construction companies — where decentralized job sites, high-value materials, subcontractor relationships, and cash flow volatility create a uniquely challenging control environment.
 
 ---
 
@@ -23,7 +29,7 @@ This domain sits at the intersection of accounting knowledge and operational rea
 
 ## 1. COSO Framework Applied to Construction
 
-The **Committee of Sponsoring Organizations (COSO)** Internal Control — Integrated Framework is the gold standard for internal control design. The exam expects you to know all five components and — critically — how each one plays out in a construction environment where most of the workforce is in the field, not in the office.
+The **Committee of Sponsoring Organizations (COSO)** Internal Control — Integrated Framework is the most widely used framework for internal control design. Know all five components and — critically — how each one plays out in a construction environment where most of the workforce is in the field, not in the office.
 
 ### The Five Components
 
@@ -39,7 +45,7 @@ The control environment is the foundation. In construction, this means:
 
 **Why This Matters**: A contractor with a CEO who says "just get the job done, I don't care how" has a broken control environment — and every other control built on top of it will eventually fail.
 
-> **Exam Alert**: The exam loves to test whether you understand that control environment is the *foundation* — without it, the other four components are ineffective. Expect a scenario where strong procedures exist on paper but fail because management ignores them.
+> **Exam Alert**: Understand that the control environment is the *foundation* — without it, the other four components are ineffective. Expect a scenario where strong procedures exist on paper but fail because management ignores them.
 
 #### 1.2 Risk Assessment
 
@@ -73,7 +79,7 @@ These are the specific policies and procedures that mitigate identified risks. I
 | **IT controls** | Access controls in ERP systems, approval workflows |
 | **Documentation** | Daily logs, certified payroll, delivery tickets, inspection reports |
 
-> **Exam Alert**: Segregation of duties is the #1 tested control activity. Know that in small construction companies, compensating controls (owner review, dual signatures, surprise audits) are used when true segregation isn't feasible.
+> **Exam Alert**: Be able to spot a segregation of duties failure quickly. Know that in small construction companies, compensating controls (owner review, dual signatures, surprise audits) are used when true segregation isn't feasible.
 
 #### 1.4 Information & Communication
 
@@ -99,15 +105,15 @@ Ongoing monitoring activities specific to construction:
 
 **Separate evaluations** include:
 - External financial statement audits
-- Surety auditor reviews
+- Surety underwriting reviews
 - Insurance audits (workers' comp, general liability)
-- Government compliance audits (prevailing wage, DBE requirements)
+- Government compliance audits (prevailing wage, and DBE program requirements; note that federal DBE contract goals have been paused since USDOT's October 2025 rule change while firms are re-evaluated, so check current status with the agency)
 
 ---
 
 ## 2. Common Construction Fraud Schemes
 
-Construction is particularly vulnerable to fraud due to: decentralized operations, high-value materials, complex billing, numerous subcontractor relationships, and significant cash flow. The exam tests both your ability to identify schemes and the controls that prevent them.
+Construction is particularly vulnerable to fraud due to: decentralized operations, high-value materials, complex billing, numerous subcontractor relationships, and significant cash flow. You should be able to both identify schemes and name the controls that prevent them.
 
 ### 2.1 Bid Rigging
 
@@ -131,11 +137,11 @@ Construction is particularly vulnerable to fraud due to: decentralized operation
 - No performance reviews, training records, or safety certifications
 - Field headcounts that don't match payroll
 
-**Controls**: Regular payroll audits, field headcount verification, mandatory direct deposit, separation of HR and payroll functions, biometric timekeeping.
+**Controls**: Regular payroll audits, field headcount verification, direct deposit with a check for duplicate bank accounts (some states limit mandatory direct deposit), separation of HR and payroll functions, biometric timekeeping.
 
 ### 2.3 Materials Theft
 
-**What it is**: Stealing construction materials from job sites — copper wire, lumber, fixtures, tools, fuel. This is the most common form of construction fraud by volume.
+**What it is**: Stealing construction materials from job sites — copper wire, lumber, fixtures, tools, fuel. This is one of the most common losses contractors face.
 
 **Red flags:**
 - Higher-than-estimated material usage on jobs
@@ -157,9 +163,9 @@ Construction is particularly vulnerable to fraud due to: decentralized operation
 
 **Controls**: Independent cost-to-complete reviews, mandatory monthly WIP updates, comparison of current estimates to original bid, trend analysis of estimate changes, executive review of all projects above a threshold.
 
-**Why This Matters**: WIP manipulation directly affects financial statements, surety reports, and banking covenant compliance. It's the most financially significant fraud scheme in construction.
+**Why This Matters**: WIP manipulation directly affects financial statements, surety reports, and banking covenant compliance. It can be the most financially damaging scheme a contractor faces, because one bad estimate can misstate the whole company's results.
 
-> **Exam Alert**: The exam frequently tests WIP manipulation scenarios. Understand that overstating the percentage complete on a cost-basis method *overstates revenue and profit* — and that the surety and lender may be relying on those inflated numbers.
+> **Exam Alert**: Be ready for WIP manipulation scenarios. Understand that overstating the percentage complete on a cost-basis method *overstates revenue and profit* — and that the surety and lender may be relying on those inflated numbers.
 
 ### 2.5 Change Order Fraud
 
@@ -213,14 +219,14 @@ Construction is particularly vulnerable to fraud due to: decentralized operation
 
 ## 3. Cash Management
 
-Cash flow is the lifeblood of construction. More contractors fail from cash flow problems than from lack of work. This section covers the unique cash flow challenges in construction and the management techniques to address them.
+Cash flow is the lifeblood of construction. Contractors with plenty of work still fail when they run out of cash. This section covers the unique cash flow challenges in construction and the management techniques to address them.
 
 ### 3.1 Construction Cash Flow Challenges
 
 | Challenge | Why It Matters |
 |-----------|---------------|
 | **Front-loaded costs** | Mobilization, equipment, materials often purchased before billing begins |
-| **Retainage** | 5-10% of billings held back until project completion — can be millions on large projects |
+| **Retainage** | Commonly 5-10% of billings held back until project completion — can be millions on large projects. Many states cap it (for example, California caps private-work retainage at 5% for contracts from January 1, 2026), so check state law |
 | **Slow-pay owners** | 30-60-90 day payment cycles are common; government work can be slower |
 | **Seasonal work** | Many markets have seasonal slowdowns (winter in northern states) |
 | **Progress billing lag** | Work performed this month may not be billed until next month, paid the month after |
@@ -238,11 +244,11 @@ The **revolving line of credit** is the most important cash management tool for 
 - **Sweep accounts** — Automatically pay down the line with excess cash, draw when needed
 - **Financial covenants** — Minimum current ratio, maximum debt-to-equity, minimum tangible net worth (see Domain 7 for detail)
 
-> **Exam Alert**: Know how to calculate availability on a line of credit given a borrowing base certificate. The exam may give you AR aging and ask what the contractor can borrow.
+> **Exam Alert**: Know how to calculate availability on a line of credit from an AR aging and a borrowing base certificate (worked example in [Domain 7](domain-7-management.md#borrowing-base-calculation)).
 
 ### 3.3 Retainage Impact on Cash Flow
 
-**Example**: A contractor with $50M in annual revenue and an average retainage of 10% has approximately $5M perpetually tied up in retainage. That's $5M the contractor has *earned* but can't *collect* until projects reach final completion and acceptance.
+**Example**: A contractor bills $50M a year with 10% retainage. The amount tied up at any time depends on how long retainage is held: about $5M if it is held for 12 months on average ($50M x 10% x 12/12), or about $2.5M if held for 6 months. That is money the contractor has *earned* but can't *collect* until the release conditions are met. Retainage the contractor withholds from its own subcontractors offsets part of this.
 
 **Strategies to manage retainage impact:**
 - Negotiate reduced retainage (5% instead of 10%)
@@ -259,7 +265,8 @@ The **revolving line of credit** is the most important cash management tool for 
 - Front-load the schedule of values to bill more in early project phases
 - Legitimate when the schedule of values reflects the actual cost weighting of early activities
 - Improves cash flow and reduces line of credit borrowing
-- **But**: Excessive over-billing hurts bonding capacity (sureties view it negatively) and raises auditor scrutiny
+- **But**: Heavy over-billing worries sureties if the cash has already been spent ("job borrow"), because the remaining work must still be paid for. It also raises auditor scrutiny
+- **Legal line**: Pay applications are certified. Billing for work not performed, or using a schedule of values you know misstates costs, can be fraud, and on federal work can violate the False Claims Act
 
 **The balance**: Some over-billing is normal and healthy. Excessive over-billing signals potential financial distress or aggressive billing practices.
 
@@ -307,27 +314,34 @@ A surety evaluates three factors (the "Three C's"):
 
 | Metric | Typical Range |
 |--------|--------------|
-| **Aggregate program** | 10-20x tangible net worth |
-| **Single project limit** | 10-15% of aggregate program |
-| **Working capital multiplier** | Aggregate program = 10-15x working capital |
-| **Backlog limit** | Aggregate program minus current backlog = available capacity |
+| **Single project limit** | About 10x *adjusted* working capital (some sureties go to 15x) |
+| **Aggregate program, working capital test** | 10-20x *adjusted* working capital |
+| **Aggregate program, net worth test** | About 10x tangible net worth |
+| **Which test governs** | The **lesser** of the two aggregate tests |
+| **Available capacity** | Aggregate program minus the cost to complete current backlog |
+
+These are industry rules of thumb, not standards ([UHY](https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity), [Procore](https://www.procore.com/library/bonding-capacity)). "Adjusted" means after the surety removes assets it does not count, such as old or related-party receivables, inventory, prepaids, and unsupported underbillings.
 
 **Example calculation:**
 - Tangible net worth: $5M
-- Working capital: $3M
-- Aggregate bonding program: $50M (10x net worth)
-- Single project limit: $7.5M (15% of aggregate)
+- Adjusted working capital: $3M
+- Aggregate, net worth test: $50M (10x $5M)
+- Aggregate, working capital test: $60M (20x $3M)
+- Aggregate bonding program: $50M (the lesser)
+- Single project limit: $30M (10x $3M)
 - Current backlog: $35M
-- Available bonding capacity: $15M ($50M - $35M)
+- Available bonding capacity: $15M ($50M - $35M). A single new job is therefore limited to $15M today, even though the single project limit is $30M
 
-> **Exam Alert**: The exam will give you a balance sheet and ask you to calculate bonding capacity. Know that **tangible net worth = total equity minus intangible assets** (goodwill, organization costs, etc.). Also know that sureties often exclude certain assets (related-party receivables, officer loans, stale receivables).
+If this surety used only 10x working capital for the aggregate, the program would be $30M and the contractor would already be over it. The multiple matters, so ask your surety which tests and adjustments it uses.
+
+> **Exam Alert**: Practice calculating bonding capacity from a balance sheet, using whatever multiple the question gives you. Know that **tangible net worth = total equity minus intangible assets** (goodwill, organization costs, etc.). Also know that sureties often exclude certain assets (related-party receivables, officer loans, stale receivables).
 
 ### 4.3 Optimizing Bonding Capacity
 
 | Strategy | How It Helps |
 |----------|-------------|
-| **Improve working capital** | Collect faster, manage payables, reduce over-billing |
-| **Reduce over-billings** | Sureties count over-billings against you — they reduce net working capital |
+| **Improve working capital** | Retain profit, finance equipment with long-term rather than short-term debt, limit distributions, collect old receivables the surety would exclude |
+| **Manage billing position** | Over-billing is a current liability, but the receivable or cash it creates offsets it, so billing ahead does not by itself change working capital. Keep the cash to cover the remaining work. Bill underbillings promptly: sureties discount unsupported ones |
 | **Maintain clean WIP** | Accurate cost-to-complete estimates build surety confidence |
 | **Reduce personal guarantees** | Build corporate net worth to reduce reliance on personal indemnity |
 | **Strengthen management team** | Sureties bond people, not just numbers — succession planning matters |
@@ -339,7 +353,7 @@ A surety evaluates three factors (the "Three C's"):
 
 **Best practices:**
 - Provide financial statements on time (within 90 days of year-end)
-- Use a CPA-reviewed or audited financial statement (sureties require it)
+- Use a CPA-reviewed or audited financial statement (sureties generally expect one for larger programs, and may accept a compilation for small ones)
 - Communicate problems early — never surprise your surety
 - Use a knowledgeable construction surety broker
 - Provide a detailed WIP schedule with the financial statements
@@ -351,7 +365,7 @@ A surety evaluates three factors (the "Three C's"):
 
 ## 5. Insurance Program Design
 
-Insurance is a major cost center for contractors (often 5-10% of revenue) and a critical risk transfer tool. The exam tests your understanding of program design decisions, not policy details.
+Insurance is a major cost for contractors (it varies widely by trade, payroll, and state) and a critical risk transfer tool. Focus on program design decisions rather than policy wording.
 
 ### 5.1 Key Insurance Coverages for Contractors
 
@@ -382,12 +396,12 @@ Insurance is a major cost center for contractors (often 5-10% of revenue) and a 
 |---------|------------------------|------------------------------|
 | **Who buys it** | Project owner | General contractor |
 | **Who's covered** | All contractors on the project | All contractors on the project |
-| **When to use** | Large projects ($50M+), owner wants control | Large contractors, multiple projects |
+| **When to use** | Large projects (often $50M+, a rule of thumb), owner wants control | Large contractors, multiple projects |
 | **Advantage** | Volume discount, uniform coverage | Contractor controls the program |
 | **Disadvantage** | Administrative complexity for owner | Contractor assumes admin burden |
 | **Insurance credit** | Subs deduct insurance from bids | Subs deduct insurance from bids |
 
-> **Exam Alert**: Know the difference between OCIP and CCIP — the exam tests which party controls the insurance program and when each is appropriate.
+> **Exam Alert**: Know the difference between OCIP and CCIP — which party controls the insurance program and when each is appropriate.
 
 ### 5.4 Experience Modification Rate (EMR)
 
@@ -397,7 +411,7 @@ The EMR is a multiplier applied to your workers' compensation premium. It reflec
 - **EMR < 1.00** — Better than average (lower premium)
 - **EMR > 1.00** — Worse than average (higher premium)
 
-**Financial impact**: An EMR of 1.20 means you pay 20% more for workers' comp than average. On $500K of premium, that's an extra $100K per year.
+**Financial impact**: An EMR of 1.20 means you pay 20% more for workers' comp than average. On $500K of manual premium (before the EMR), that's an extra $100K per year ($600K instead of $500K).
 
 **Many owners require an EMR below 0.90 or 1.00 to bid on their projects.** A high EMR can disqualify a contractor from work.
 
@@ -413,7 +427,7 @@ The EMR is a multiplier applied to your workers' compensation premium. It reflec
 
 ## 6. Contract Risk Assessment
 
-Every contract is a risk allocation document. The exam tests your ability to identify and assess contractual risks — particularly the financial implications.
+Every contract is a risk allocation document. Be able to identify and assess contractual risks — particularly the financial implications. This section also supports the official Legal domain; the [Legal Guide](LEGAL-GUIDE.md) covers notice, delay, indemnity, and disputes in more depth. It is general education, not legal advice; have an attorney review real contract terms.
 
 ### 6.1 Risk by Contract Type
 
@@ -431,7 +445,7 @@ Every contract is a risk allocation document. The exam tests your ability to ide
 
 | Term | What to Watch For |
 |------|------------------|
-| **Indemnification** | Broad-form indemnification (indemnifying owner for owner's own negligence) — may be uninsurable and illegal in some states |
+| **Indemnification** | Broad-form indemnification (indemnifying owner for owner's own negligence) — may be uninsurable and is restricted or void in many states |
 | **Consequential damages** | Waiver is standard; if NOT waived, exposure can exceed contract value (lost profits, lost revenue, business interruption) |
 | **Liquidated damages** | Daily penalties for late completion — ensure they're reasonable and capped |
 | **Dispute resolution** | Arbitration vs. litigation vs. mediation — each has cost/time/control implications |
@@ -448,7 +462,7 @@ Every contract is a risk allocation document. The exam tests your ability to ide
 
 **Why This Matters**: A subcontractor may unknowingly accept risks that were negotiated between the owner and GC — including indemnification, dispute resolution, and payment terms. Financial professionals must ensure that flow-down provisions are reviewed and that the company's insurance actually covers the assumed obligations.
 
-> **Exam Alert**: Pay-when-paid vs. pay-if-paid is a classic exam question. **Pay-when-paid** = GC must pay sub within a reasonable time regardless; the owner's payment just affects *timing*. **Pay-if-paid** = GC only has to pay sub *if* the owner pays the GC — the sub assumes the owner's credit risk.
+> **Exam Alert**: Know pay-when-paid vs. pay-if-paid. **Pay-when-paid** = GC must pay sub within a reasonable time regardless; the owner's payment just affects *timing*. **Pay-if-paid** = GC only has to pay sub *if* the owner pays the GC — the sub assumes the owner's credit risk. Several states refuse to enforce pay-if-paid clauses, and courts read unclear wording as pay-when-paid, so state law controls the result.
 
 ---
 
@@ -460,7 +474,7 @@ Construction companies are increasingly targeted by cybercriminals. The industry
 
 #### Business Email Compromise (BEC) / Wire Fraud
 
-**The #1 cyber threat to construction.** Criminals impersonate a GC, sub, or vendor and request payment to a new bank account. Construction is especially vulnerable because:
+**One of the costliest cyber threats to any business that moves large payments.** The FBI's 2025 internet crime report put reported BEC losses across all industries at about $3.05 billion ([summary](https://bankingjournal.aba.com/2026/04/fbi-cybercrime-losses-increased-26-in-2025/)). Criminals impersonate a GC, sub, or vendor and request payment to a new bank account. Construction is especially vulnerable because:
 - Multiple parties send and receive payment instructions regularly
 - Bank account changes for subcontractors aren't unusual
 - Large dollar amounts are common
@@ -486,7 +500,7 @@ Construction companies are increasingly targeted by cybercriminals. The industry
 ### 7.2 Data Protection
 
 **Sensitive data in construction:**
-- Employee PII (SSNs for certified payroll, I-9s, drug test results)
+- Employee PII (SSNs in payroll records, I-9s, drug test results). Do not put full SSNs on certified payrolls: DOL's [WH-347 instructions](https://www.dol.gov/agencies/whd/forms/wh347) call for an identifying number such as the last four digits
 - Financial data (bank accounts, bonding information)
 - Bid information (proprietary pricing)
 - Client/owner data
@@ -511,13 +525,13 @@ With field supervisors, project managers, and estimators working from job sites,
 - Reporting procedures for suspicious activity
 - Secure handling of sensitive documents in the field
 
-**Why This Matters**: A single BEC attack can cost a contractor hundreds of thousands of dollars. One ransomware attack can shut down operations for weeks. The exam tests whether you understand these threats and the controls that prevent them — not deep technical knowledge.
+**Why This Matters**: A single BEC attack can cost a contractor hundreds of thousands of dollars. One ransomware attack can shut down operations for weeks. Focus on these threats and the controls that prevent them — not deep technical knowledge.
 
 ---
 
 ## 8. SOX-Lite Controls for Private Contractors
 
-Most construction companies are privately held and not subject to Sarbanes-Oxley (SOX). However, sureties, lenders, and best practices call for a "SOX-lite" control environment. The exam tests your understanding of these controls as applied to private companies.
+Most construction companies are privately held and not subject to Sarbanes-Oxley (SOX). However, sureties, lenders, and best practices call for a "SOX-lite" control environment. Know these controls as applied to private companies.
 
 ### 8.1 Segregation of Duties
 
@@ -557,7 +571,7 @@ The most fundamental control. No single person should control all phases of a tr
 | New vendor setup | Controller or CFO |
 | Wire transfers | Dual authorization (two signers) |
 
-> **Exam Alert**: The exam may present a scenario and ask you to identify the control weakness. Look for: single-person approval authority for large transactions, AP clerk who also reconciles the bank, project manager who both awards subs and approves their invoices.
+> **Exam Alert**: Practice identifying the control weakness in a scenario. Look for: single-person approval authority for large transactions, AP clerk who also reconciles the bank, project manager who both awards subs and approves their invoices.
 
 ### 8.3 Reconciliation Procedures
 
@@ -620,9 +634,9 @@ A comprehensive anti-kickback policy should include:
 - Subcontracts >$100,000: Formal prequalification + sealed bids + management review
 - Sole source exceptions: Written justification required, approved by senior management
 
-**Federal projects**: The Anti-Kickback Act (41 U.S.C. 8702) makes kickbacks a federal criminal offense on government contracts. Penalties include fines, imprisonment, and debarment.
+**Federal projects**: The Anti-Kickback Act ([41 U.S.C. chapter 87](https://www.law.cornell.edu/uscode/text/41/subtitle-IV/chapter-87)) prohibits offering, soliciting, or accepting kickbacks on federal prime contracts and subcontracts, and prohibits passing the cost on to the government. Knowing and willful violations are crimes (fines and up to 10 years in prison), and the government can also recover civil penalties. Suspension or debarment can follow.
 
-> **Exam Alert**: Know the difference between the Anti-Kickback Act (criminal penalties on government contracts) and general anti-kickback best practices for private work. The exam may test both contexts.
+> **Exam Alert**: Know the difference between the Anti-Kickback Act (criminal penalties on government contracts) and general anti-kickback best practices for private work. Know both contexts.
 
 ---
 
@@ -631,12 +645,12 @@ A comprehensive anti-kickback policy should include:
 | Topic | Remember This |
 |-------|--------------|
 | **COSO** | Five components; control environment is the foundation; all five must work together |
-| **Fraud** | WIP manipulation is the most financially significant; materials theft is most common; BEC is the top cyber threat |
+| **Fraud** | WIP manipulation can be the most financially damaging; materials theft is common; BEC is a leading cyber threat |
 | **Cash** | Retainage ties up capital; over-billing is a double-edged sword; 13-week cash flow projection is best practice |
-| **Bonding** | 10x net worth rule; over-billing hurts capacity; surety relationship is critical; don't surprise your surety |
+| **Bonding** | Test both adjusted working capital (10-20x) and tangible net worth (about 10x), and the lesser governs; over-billing is only a problem if the cash is gone; don't surprise your surety |
 | **Insurance** | EMR drives WC costs and bid eligibility; OCIP vs. CCIP; know the risk transfer hierarchy |
 | **Contracts** | Pay-when-paid vs. pay-if-paid; flow-down provisions; indemnification clauses |
-| **Cyber** | BEC is #1 threat; verbal verification of bank changes; train employees |
+| **Cyber** | BEC is a leading threat; verbal verification of bank changes; train employees |
 | **SOX-Lite** | Segregation of duties (or compensating controls); approval hierarchies; monthly reconciliations |
 | **Kickbacks** | Written policy, competitive bidding, conflict disclosure, consequences |
 
@@ -675,7 +689,7 @@ D) $40 million
 
 **B) $10 million**
 
-Aggregate program = 10x tangible net worth = 10 x $4M = $40M. Available capacity = Aggregate program - current backlog = $40M - $30M = **$10M**. Note that the working capital figure ($2.5M) is relevant to the surety's overall evaluation but the question specifically asks to use the 10x net worth rule.
+Aggregate program = 10x tangible net worth = 10 x $4M = $40M. Available capacity = Aggregate program - current backlog = $40M - $30M = **$10M**. Note that the working capital figure ($2.5M) is relevant to the surety's overall evaluation but the question specifically asks to use the 10x net worth rule. In practice a surety would also test working capital, and the lesser result would govern.
 </details>
 
 ### Question 3
@@ -714,7 +728,7 @@ Many project owners (especially public owners and large private owners) require 
 
 ### Question 5
 
-A project manager's cost-to-complete estimates on a $20 million project haven't changed in four months despite active construction. What type of fraud should this raise a red flag for?
+A project manager's cost-to-complete estimates on a $20 million project haven't changed in four months despite active construction. Which type of fraud is this a red flag for?
 
 A) Bid rigging
 B) Ghost employees
@@ -726,7 +740,7 @@ D) Change order fraud
 
 **C) WIP manipulation**
 
-Static cost-to-complete estimates on an active project are a classic red flag for WIP manipulation. The PM may be hiding cost overruns by not updating estimates, or may be holding a hidden reserve by overstating remaining costs. On a $20M active project, costs and conditions change constantly — if the estimate isn't changing, someone isn't updating it honestly. This directly affects reported revenue, profit, and the accuracy of the WIP schedule.
+Static cost-to-complete estimates on an active project are a classic red flag for WIP manipulation. The PM may be hiding cost overruns by not updating estimates, or may be holding a hidden reserve by overstating remaining costs. On a $20M active project, costs and conditions change constantly. A red flag is not proof: the PM may simply not be doing the updates, so the next step is an independent cost-to-complete review. This directly affects reported revenue, profit, and the accuracy of the WIP schedule.
 </details>
 
 ### Question 6
@@ -777,7 +791,7 @@ D) Pay-if-paid requires the GC to pay within 30 days regardless
 
 **B) Pay-if-paid makes the owner's payment a condition precedent to the GC's obligation to pay the subcontractor**
 
-This is the critical distinction. **Pay-when-paid** is a timing mechanism — the GC must pay the subcontractor within a reasonable time, and the owner's payment schedule merely affects *when*, not *whether*. **Pay-if-paid** creates a condition precedent — the GC is only obligated to pay the sub *if and when* the owner pays the GC. Under pay-if-paid, the subcontractor effectively assumes the owner's credit risk. Note: some jurisdictions have restricted or prohibited pay-if-paid clauses.
+This is the critical distinction. **Pay-when-paid** is a timing mechanism — the GC must pay the subcontractor within a reasonable time, and the owner's payment schedule merely affects *when*, not *whether*. **Pay-if-paid** creates a condition precedent — the GC is only obligated to pay the sub *if and when* the owner pays the GC. Under pay-if-paid, the subcontractor effectively assumes the owner's credit risk. Note: a number of states restrict or prohibit pay-if-paid clauses.
 </details>
 
 ### Question 9
@@ -816,4 +830,4 @@ While the lack of competitive bidding (A) enabled the awards, the most direct co
 
 ---
 
-*This study guide covers the major topics in Domain 5. For additional practice, work through the [Real-World Scenarios](scenarios/README.md) that incorporate internal controls with other domains — the exam frequently tests controls in the context of accounting, tax, and management situations.*
+*This study guide covers the major topics in this repo's Domain 5 module. For additional practice, work through the [Real-World Scenarios](scenarios/README.md) that incorporate internal controls with other domains — controls often come up in the context of accounting, tax, and management situations.*

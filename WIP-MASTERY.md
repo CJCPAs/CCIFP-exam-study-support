@@ -1,8 +1,10 @@
-# WIP Mastery: The #1 Most-Tested CCIFP Topic
+# WIP Mastery: A Core CCIFP Topic
 
-**If you master nothing else for the CCIFP exam, master WIP.**
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
 
-The Work-in-Progress (WIP) schedule is the single most important financial document in construction accounting. It touches every domain the CCIFP tests: financial reporting, bonding, banking, project management, internal controls, and audit. This guide is your definitive resource.
+**If you have time to master only one topic for the CCIFP exam, make it WIP.**
+
+The Work-in-Progress (WIP) schedule is the most important management schedule in construction accounting. It sits inside the two heaviest exam areas, Accounting and Reporting (23%) and Income Recognition (21%), and it also touches risk management, budgeting, and tax ([exam content](https://ccifp.cfma.org/examcontent)). The CCIFP program does not publish question counts by topic, so the "Exam Alert" notes here are study judgments, not official statements.
 
 ---
 
@@ -15,7 +17,7 @@ The Work-in-Progress (WIP) schedule is the single most important financial docum
 5. [Worked Example 2: Over-Billed Contract](#5-worked-example-2-over-billed-contract)
 6. [Worked Example 3: Under-Billed Contract](#6-worked-example-3-under-billed-contract)
 7. [Worked Example 4: Loss Contract](#7-worked-example-4-loss-contract)
-8. [Worked Example 5: Multi-Period WIP](#8-worked-example-5-multi-period-wip)
+8. [Worked Example 5: Multi-Period WIP](#8-worked-example-5-multi-period-wip-year-1-year-2-year-3)
 9. [Fade Analysis](#9-fade-analysis)
 10. [Impact on Financial Statements](#10-impact-on-financial-statements)
 11. [Impact on Bonding](#11-impact-on-bonding)
@@ -40,7 +42,7 @@ The WIP schedule is the **heartbeat of a construction company**. Without it, the
 - Whether billings are ahead of or behind the work performed
 - Whether any contracts are heading toward a loss
 
-> **EXAM ALERT:** The CCIFP exam tests WIP from every angle -- calculation, interpretation, financial statement impact, bonding implications, and red flag detection. Expect multiple questions on this topic in every exam sitting.
+> **EXAM ALERT:** Prepare for WIP from every angle -- calculation, interpretation, financial statement impact, bonding implications, and red flag detection.
 
 ### Who Uses the WIP Schedule
 
@@ -85,11 +87,11 @@ Every WIP schedule contains these core components. **Know every one of them cold
 
 **Original contract amount + approved change orders = Total contract price**
 
-- Only include **approved** (signed) change orders
-- Pending or unapproved change orders are excluded until approved
-- Claims are generally excluded unless virtually certain of recovery
+- Include **approved** change orders
+- On a basic WIP problem, leave pending or unapproved change orders and claims out until approved
+- Under ASC 606 the fuller rule is: if the change is enforceable but the price is not settled, or a claim has a legal basis, include the amount only to the extent it is **probable** that a significant reversal of revenue will not occur (variable consideration and the constraint)
 
-> **EXAM ALERT:** A common exam trap involves including unapproved change orders in the contract price. Unless the question explicitly states the change order is approved, do not include it.
+> **EXAM ALERT:** A common exam trap involves including unapproved change orders in the contract price. Unless the question states the change order is approved, or gives you facts that satisfy the ASC 606 constraint, do not include it.
 
 ### Total Estimated Cost
 
@@ -106,7 +108,7 @@ The **total projected cost** to complete the entire contract from start to finis
 All costs **actually spent** on the project through the reporting date:
 
 - Labor (direct and allocated)
-- Materials (installed and stored on-site)
+- Materials (installed). Uninstalled materials need care: if the contractor still controls them they are inventory, and large third-party items that meet ASC 606-10-55-21(b) are excluded from the % complete calculation and earn revenue equal to cost
 - Subcontractor costs
 - Equipment costs
 - Other direct costs (permits, engineering, etc.)
@@ -127,7 +129,7 @@ The **percentage of completion** is calculated using the cost-to-cost method:
 Percent Complete = Costs Incurred to Date / Total Estimated Cost
 ```
 
-> **EXAM ALERT:** The cost-to-cost method is the **primary method tested on the CCIFP exam**. Other methods exist (units of delivery, labor hours, engineering estimates) but cost-to-cost dominates the exam.
+> **EXAM ALERT:** Cost-to-cost is the method to know best. Other methods exist (units of delivery, labor hours, engineering estimates).
 
 ### Earned Revenue
 
@@ -152,10 +154,10 @@ Over-Billings = Total Billings - Earned Revenue  (when billings > earned revenue
 ```
 
 - Reported on the **balance sheet as a CURRENT LIABILITY**
-- Represents money received for work **not yet performed**
+- Represents amounts billed for work **not yet performed**
 - The contractor owes performance, not cash
 
-> **EXAM ALERT:** Over-billings are a **LIABILITY**. This is one of the most commonly tested balance sheet classification questions.
+> **EXAM ALERT:** Over-billings are a **LIABILITY**. Balance sheet classification is a classic question. ASC 606 calls this a **contract liability**.
 
 ### Under-Billings (Costs and Estimated Earnings in Excess of Billings)
 
@@ -169,7 +171,7 @@ Under-Billings = Earned Revenue - Total Billings  (when earned revenue > billing
 - Represents work performed but **not yet billed**
 - The contractor is owed money for work already done
 
-> **EXAM ALERT:** Under-billings are an **ASSET**. Excessive under-billings are a red flag for cash flow problems.
+> **EXAM ALERT:** Under-billings are an **ASSET** (a **contract asset** in ASC 606 terms). Excessive under-billings are a red flag for cash flow problems.
 
 ### Gross Profit Recognized to Date
 
@@ -325,9 +327,10 @@ Under-Billing = $5,000,000 - $4,800,000 = $200,000 (ASSET)
 | Accounts Receivable | $4,800,000 | |
 | Billings on Construction in Progress | | $4,800,000 |
 | Cost of Construction | $4,250,000 | |
-| Construction in Progress (CIP) | | $4,250,000 |
-| Construction in Progress (CIP) | $5,000,000 | |
+| Construction in Progress (CIP) -- gross profit | $750,000 | |
 | Revenue from Long-Term Contracts | | $5,000,000 |
+
+After these entries CIP is $4,250,000 + $750,000 = $5,000,000, and Billings on CIP is $4,800,000. The two are netted on the balance sheet.
 
 **Note:** In practice, CIP accumulates costs during the period, and the revenue/cost recognition entries are made as adjusting entries.
 
@@ -421,7 +424,7 @@ Over-Billing = $2,000,000 - $1,500,000 = $500,000 (LIABILITY)
 - Excessive over-billing may indicate **front-loading** (billing manipulation)
 - If the contractor cannot complete the work, they owe performance or must return funds
 - Sureties view large over-billings with suspicion -- it may indicate cash flow desperation
-- Over-billings create a **liability** on the balance sheet, reducing working capital
+- Over-billings create a **liability** on the balance sheet, which lowers a healthy current ratio. Working capital does not change when the billing is recorded (the receivable or cash rises by the same amount), but it falls short later if the cash has been spent elsewhere
 - Owners and their auditors may scrutinize and challenge over-billings
 
 > **EXAM ALERT:** The "correct" exam answer is that **moderate over-billing is generally favorable** for cash flow, but **excessive over-billing is a red flag**. Context matters. The exam may ask you to evaluate whether a pattern of over-billing is appropriate.
@@ -432,7 +435,7 @@ Over-Billing = $2,000,000 - $1,500,000 = $500,000 (LIABILITY)
 |---|---|---|
 | **Current Liability** | Billings in Excess of Costs and Estimated Earnings (Over-Billings) | $500,000 |
 
-This $500,000 appears as a current liability, **reducing** the company's working capital and current ratio.
+This $500,000 appears as a current liability. The matching debit is in receivables or cash, so billing ahead does not by itself reduce working capital; it lowers the current ratio (when above 1.0) and commits the contractor to future work that is already paid for.
 
 ---
 
@@ -503,7 +506,7 @@ Under-Billing = $2,250,000 - $1,800,000 = $450,000 (ASSET)
 
 Under-billings mean the contractor has **performed work but not yet billed for it**. This creates several risks:
 
-1. **Cash flow strain**: The contractor has spent $1,950,000 but only billed $1,800,000 -- they are financing $150,000 of the owner's project out of pocket (just on a cash basis), and on an earned basis, $450,000 of earned revenue sits uncollected.
+1. **Cash flow strain**: The contractor has spent $1,950,000 but only billed $1,800,000 -- they are financing $150,000 of the owner's project out of pocket (just on a cash basis), and on an earned basis, $450,000 of earned revenue is not yet billed.
 
 2. **Collection risk**: If the owner disputes the work or becomes insolvent, the contractor may never collect for work already performed.
 
@@ -540,7 +543,7 @@ The contractor is funding $150,000 of this project from other sources. Add retai
 
 ### The Critical Rule for Loss Contracts
 
-> **EXAM ALERT -- THIS IS CRITICAL:** Under both **GAAP (ASC 605-35)** and construction industry standards, when a contract is estimated to result in a loss, the **ENTIRE estimated loss must be recognized IMMEDIATELY** -- not ratably over the life of the contract. This is true regardless of the percentage of completion or the method of accounting used (percentage-of-completion or completed contract).
+> **EXAM ALERT -- THIS IS CRITICAL:** Under **GAAP (ASC 605-35-25-45 to 46)**, when a contract is estimated to result in a loss, the **ENTIRE estimated loss must be recognized IMMEDIATELY** -- not ratably over the life of the contract. This is true regardless of the percentage of completion. (For **income tax**, there is no loss provision. Under tax PCM the loss comes through as costs are incurred; under CCM it is generally deferred until completion. Either way there is a book-tax difference.)
 
 ### Step-by-Step Calculation
 
@@ -625,14 +628,18 @@ Over-Billing = $700,000 - $695,652 = $4,348 (LIABILITY)
 |---|---|---|
 | Cost of Construction | $800,000 | |
 | Revenue from Long-Term Contracts | | $695,652 |
-| Loss on Construction Contract | $104,348 | |
+| Construction in Progress (CIP) | | $104,348 |
+
+The $104,348 loss appears in the income statement as cost in excess of revenue. No separate "loss" debit is needed; adding one would leave the entry out of balance.
 
 **Provision for estimated loss on uncompleted contract:**
 
 | Account | Debit | Credit |
 |---|---|---|
-| Loss on Construction Contract | $195,652 | |
-| Estimated Liability on Construction Contract (Provision for Loss) | | $195,652 |
+| Cost of Construction (Provision for Loss) | $195,652 | |
+| Estimated Loss on Uncompleted Contracts (liability) | | $195,652 |
+
+The provision is reported as additional contract cost, not as a reduction of revenue. Total effect on income: $104,348 + $195,652 = $300,000.
 
 > **EXAM ALERT:** The provision for loss creates a **LIABILITY** on the balance sheet. It is separate from the over/under billing calculation. Do not confuse the two.
 
@@ -643,7 +650,7 @@ This is a **conservatism principle** application:
 - **Gains** are recognized over time as earned (percentage-of-completion)
 - **Losses** are recognized immediately when identified (full amount)
 - This asymmetry is intentional -- it prevents companies from hiding known losses
-- Failure to recognize a loss contract is a **material misstatement**
+- Failure to recognize a loss is a GAAP departure, and a **misstatement** the auditor will evaluate for materiality
 
 ---
 
@@ -730,7 +737,7 @@ Under-Billing = $10,500,000 - $9,800,000 = $700,000 (ASSET)
 | Billings | $9,800,000 | $5,800,000 |
 | Under-Billing | $700,000 | -- |
 
-> **EXAM ALERT:** Notice that Year 2 gross profit **dropped** from $900,000 (Year 1) to $500,000 (Year 2) even though more work was done. This is because the cost estimate was revised upward. The revised total estimated gross profit is now $2,000,000 ($15M - $13M) instead of the original $3,000,000 ($15M - $12M). The cumulative catch-up method adjusts current period recognition. **This is profit fade in action.**
+> **EXAM ALERT:** Notice that gross profit **dropped** from $900,000 in Year 1 to $500,000 in Year 2 even though more work was done. This is because the cost estimate was revised upward. The revised total estimated gross profit is now $2,000,000 ($15M - $13M) instead of the original $3,000,000 ($15M - $12M). The cumulative catch-up method adjusts current period recognition. **This is profit fade in action.**
 
 ---
 
@@ -787,7 +794,7 @@ Over/Under Billing = $0 (contract complete, fully billed)
 **Key observations:**
 - Original estimated GP was $3,000,000 (20.0% margin)
 - Actual GP was $1,800,000 (12.0% margin)
-- The cost revision in Year 2 caused a **$1,200,000 profit fade**
+- Total **profit fade was $1,200,000**: $1,000,000 from the Year 2 cost revision and $200,000 from the final Year 3 costs
 - Year 2 and Year 3 bore the impact of the original underestimate
 
 ---
@@ -836,7 +843,7 @@ The job faded $1,200,000 -- meaning 40% of the originally estimated profit evapo
 | Stakeholder | Why Fade Matters to Them |
 |---|---|
 | **Management** | Indicates estimating accuracy; drives corrective action on current and future bids |
-| **Sureties** | Consistent negative fade erodes confidence in the contractor's ability to estimate and execute; may reduce bonding capacity |
+| **Sureties** | Consistent profit fade erodes confidence in the contractor's ability to estimate and execute; may reduce bonding capacity |
 | **Bankers** | Fade reduces profitability and may indicate future cash flow problems |
 | **Auditors** | Patterns of fade (especially reversals at year-end) may indicate manipulation |
 
@@ -868,14 +875,17 @@ Watch for these warning signs:
 
 | Account | Description |
 |---|---|
-| Costs and Estimated Earnings in Excess of Billings (Under-Billings) | Work performed but not yet billed. NET of ALL under-billed contracts combined. |
-| Accounts Receivable - Retainage | Amounts billed but held back by owners (typically 5-10%) |
+| Costs and Estimated Earnings in Excess of Billings (Under-Billings) -- "contract assets" | Work performed but not yet billed, plus billed retainage that is still conditional (see below), net by contract. SUM of all contracts in an asset position. |
+| Retainage Receivable | Amounts billed but held back by owners, **only if nothing but the passage of time remains** before payment is due |
+
+**Retainage under ASC 606:** Retainage that still depends on completing the work or on acceptance is conditional, so it belongs in the net contract asset or liability for that contract, even though it has been billed. See the [FASB staff paper (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf). The problems in this guide ignore retainage to keep the arithmetic clear.
 
 **Current Liabilities:**
 
 | Account | Description |
 |---|---|
-| Billings in Excess of Costs and Estimated Earnings (Over-Billings) | Amounts billed but not yet earned. NET of ALL over-billed contracts combined. |
+| Billings in Excess of Costs and Estimated Earnings (Over-Billings) -- "contract liabilities" | Amounts billed but not yet earned. SUM of all over-billed contracts. |
+| Provision for Loss on Uncompleted Contracts | Remaining loss on contracts expected to lose money |
 
 > **EXAM ALERT -- CRITICAL NETTING RULE:** Over-billings and under-billings are **netted by contract**, not across contracts. Each contract is either over-billed OR under-billed. Then all over-billed contracts are summed into one liability, and all under-billed contracts are summed into one asset. You do **NOT** net the total over-billings against total under-billings into a single number.
 
@@ -906,8 +916,8 @@ Under percentage-of-completion:
 
 | Ratio | Formula | How WIP Affects It |
 |---|---|---|
-| **Current Ratio** | Current Assets / Current Liabilities | Under-billings increase assets (improve ratio); over-billings increase liabilities (hurt ratio) |
-| **Working Capital** | Current Assets - Current Liabilities | Same directional impact as current ratio |
+| **Current Ratio** | Current Assets / Current Liabilities | Under-billings add to assets; over-billings add to liabilities. Billing in advance adds equally to both sides, which pulls a ratio above 1.0 down |
+| **Working Capital** | Current Assets - Current Liabilities | Changes when **profit** is recognized (or a loss provision is booked), not when a bill is sent |
 | **Gross Profit Margin** | Gross Profit / Revenue | Directly determined by WIP calculations |
 | **Debt-to-Equity** | Total Liabilities / Equity | Over-billings add to liabilities; profit recognition builds equity |
 | **Revenue Growth** | YoY Revenue Change | Revenue is driven by % complete, not billings |
@@ -919,26 +929,28 @@ Sureties use rules of thumb to determine how much bonding a contractor can handl
 
 | Rule of Thumb | Formula |
 |---|---|
-| **Single Job Limit** | Typically 10-20x working capital |
-| **Aggregate Bonding** | Typically 20-40x working capital |
-| **Working Capital Calculation** | Current Assets - Current Liabilities (WIP directly affects both sides) |
+| **Single Job Limit** | About 10x **adjusted** working capital (range 10-15x) |
+| **Aggregate Bonding** | 10-20x adjusted working capital, also tested at about 10x net worth; the **lesser** governs |
+| **Working Capital Calculation** | Current Assets - Current Liabilities, then reduced for items the surety discounts: old receivables, related-party notes, inventory, prepaids, and unsupported under-billings |
+
+These are rules of thumb, not standards; each surety sets its own ([UHY](https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity), [Procore](https://www.procore.com/library/bonding-capacity)).
 
 **Example:**
 
 ```
-Working Capital = $2,500,000
-Single Job Limit (15x) = $37,500,000
-Aggregate Limit (30x) = $75,000,000
+Adjusted Working Capital = $2,500,000
+Single Job Limit (10x) = $25,000,000
+Aggregate Limit (15x) = $37,500,000
 ```
 
-If over-billings increase by $500,000, working capital drops to $2,000,000:
+The surety then decides that $500,000 of under-billings is unsupported (no approved change order), so adjusted working capital drops to $2,000,000:
 
 ```
-Revised Single Job Limit (15x) = $30,000,000 (lost $7.5M capacity)
-Revised Aggregate Limit (30x) = $60,000,000 (lost $15M capacity)
+Revised Single Job Limit (10x) = $20,000,000 (lost $5.0M capacity)
+Revised Aggregate Limit (15x) = $30,000,000 (lost $7.5M capacity)
 ```
 
-> **EXAM ALERT:** Understand that WIP has a **multiplied effect** on bonding capacity through the working capital multiplier. Small changes in over/under billings can create large swings in bonding capacity.
+> **EXAM ALERT:** Understand that WIP has a **multiplied effect** on bonding capacity through the working capital multiplier. A profit write-down or a disallowed under-billing hits capacity at 10 to 20 times its amount. Billing ahead with the cash still in the bank does not.
 
 ---
 
@@ -999,7 +1011,7 @@ Legitimate strategies to present the strongest WIP:
 2. **Update estimates rigorously** -- Current, realistic estimates show competent management
 3. **Close out completed jobs** -- Remove old jobs from WIP; recognize final profit/loss
 4. **Document change orders** -- Get written approval to include in contract price
-5. **Segregate retainage** -- Show retainage receivable as a separate current asset
+5. **Show retainage clearly** -- Disclose the amount and expected collection timing, and follow the receivable vs. contract asset split in Section 10
 6. **Present clean schedules** -- Well-organized, detailed WIP builds surety confidence
 
 ### Under-Billings vs. Over-Billings: The Surety Perspective
@@ -1260,7 +1272,7 @@ Billings ($3,800,000) > Earned Revenue ($3,700,000) --> OVER-BILLED
 Over-Billing = $3,800,000 - $3,700,000 = $100,000 (LIABILITY)
 ```
 
-**Change Order Treatment:** The $250,000 pending change order is excluded from the contract price because it has not been approved. If the costs associated with the pending change order have already been incurred, they are included in costs to date but the revenue is not recognized, which may create or worsen an over-billing or reduce gross profit. Once approved, the contract price increases and earned revenue will be recalculated.
+**Change Order Treatment:** The $250,000 pending change order is excluded from the contract price because it has not been approved and the problem gives no facts showing the ASC 606 constraint is met. If work on the pending change has already started, its costs belong in both costs to date and total estimated cost while the revenue does not, which lowers gross profit and can leave the job looking under-billed for unapproved work. Once approved, the contract price increases and earned revenue is recalculated with a cumulative catch-up.
 </details>
 
 ---
@@ -1340,7 +1352,7 @@ Fade Amount = $1,100,000 - $550,000 = $550,000
 Fade Percentage = $550,000 / $1,100,000 = 50.0%
 ```
 
-**Assessment:** The job lost 50% of its estimated profit -- half the expected margin evaporated. This is a significant fade that would concern sureties and management. The estimating department underestimated costs by $550,000 (12.5% of actual cost). If this pattern repeats across multiple jobs, bonding capacity and credibility with sureties will suffer.
+**Assessment:** The job lost 50% of its estimated profit -- half the expected margin evaporated. This is a significant fade that would concern sureties and management. Actual cost exceeded the estimate by $550,000 (12.5% of the original $4,400,000 estimate). If this pattern repeats across multiple jobs, bonding capacity and credibility with sureties will suffer.
 </details>
 
 ---
@@ -1380,9 +1392,9 @@ Working Capital = $3,800,000 - $2,350,000 = $1,450,000
 **Impact:**
 - Current ratio improved from 1.50 to 1.62
 - Working capital increased from $1,000,000 to $1,450,000
-- Bonding capacity (at 15x working capital) improved from $15M to $21.75M single job
+- Rule-of-thumb single job capacity (10x working capital) moved from $10.0M to $14.5M
 
-**Caution:** While the ratios improved, the $800,000 in under-billings represents cash NOT received. The improved ratios may mask a cash flow problem.
+**Caution:** The $800,000 in under-billings represents cash NOT received, so the better ratios may mask a cash flow problem. A surety that gives no credit for unsupported under-billings would compute adjusted working capital of $3,000,000 - $2,350,000 = $650,000, or about $6.5M of single job capacity.
 </details>
 
 ---
@@ -1423,29 +1435,18 @@ Cumulative Costs = $720,000 + $1,280,000 = $2,000,000
 % Complete = $2,000,000 / $3,200,000 = 62.50%
 Cumulative Earned Revenue = 62.50% x $3,000,000 = $1,875,000
 
-Total Estimated Loss = $3,000,000 - $3,200,000 = ($200,000)
-
-Cumulative Loss through POC = $1,875,000 - $2,000,000 = ($125,000)
-
-But wait -- in Year 1, we recognized $180,000 PROFIT.
-Cumulative GP through POC should be ($125,000).
-Year 2 POC adjustment = ($125,000) - $180,000 = ($305,000)
-
-This ($305,000) captures:
-  - Reversal of Year 1 over-recognition: ($180,000 - (-$125,000)) = reversal + current loss
-
-Actually, let's clarify the Year 2 P&L:
 Year 2 Revenue = $1,875,000 - $900,000 = $975,000
 Year 2 Cost of Revenue = $1,280,000
 Year 2 Gross Loss (from POC) = $975,000 - $1,280,000 = ($305,000)
 
-Provision for Additional Loss:
-Total Estimated Loss = ($200,000)
-Loss already recognized cumulatively through POC = ($125,000)
+Total Estimated Loss = $3,000,000 - $3,200,000 = ($200,000)
+Cumulative loss through POC = $1,875,000 - $2,000,000 = ($125,000)
 Additional Provision = $200,000 - $125,000 = ($75,000)
 
 Total Year 2 Loss = ($305,000) + ($75,000) = ($380,000)
 ```
+
+The Year 2 loss is larger than the $200,000 contract loss because it also reverses the $180,000 of profit booked in Year 1.
 
 **Verification:**
 
@@ -1495,7 +1496,7 @@ Under-Billing = $1,875,000 - $1,700,000 = $175,000 (ASSET)
 | Job Gamma | $3,500,000 | $3,500,000 | Even | $0 |
 | Job Delta | $950,000 | $800,000 | Under-Billed | $150,000 |
 
-**Step 2: Aggregate by classification (do NOT net across classifications):**
+**Step 2: Aggregate by classification (do NOT net across classifications):** Under-billings $300,000 + $150,000 = $450,000. Over-billings $400,000.
 
 **Step 3: Loss provision for Job Beta:**
 
@@ -1513,7 +1514,7 @@ Additional Provision: $150,000 - $60,000 = $90,000
 | **Current Liabilities** | Billings in Excess of Costs and Estimated Earnings | **$400,000** |
 | **Current Liabilities** | Provision for Loss on Uncompleted Contracts | **$90,000** |
 
-**Total impact on working capital:** $450,000 - $400,000 - $90,000 = **($40,000)** net negative.
+**Net of these three balances:** $450,000 - $400,000 - $90,000 = **($40,000)**.
 </details>
 
 ---
@@ -1610,16 +1611,16 @@ Earned Rev > Billings --> Under-Billed $200,000 (ASSET)
 
 | Item | Job 101 | Job 102 | Job 103 |
 |---|---|---|---|
-| Original Est. GP | $8.5M* - $6.5M = $2.0M | $4.5M - $3.8M = $700K | $6.0M - $5.1M = $900K |
-| Current Est. GP | $1,500,000 | ($300,000) | $1,200,000 |
-| Fade | $500,000 | $1,000,000 | ($300,000) gain |
-| Fade % | 25.0% | 142.9% | -33.3% (improved) |
+| Original Est. GP | $8.0M - $6.5M = $1.5M | $4.5M - $3.8M = $700K | $6.0M - $5.1M = $900K |
+| Current Est. GP | $8.5M - $7.0M = $1.5M | $4.3M - $4.6M = ($300K) | $6.0M - $4.8M = $1.2M |
+| Fade | $0 | $1,000,000 | ($300,000) gain |
+| Fade % | 0.0% | 142.9% | -33.3% (improved) |
 
-*Job 101 original contract was $8M; with $500K CO, current is $8.5M. Original est. GP = $8M - $6.5M = $1.5M. But the CO adds $500K to contract price, so if the original cost estimate for the CO scope was included in the revised $7M estimate, original GP from original scope = $1.5M. Current GP including CO = $1.5M. Fade on original scope = $0. However, if original estimated cost was $6.5M for $8M contract (GP = $1.5M) and revised cost is $7M for $8.5M contract (GP = $1.5M), fade = $0 for the total job. But from the original bid perspective: Original GP = $8M - $6.5M = $1.5M. Current GP = $8.5M - $7M = $1.5M. Fade = $0.
+**Job 101:** No fade in dollars. The $500,000 change order raised the price and the estimated cost by the same amount, so it added revenue but no profit. The margin slipped from 18.8% ($1.5M / $8.0M) to 17.6% ($1.5M / $8.5M). Compare original GP with the **original** contract price; mixing the revised price with the original cost would invent a $500,000 fade.
 
-For Job 102: Original GP = $4.5M - $3.8M = $700K. The deductive CO reduces contract to $4.3M. Current cost is $4.6M. Current GP = ($300K). Fade = $700K - ($300K) = $1,000,000. This is catastrophic.
+**Job 102:** Fade = $700K - ($300K) = $1,000,000. The deductive change order cut $200,000 of price while estimated cost rose $800,000. This job needs immediate attention.
 
-For Job 103: Original GP = $6M - $5.1M = $900K. Current GP = $6M - $4.8M = $1.2M. Fade = $900K - $1.2M = ($300K). This job is outperforming its estimate -- negative fade (profit improvement).
+**Job 103:** Fade = $900K - $1.2M = ($300K). This job is outperforming its estimate (profit gain).
 
 **Overall Gross Profit Margin:**
 
@@ -1654,10 +1655,12 @@ Before sitting for the CCIFP exam, make sure you can:
 - [ ] Identify WIP manipulation red flags
 - [ ] Explain how WIP affects bonding capacity through working capital multipliers
 - [ ] Distinguish between billings (cash flow) and earned revenue (accounting)
-- [ ] Handle change orders (only include approved COs in contract price)
+- [ ] Handle change orders (approved COs in contract price; unapproved amounts only when the ASC 606 constraint is met)
 
-> **Remember:** WIP is the #1 most-tested topic. If you can work every problem in this guide without looking at the solutions, you are ready.
+> **Remember:** WIP connects most of the exam's heaviest topics. Work every problem in this guide until you can do it without looking at the solution.
 
 ---
 
-*This guide covers WIP under the percentage-of-completion method (now ASC 606 "over time" recognition), which is the standard method for construction contracts and the method tested on the CCIFP exam.*
+*This guide covers WIP under the percentage-of-completion approach (now ASC 606 "over time" recognition with a cost-to-cost input method), the usual method for construction contracts.*
+
+*Last Updated: December 2026*

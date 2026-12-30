@@ -1,6 +1,8 @@
-# Domain 2: Accounting & Financial Reporting (~25% of Exam)
+# Domain 2: Accounting & Financial Reporting
 
-> **This is the highest-weighted domain on the CCIFP exam.** One in four questions comes from this section. If you master Domain 2, you have a massive head start toward passing. If you neglect it, you will almost certainly fail.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
+
+> **This guide covers the two highest-weighted official domains on the CCIFP exam:** Accounting and Reporting (23%, about 46 of 200 questions) and Income (Revenue) Recognition Methods (21%, about 42 questions). Together they are **44%** of the exam ([exam content](https://ccifp.cfma.org/examcontent)). "Domain 2" is this repo's module number, not an official domain number. Give this guide the largest share of your study time.
 
 > **Bottom line**: You must know ASC 606's five-step model cold, be able to calculate WIP schedules in your sleep, and understand how construction accounting differs from every other industry.
 
@@ -23,7 +25,7 @@
 
 ### Background: Why This Standard Exists
 
-Before ASC 606 (effective for public entities in 2018, all others in 2019), construction companies recognized revenue under two legacy frameworks:
+Before ASC 606 (effective for public entities in 2018 and for most others in 2019, with an optional delay to 2020 for private entities that had not yet issued statements when ASU 2020-05 came out), construction companies recognized revenue under two legacy frameworks:
 
 - **SOP 81-1** (*Accounting for Performance of Construction-Type and Certain Production-Type Contracts*): The construction-specific standard. It prescribed the **percentage-of-completion method** as the primary method and the **completed-contract method** as an alternative when estimates were unreliable.
 - **ASC 605** (*Revenue Recognition*): The general revenue standard that governed when revenue was "earned and realizable."
@@ -32,7 +34,7 @@ The FASB replaced both (along with industry-specific guidance) with a single, pr
 
 **Why This Matters**: The exam tests your knowledge of ASC 606 as it applies to construction. You need to know the five steps, understand how the old methods map to the new framework, and recognize that the *results* for most contractors are similar (cost-to-cost input method under ASC 606 produces similar outcomes to percentage-of-completion under SOP 81-1) even though the *framework* changed.
 
-> **Exam Alert**: The exam will NOT ask you to apply SOP 81-1 or the completed-contract method. But it WILL test whether you understand that ASC 606 replaced those standards, and it may present scenarios where you need to identify which framework applies. Know the history, apply ASC 606.
+> **Exam Alert**: Do not expect to apply SOP 81-1 or the completed-contract method for financial reporting. Do understand that ASC 606 replaced those standards (only the loss-provision guidance in ASC 605-35 survives), and be ready to identify which framework applies. Know the history, apply ASC 606.
 
 ---
 
@@ -148,11 +150,11 @@ Factors that increase the likelihood of a significant revenue reversal (and thus
 **Construction Application**:
 
 - **Approved change orders with agreed pricing**: Include 100% in transaction price.
-- **Approved change orders without agreed pricing**: Include to the extent not constrained (often the cost portion, not the margin).
+- **Approved change orders without agreed pricing**: Estimate the price using the variable consideration guidance and include what passes the constraint (often at least the cost portion).
 - **Unapproved change orders**: Include only if it is probable that a significant reversal will not occur. In practice, many contractors constrain these significantly.
-- **Claims**: Highly constrained. Include only when the claim is legally well-supported and resolution is probable.
+- **Claims**: Often heavily constrained. Include only when the contractor has an enforceable right to the amount and it is probable that including it will not lead to a significant revenue reversal.
 - **Incentive payments**: Include if achievement is probable based on past experience.
-- **Liquidated damages**: Reduce the transaction price if it is probable they will be assessed.
+- **Liquidated damages**: Estimate them like any other variable amount. Leave the price unreduced only to the extent it is probable that they will not cause a significant reversal; do not wait until damages are "probable" to reduce it.
 
 > **Exam Alert**: The constraint concept is heavily tested. Know that variable consideration is included ONLY to the extent it won't cause a significant reversal. The exam will give you change order or claim scenarios and ask what amount to include in the transaction price.
 
@@ -215,7 +217,7 @@ Earned Revenue = % Complete x Total Estimated Transaction Price
 Current Period Revenue = Earned Revenue - Revenue Recognized in Prior Periods
 ```
 
-> **Exam Alert**: The cost-to-cost method is the single most tested calculation on the entire CCIFP exam. You MUST be able to calculate % complete, earned revenue, and current period revenue. Practice until it's automatic.
+> **Exam Alert**: Treat the cost-to-cost method as the core calculation for this exam. You MUST be able to calculate % complete, earned revenue, and current period revenue. Practice until it's automatic.
 
 ##### Point-in-Time Recognition
 
@@ -278,8 +280,8 @@ This is where ASC 606 significantly changed practice from legacy GAAP.
 **Practical difference**: Under ASC 606, a contractor might recognize some revenue from a claim earlier than under SOP 81-1 if the claim is well-supported and constrained appropriately. However, many contractors still take a conservative approach and do not include claim revenue until resolution is near-certain.
 
 **Unapproved Change Orders**:
-- If the scope change is approved but pricing is not agreed: Include the cost component with reasonable certainty; constrain the profit margin until pricing is resolved.
-- If neither scope nor pricing is approved: Generally constrain entirely unless there is strong evidence of eventual approval (e.g., written direction to proceed, history of approvals).
+- If the scope change is approved but pricing is not agreed: Account for the modification now. Estimate the change in transaction price as variable consideration and include the amount that passes the constraint. In practice that is often cost recovery first, with margin added as pricing firms up, but ASC 606 sets no cost-only rule.
+- If neither scope nor pricing is approved: First ask whether there is an enforceable right to the change under the contract or applicable law (e.g., written direction to proceed, a changes clause). If not, there is no modification to account for yet and no revenue. If so, include only what passes the constraint.
 
 > **Exam Alert**: Distinguish between (a) approved change orders with agreed pricing, (b) approved scope/unapproved pricing, and (c) fully unapproved changes. Each has a different revenue impact under ASC 606.
 
@@ -287,17 +289,34 @@ This is where ASC 606 significantly changed practice from legacy GAAP.
 
 ### Uninstalled Materials
 
-**Definition**: Materials that have been purchased and delivered to the job site (or to the contractor's warehouse for the job) but have NOT yet been installed or used in the project.
+**Definition**: Materials that have been purchased for the project and delivered to the customer's site but have NOT yet been installed or used.
 
 **Issue**: Should these costs be included in the cost-to-cost calculation of % complete?
 
-**ASC 606 Guidance**: If the uninstalled materials are **not significant to the performance obligation** and no margin is added to the materials, the entity may recognize revenue for the cost of the uninstalled materials as a component of the cost incurred to date. However, if the uninstalled materials are **significant**, including them in % complete would overstate progress.
+**First question: who controls the materials?** If they sit in the contractor's own warehouse or yard and control has not passed to the customer, they are **inventory**. No revenue and no cost of revenue is recognized for them, even at zero margin.
 
-**Practical approach**: Many contractors exclude significant uninstalled materials from the % complete numerator (costs incurred) AND the denominator (total estimated costs), essentially neutralizing their impact on the measure of progress. Revenue equal to the cost of the materials (zero margin) may be recognized.
+**ASC 606 Guidance (ASC 606-10-55-21)**: If control has passed, the cost normally counts in cost-to-cost. An adjustment is appropriate when, at contract inception, ALL four conditions are expected to be met:
 
-**Example**: A mechanical contractor orders $2 million of HVAC equipment for a $10 million project. The equipment is delivered to the job site in Month 2 but won't be installed until Month 8. If included in costs incurred, the % complete would jump artificially. The contractor should exclude the $2M from both the numerator and denominator of the cost-to-cost calculation until installation begins.
+1. The good is not distinct
+2. The customer is expected to obtain control of it significantly before receiving the related installation services
+3. Its cost is significant compared with total expected costs
+4. The contractor buys it from a third party and is not significantly involved in designing and manufacturing it
 
-> **Exam Alert**: Uninstalled materials is a favorite exam topic. Remember the key principle: including significant uninstalled materials in % complete distorts the measure of progress. The exam may give you a WIP schedule and ask you to adjust for uninstalled materials.
+**The adjustment**: Remove the material cost from costs incurred, from total estimated costs, AND from the transaction price. Then recognize revenue equal to the material cost (zero margin). Excluding the cost and recognizing zero margin are two halves of one method, not alternatives.
+
+**Example**: A mechanical contractor has a $10,000,000 contract with $8,000,000 of expected costs, including $2,000,000 of purchased HVAC equipment. The equipment reaches the job site in Month 2 but won't be installed until Month 8. Other costs to date are $1,200,000. All four conditions are met.
+
+```
+Without adjustment: % = $3,200,000 / $8,000,000 = 40%; revenue = $4,000,000; profit = $800,000
+
+With adjustment:
+  % complete = $1,200,000 / ($8,000,000 - $2,000,000)              = 20%
+  Revenue    = 20% x ($10,000,000 - $2,000,000) + $2,000,000       = $3,600,000
+  Costs      = $1,200,000 + $2,000,000                             = $3,200,000
+  Profit                                                           = $400,000
+```
+
+> **Exam Alert**: Uninstalled materials is a favorite exam topic. Remember the key principle: including significant uninstalled materials in % complete distorts the measure of progress. If you adjust, adjust the numerator, the denominator, and the price. The exam may give you a WIP schedule and ask you to adjust for uninstalled materials.
 
 ---
 
@@ -305,7 +324,7 @@ This is where ASC 606 significantly changed practice from legacy GAAP.
 
 **Rule**: When the total estimated costs to complete a contract exceed the total estimated transaction price, the **entire loss must be recognized immediately** in the period it is identified, regardless of the stage of completion.
 
-This is not new to ASC 606 -- the same rule existed under SOP 81-1. But it is critical and heavily tested.
+This rule is not in ASC 606 itself. It carried over from SOP 81-1 and now lives in **ASC 605-35-25-45 to 25-47**. When testing for a loss, estimate the price under ASC 606 but without applying the variable-consideration constraint. The rule is critical; know it cold.
 
 **Calculation**:
 
@@ -324,10 +343,11 @@ If estimated loss is positive:
 - Estimated loss = $5,300,000 - $5,000,000 = **$300,000**
 - Even though the contractor is only 40% complete, the ENTIRE $300,000 loss is recognized immediately
 - Previously recognized profit must also be reversed
+- At 40% complete, $120,000 of the loss (40%) comes through normal cost-to-cost, so the separate loss provision (accrued liability) is the remaining 60%, or $180,000. Together they equal $300,000. Accruing a $300,000 provision on top of the $120,000 would double count
 
 The loss provision appears on the balance sheet as an addition to overbillings or a reduction in underbillings.
 
-> **Exam Alert**: Loss contract recognition is tested almost every exam. Remember: the FULL loss is recognized immediately, not proportionally. If a question asks "how much loss to recognize in the current period," the answer includes the reversal of any previously recognized profit PLUS the full estimated loss.
+> **Exam Alert**: Remember: the FULL loss is recognized immediately, not proportionally. If a question asks "how much loss to recognize in the current period," the answer includes the reversal of any previously recognized profit PLUS the full estimated loss.
 
 **Common Mistake**: Recognizing only the "current period's share" of the loss. Wrong. The entire estimated loss is recognized in the period it becomes evident, even if the contract is only 10% complete.
 
@@ -341,7 +361,7 @@ The loss provision appears on the balance sheet as an addition to overbillings o
 |-------|-------------------|-------------------|
 | Framework | Industry-specific | Principles-based, all industries |
 | Primary method | Percentage-of-completion | Cost-to-cost input method (similar outcome) |
-| Alternative method | Completed-contract | No equivalent (must use over-time if criteria met) |
+| Alternative method | Completed-contract | No equivalent (over time if any criterion is met; otherwise point in time) |
 | Change orders | Specific guidance for approved/unapproved | Variable consideration with constraint |
 | Claims | Four strict criteria | Variable consideration with constraint |
 | Combining contracts | Limited guidance | Three explicit criteria |
@@ -366,7 +386,7 @@ The **Work-in-Progress (WIP) schedule** is the single most important financial d
 
 **Why This Matters**: Bonding companies determine bonding capacity primarily from the WIP schedule and the balance sheet. Errors or manipulation in the WIP schedule directly affect a contractor's ability to obtain surety bonds. Every user of a contractor's financial statements looks at the WIP first.
 
-> **Exam Alert**: WIP-related calculations are the most frequently tested items on the entire CCIFP exam. You will see multiple WIP calculation questions. Practice until you can complete a WIP schedule quickly and accurately.
+> **Exam Alert**: WIP calculations draw on both of the two largest exam domains, so expect them. Practice until you can complete a WIP schedule quickly and accurately.
 
 ---
 
@@ -456,13 +476,13 @@ Over-billing (liability) = Billings - Earned Revenue   (when positive)
 
 **Fade Calculation**:
 ```
-Fade = Current Period Estimated Total Gross Profit - Prior Period Estimated Total Gross Profit
+Fade = Prior Period Estimated Total Gross Profit - Current Period Estimated Total Gross Profit
 
-If negative: profit has deteriorated (positive fade / unfavorable)
-If positive: profit has improved (negative fade / favorable)
+If positive: profit has deteriorated (profit fade / unfavorable)
+If negative: profit has improved (profit gain / favorable)
 ```
 
-*Note: terminology varies. Some practitioners call deteriorating profit "positive fade" because the fade number is positive when measured as a loss. Others use "unfavorable fade." Know the concept regardless of terminology.*
+*Note: terminology varies. This guide subtracts current from prior, so a positive number means lost profit. Others subtract the other way and show fade as a negative number. In everyday use "fade" alone means deterioration, and improvement is called "gain." Read the question's sign convention, and state your answer as "unfavorable" or "favorable."*
 
 > **Exam Alert**: Be ready to calculate fade from one period to the next and explain its significance. Bonding companies care deeply about fade.
 
@@ -479,11 +499,11 @@ The WIP schedule drives several critical financial statement items:
 | Under-billings | Current asset on the balance sheet |
 | Over-billings | Current liability on the balance sheet |
 | Loss provisions | Additional liability; reduces income |
-| Retention | Receivable (may be current or long-term) |
+| Retention | Part of the contract asset/liability while conditional; a receivable once only time must pass |
 
 **WIP also affects**:
-- **Working capital**: Over-billings reduce working capital; under-billings increase it
-- **Current ratio**: Same directional impact as working capital
+- **Working capital**: Under-billings add a current asset and over-billings add a current liability. But billing ahead also adds an equal receivable or cash, so over-billing by itself does not shrink working capital; spending that cash elsewhere, or losing margin, does. Sureties often discount unsupported under-billings
+- **Current ratio**: Over-billing raises current assets and current liabilities by the same amount, which pulls a ratio above 1.0 down toward 1.0
 - **Debt-to-equity**: Through net income impact
 - **Revenue trends**: Period-over-period revenue recognition patterns
 
@@ -499,16 +519,17 @@ Surety companies use a formula (varies by surety) that considers:
 4. **Backlog** (uncompleted contract values from WIP)
 5. **Fade** (estimate reliability)
 
-**The general bonding capacity formula** (simplified):
+**Common rules of thumb** (illustrative; each surety sets its own):
 ```
-Bonding Capacity = (Working Capital x Multiplier) + (Net Worth x Multiplier)
+Working capital test:  Adjusted Working Capital x about 10 (single job), x 10-20 (aggregate)
+Net worth test:        Adjusted Net Worth x about 10 (aggregate)
 
-Where multipliers typically range from 10x-20x depending on the contractor's track record
+The LOWER aggregate result usually governs. Do not add the two together.
 ```
 
 **How WIP manipulation affects bonding**:
 - Understating costs to complete → inflates gross profit → inflates net worth → inflates bonding capacity (dangerous and fraudulent)
-- Front-loading billings → increases cash but creates large overbillings → may not help working capital depending on surety analysis
+- Front-loading billings → increases cash but creates large overbillings → does not increase working capital, because the liability offsets the cash
 - Understating under-billings → understates assets → understates working capital
 
 > **Exam Alert**: Understand the relationship between WIP, working capital, net worth, and bonding capacity. The exam tests this conceptually, not with specific surety formulas.
@@ -613,62 +634,6 @@ Profit recognized to date = 37.5% x $800,000 = $300,000 ✓
 **Calculations**:
 
 ```
-Step 1: Determine if the contract is profitable
-         Total estimated costs: $5,800,000
-         Contract price: $5,000,000
-         Estimated LOSS: $5,800,000 - $5,000,000 = $800,000
-
-Step 2: The FULL $800,000 loss must be recognized.
-
-Step 3: Determine the adjustment needed this period
-         Previously recognized profit: $400,000
-         Total estimated loss: $800,000
-         Current period adjustment: -$400,000 (reversal) + -$800,000 (full loss)
-
-         Wait -- let's think about this more carefully:
-
-         Total profit/loss to recognize to date = -$800,000 (full loss)
-         Previously recognized profit = $400,000
-         Current period impact = -$800,000 - $400,000 = -$1,200,000
-
-         Actually, the correct approach:
-         Earned revenue to date = $5,000,000 - $800,000 loss provision adjustment
-
-         Let me recalculate using the standard method:
-
-         % Complete = $3,000,000 / $5,800,000 = 51.7%
-         Earned Revenue (before loss provision) = 51.7% x $5,000,000 = $2,586,207
-         Gross Profit at % complete = $2,586,207 - $3,000,000 = -$413,793
-
-         But we must recognize the FULL loss of $800,000.
-         The loss recognized beyond the proportional loss:
-         Additional loss provision = $800,000 - $413,793 = $386,207
-
-         Total loss in current period = $800,000 total loss - (-$400,000 prior profit reversed)
-         Actually, let's simplify:
-
-         Total cumulative P&L to date = -$800,000 (must recognize full loss)
-         Prior periods P&L recognized = +$400,000
-         Current period P&L = -$800,000 - $400,000 = -$1,200,000
-
-Step 4: Over/Under Billing
-         Earned revenue on a loss contract:
-         Costs incurred + recognized profit (or - recognized loss)
-         = $3,000,000 + (-$800,000) = $2,200,000
-
-         Wait -- let's use the cleaner approach:
-         On a loss contract, earned revenue to date = Costs incurred to date - Loss provision
-         for the uncompleted portion.
-
-         Proportional revenue = 51.7% x $5,000,000 = $2,586,207
-         But total project revenue = $5,000,000 and total costs = $5,800,000
-         Loss provision for remaining work = ($5,800,000 - $3,000,000) - ($5,000,000 - $2,586,207)
-                                           = $2,800,000 - $2,413,793 = $386,207
-```
-
-Let me present the loss contract example more clearly:
-
-```
 LOSS CONTRACT CALCULATION:
 
 Contract price:                    $5,000,000
@@ -685,7 +650,8 @@ Cost of revenue to date:            $3,000,000
 Gross loss at % complete:             ($413,793)
 
 PLUS: provision for remaining loss:
-  Total loss ($800,000) - loss at % ($413,793) = ($386,207) additional provision
+  Total loss $800,000 - loss at % complete $413,793 = $386,207 provision
+  Check: $800,000 x (1 - 51.72%) = $386,207
 
 Total loss recognized to date:        ($800,000)
 
@@ -704,7 +670,7 @@ Over/Under Billing:
 
 **Key Takeaway**: The contractor must take a $1,200,000 hit to income in the current period: $400,000 to reverse previously recognized profit PLUS the $800,000 total estimated loss. This is the "recognize the full loss immediately" principle in action.
 
-> **Exam Alert**: On a loss contract, the total estimated loss is recognized immediately, even if the project is only partially complete. The current period charge equals the total estimated loss minus (or plus) any previously recognized profit (or loss). Practice this type of calculation -- it will appear on the exam.
+> **Exam Alert**: On a loss contract, the total estimated loss is recognized immediately, even if the project is only partially complete. The current period charge equals the total estimated loss minus (or plus) any previously recognized profit (or loss). Practice this type of calculation until it is routine.
 
 ---
 
@@ -750,18 +716,19 @@ Over/Under Billing:
 
 ### Joint Ventures
 
-Construction joint ventures (JVs) are common when projects are too large, complex, or risky for a single contractor. The accounting depends on the structure.
+Construction joint ventures (JVs) are common when projects are too large, complex, or risky for a single contractor. The accounting depends on the structure and on who has control. Test for consolidation first (see ASC 810 below); the other methods apply only when no partner has a controlling financial interest.
 
 #### Types of JV Structures
 
 | Structure | Description | Accounting Method |
 |-----------|-------------|-------------------|
 | **Undivided interest** | Each venturer owns a proportionate share of assets and is liable for a proportionate share of obligations | Proportionate consolidation (each venturer records its share of assets, liabilities, revenues, and expenses on its own financial statements) |
-| **Corporate JV / LLC** | A separate legal entity is created | Equity method (investment shown as single line item on the balance sheet; share of income on the income statement) |
+| **Corporate JV** | A separate corporation is created | Equity method (investment shown as single line item on the balance sheet; share of income on the income statement) |
+| **LLC JV** | A separate LLC is created | Depends on the LLC's terms. An LLC that keeps a specific ownership (capital) account for each member is generally analyzed like a partnership, so a contractor may be able to use proportionate consolidation; otherwise it is analyzed like a corporation (equity method) |
 | **Controlling interest JV** | One venturer has a controlling financial interest | Full consolidation by the controlling venturer |
 
 **Proportionate Consolidation**:
-- Applicable to unincorporated JVs (general partnerships, undivided interests)
+- Available to investors in unincorporated construction JVs (general partnerships, undivided interests, and LLCs that are partnership-like) that would otherwise use the equity method
 - Each venturer records its percentage share of all JV assets, liabilities, revenues, and expenses
 - Results in higher reported revenue and assets than the equity method
 - Allowed under construction industry practice (ASC 810-10-45-14)
@@ -772,7 +739,7 @@ Construction joint ventures (JVs) are common when projects are too large, comple
 - Share of JV income shown as a single line on the income statement
 - Does NOT gross up revenue or assets
 
-**Why This Matters**: The method chosen significantly affects a contractor's financial statements and, consequently, bonding capacity. Proportionate consolidation shows higher revenue and higher assets, which may support higher bonding limits.
+**Why This Matters**: The method chosen significantly affects a contractor's financial statements and, consequently, bonding capacity. Proportionate consolidation shows higher revenue and higher assets, but net income and equity are the same as under the equity method, and sureties look through to the JV's WIP either way.
 
 > **Exam Alert**: Know when each method applies and how each affects the financial statements. The exam commonly presents a JV scenario and asks which method to use, or asks how a JV affects revenue or total assets.
 
@@ -784,7 +751,7 @@ Construction joint ventures (JVs) are common when projects are too large, comple
 
 Covered in detail under ASC 606 above. Key additional points:
 
-- **Stored materials**: Materials stored off-site (at a warehouse or supplier) require even more scrutiny. Some contracts allow billing for stored materials; the key question is whether the contractor has title and risk of loss.
+- **Stored materials**: Materials stored off-site (at a warehouse or supplier) require even more scrutiny. Some contracts allow billing for stored materials, but being allowed to bill is not the revenue test. The key question is whether **control** (title, risk of loss, possession, ability to redirect) has passed to the customer. If not, it is inventory.
 - **Impact on % complete**: If significant uninstalled materials are included in costs incurred, the % complete will be artificially high. This overstates revenue and profit.
 - **Surety concern**: Sureties are wary of large material purchases near period-end that inflate % complete.
 
@@ -811,16 +778,16 @@ Covered in detail under ASC 606 above. Key additional points:
 **Definition**: A percentage of each progress billing (typically 5-10%) that the owner withholds until the project reaches substantial completion or final completion.
 
 **Accounting Treatment**:
-- **Receivable**: Retention is recorded as a receivable (contract asset) at the time it is billed
-- **Classification**: Often classified as a non-current asset if not due within 12 months (e.g., on a 3-year project, retention billed in Year 1 won't be collected until Year 3)
+- **Contract asset or receivable?** If the right to retention still depends on something other than time (more work, completion, acceptance), it is part of the contract's **net contract asset or liability**, even though it has been billed. Once only the passage of time is required, it is a **receivable** (ASC 606-10-45-1 to 45-4; [FASB staff educational paper on retainage, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf))
+- **Classification**: Non-current if not due within 12 months or the operating cycle, if longer. Many contractors use a contract-length operating cycle, keep retention in current assets, and disclose amounts due after one year
 - **Impairment**: Retention receivables must be assessed for impairment under ASC 326 (CECL). If the owner is in financial difficulty, a provision may be needed.
 - **Subcontractor retention**: The contractor holds retention from subcontractors, creating a retention payable (current or non-current liability)
 
 **Cash Flow Impact**: Retention significantly affects contractor cash flow. A $10 million project with 10% retention means $1 million is held back throughout the project.
 
-**Netting**: Retention receivable (from the owner) and retention payable (to subcontractors) should NOT be offset on the balance sheet unless there is a legal right of offset. They are typically shown separately.
+**Netting**: Conditional retention and over-billing on the **same** contract are netted into one contract position. But retention due from the owner and retention payable to subcontractors should NOT be offset on the balance sheet unless there is a legal right of offset. They are typically shown separately.
 
-> **Exam Alert**: Know the balance sheet classification of retention (current vs. non-current), the difference between retention receivable and retention payable, and that they should not be netted.
+> **Exam Alert**: Know the balance sheet classification of retention (current vs. non-current), the difference between retention receivable and retention payable, and that the two should not be netted against each other.
 
 ---
 
@@ -833,10 +800,10 @@ Covered in detail under ASC 606 above. Key additional points:
   1. Relate directly to a contract
   2. Generate or enhance resources that will be used to satisfy performance obligations
   3. Are expected to be recovered
-- If all three criteria are met: **capitalize** as a contract asset and amortize over the contract term (typically using the same measure of progress as revenue)
+- If all three criteria are met: **capitalize** as an asset (a contract cost asset, shown separately from contract assets) and amortize over the contract term (typically using the same measure of progress as revenue)
 - If criteria are NOT met: **expense** as incurred
 
-**Construction Application**: Most mobilization costs for a specific contract meet all three criteria and are capitalized. General mobilization costs not tied to a specific contract are expensed.
+**Construction Application**: Costs that set up for future work on a specific contract often meet all three criteria. Ordinary job costs of work already performed do not; they are expensed as incurred (ASC 340-40-25-8). General mobilization costs not tied to a specific contract are expensed.
 
 ---
 
@@ -845,9 +812,10 @@ Covered in detail under ASC 606 above. Key additional points:
 **Definition**: Costs incurred before a contract is awarded, such as bid preparation, estimating, architectural/engineering work, and legal fees.
 
 **Accounting Treatment**:
-- **Costs to obtain a contract** (ASC 340-40-25-1): Incremental costs of obtaining a contract (costs that would not have been incurred if the contract had not been obtained) are capitalized if the entity expects to recover them. Example: commissions, bonding fees for bid bonds.
-- **Costs NOT incremental**: General estimating and bidding costs are expensed as incurred because they would be incurred regardless of whether the contract is won.
-- **If the contract is NOT obtained**: All pre-contract costs are expensed immediately.
+- **Costs to obtain a contract** (ASC 340-40-25-1): Incremental costs of obtaining a contract (costs that would not have been incurred if the contract had not been obtained) are capitalized if the entity expects to recover them. Example: a commission or success fee paid only if the contract is won.
+- **Costs NOT incremental**: General estimating and bidding costs are expensed as incurred because they would be incurred regardless of whether the contract is won. The same goes for bid bond fees and for legal fees to negotiate or draft the contract, unless the cost is payable only on winning or can be charged to the customer regardless.
+- **Pre-award work on a specifically anticipated contract** (e.g., early engineering): May be capitalized as a fulfillment cost if it meets the three criteria in ASC 340-40-25-5.
+- **If the contract is NOT obtained**: Any capitalized pre-contract costs are written off immediately.
 
 > **Exam Alert**: The key distinction is between incremental costs (capitalize if contract is obtained) and non-incremental costs (expense always). Bid preparation costs are typically NOT incremental (you'd prepare the bid regardless).
 
@@ -858,8 +826,8 @@ Covered in detail under ASC 606 above. Key additional points:
 This ASC topic covers two categories:
 
 **Costs to Obtain a Contract**:
-- Capitalize: Incremental costs expected to be recovered (e.g., sales commissions, bid bond costs)
-- Expense: Non-incremental costs (e.g., general marketing, estimating department salaries)
+- Capitalize: Incremental costs expected to be recovered (e.g., sales commissions or success fees)
+- Expense: Non-incremental costs (e.g., general marketing, estimating department salaries, bid bond fees)
 - Practical expedient: If the amortization period would be one year or less, may expense immediately
 
 **Costs to Fulfill a Contract**:
@@ -903,14 +871,14 @@ Understanding ASC 606 and understanding WIP schedules are both necessary — but
 | **Step 4: Allocate transaction price** | Rarely affects WIP for single-PO contracts. For multiple POs, may require separate revenue tracking. |
 | **Step 5: Recognize revenue** (input method) | Drives **% Complete**, **Earned Revenue**, and **Gross Profit** columns. |
 | **Contract modification** (cumulative catch-up) | Changes Contract Price AND Total Estimated Cost → recalculates % Complete → adjusts Earned Revenue in current period. |
-| **Contract modification** (prospective) | Creates a new WIP row for the new PO, or adjusts remaining estimates only. |
+| **Contract modification** (prospective) | Separate contract → new WIP row. Distinct work not at standalone price → prior revenue stays put and remaining price is spread over remaining work. |
 | **Loss contract identified** | Total Estimated Cost exceeds Contract Price → **Provision for Loss** recognized immediately for the FULL loss. |
-| **Uninstalled materials** | Excluded from **Costs to Date** in the % Complete numerator (or recognized at zero margin). |
-| **Variable consideration constrained** | Excluded from **Contract Price** until highly probable → reduces Earned Revenue and may increase Under-Billing. |
+| **Uninstalled materials** | If the ASC 606-10-55-21 conditions are met: excluded from **Costs to Date**, **Total Estimated Cost**, and **Contract Price** when computing % Complete, with revenue recognized equal to their cost (zero margin). |
+| **Variable consideration constrained** | Excluded from **Contract Price** until it is probable that a significant reversal will not occur → lowers Earned Revenue, which reduces Under-Billing or increases Over-Billing. |
 
-**How to use this on the exam:** When you see a scenario with a contract modification, change order, or claim, mentally walk through: (1) How does this change the transaction price? (2) How does this change total estimated cost? (3) Recalculate % complete. (4) What's the new earned revenue? (5) Compare to billings for over/under. This 5-step mental process will answer 80% of Domain 2 calculation questions.
+**How to use this on the exam:** When you see a scenario with a contract modification, change order, or claim, mentally walk through: (1) How does this change the transaction price? (2) How does this change total estimated cost? (3) Recalculate % complete. (4) What's the new earned revenue? (5) Compare to billings for over/under. This walk-through handles most WIP calculation questions.
 
-> **Exam Alert**: The most common trap is changing one variable without recalculating the others. A change order that adds $500K to contract price AND $400K to estimated costs changes BOTH the numerator ratio and the total earned revenue. Candidates who only adjust one side get the wrong answer.
+> **Exam Alert**: The most common trap is changing one variable without recalculating the others. A change order that adds $500K to contract price AND $400K to estimated costs changes BOTH % complete (through total estimated cost) and the price that % complete is applied to. Candidates who only adjust one side get the wrong answer.
 
 ---
 
@@ -922,7 +890,7 @@ Understanding ASC 606 and understanding WIP schedules are both necessary — but
 |------|---------------|-------|
 | Costs and estimated earnings in excess of billings (under-billings) | Current asset | Contract asset per ASC 606 |
 | Billings in excess of costs and estimated earnings (over-billings) | Current liability | Contract liability per ASC 606 |
-| Retention receivable | Current or non-current asset | Based on expected collection timing |
+| Retention | Current or non-current asset | Conditional: within the contract asset/liability. Unconditional: receivable. Timing based on expected collection and operating cycle |
 | Retention payable | Current or non-current liability | Based on expected payment timing |
 | Equipment (owned) | Non-current asset (PP&E) | Depreciated per ASC 360 |
 | Equipment under finance lease | Non-current asset (right-of-use) | Per ASC 842 |
@@ -968,6 +936,8 @@ Required disclosures include:
 4. **Remaining performance obligations**: Aggregate transaction price allocated to unsatisfied (or partially unsatisfied) performance obligations and when the entity expects to recognize that revenue (practical expedient available for contracts with expected duration of one year or less)
 5. **Significant judgments**: Methods used to recognize revenue over time, methods used to estimate variable consideration, and how the constraint is applied
 
+**Private company relief**: Nonpublic entities may omit the remaining performance obligation (backlog) disclosure entirely (606-10-50-16), skip the detailed revenue disaggregation if they still split revenue by timing of transfer and explain the economic factors (50-7), and skip most contract balance detail while still giving opening and closing balances (50-11). Sureties usually ask for backlog in the WIP schedule anyway.
+
 ---
 
 ### Going Concern Considerations for Contractors
@@ -987,8 +957,8 @@ Contractors face unique going concern risks:
 
 | Ratio | WIP Impact |
 |-------|-----------|
-| **Current ratio** | Under-billings increase current assets; over-billings increase current liabilities |
-| **Working capital** | Same directional impact as current ratio |
+| **Current ratio** | Under-billings increase current assets; over-billings increase current liabilities (and, on the other side, cash or receivables) |
+| **Working capital** | Changes with margin earned, not with the timing of billing |
 | **Gross profit margin** | Driven entirely by the WIP schedule's profit calculations |
 | **Revenue growth** | Revenue from WIP can fluctuate significantly based on project timing |
 | **Debt-to-equity** | Net income from WIP flows to equity; large losses reduce equity |
@@ -1000,7 +970,7 @@ Contractors face unique going concern risks:
 
 ### ASC 842: Lease Accounting
 
-**Effective**: 2022 for all entities.
+**Effective**: 2019 for calendar-year public companies; 2022 for private companies.
 
 **Key Change**: Lessees must now recognize virtually all leases on the balance sheet. Previously, operating leases were off-balance-sheet.
 
@@ -1016,14 +986,14 @@ Contractors face unique going concern risks:
 **Classification Test** (finance lease if ANY one is met):
 1. Ownership transfers at lease end
 2. Purchase option the lessee is reasonably certain to exercise
-3. Lease term is for major part of the asset's economic life
-4. Present value of lease payments is substantially all of the asset's fair value
+3. Lease term is for the major part of the asset's remaining economic life (75% or more is a reasonable approach)
+4. Present value of lease payments and lessee residual guarantees is substantially all of the asset's fair value (90% or more is a reasonable approach)
 5. The asset is so specialized that it has no alternative use to the lessor after the lease term
 
 **Construction Application**:
 - Heavy equipment leases (cranes, excavators, concrete pumps) are common
 - Short-term leases (12 months or less) have a practical expedient allowing off-balance-sheet treatment
-- Sale-leasebacks: A contractor sells owned equipment and leases it back. Under ASC 842, sale-leaseback treatment is only available if the transfer qualifies as a sale under ASC 606 (control transfers to the buyer-lessor). If not a sale, treat as a financing arrangement.
+- Sale-leasebacks: A contractor sells owned equipment and leases it back. Under ASC 842, sale-leaseback treatment is only available if the transfer qualifies as a sale under ASC 606 (control transfers to the buyer-lessor) and the leaseback is not itself a finance lease. If not a sale, treat as a financing arrangement.
 
 > **Exam Alert**: Know the five criteria for finance lease classification. Know that ALL leases (except short-term) go on the balance sheet under ASC 842. The exam may present a contractor's equipment lease and ask how it affects the balance sheet.
 
@@ -1031,7 +1001,7 @@ Contractors face unique going concern risks:
 
 ### ASC 326: Current Expected Credit Losses (CECL)
 
-**Effective**: 2023 for smaller reporting companies (many contractors).
+**Effective**: 2020 for larger SEC filers; 2023 for everyone else, including private companies (most contractors).
 
 **Key Change**: Replaced the "incurred loss" model with an "expected loss" model for recognizing credit losses on financial assets measured at amortized cost.
 
@@ -1039,11 +1009,12 @@ Contractors face unique going concern risks:
 - **Accounts receivable**: Contractors must estimate expected credit losses over the life of their receivables at inception, not wait for evidence of impairment
 - **Retention receivables**: Particularly affected because retention is collected much later than regular billings. The longer time horizon means higher expected losses.
 - **Contract assets** (under-billings): Also subject to CECL impairment assessment
-- **Notes receivable**: From JV partners, equipment sales, etc.
+- **Notes receivable**: From JV partners, equipment sales, etc. (Loans and receivables between entities under **common control** are outside CECL.)
 
 **Practical Application**:
 - Many contractors use a simplified approach: aging schedule with historical loss rates adjusted for current conditions and reasonable forecasts
 - Retention receivables may have a different (higher) expected loss rate than current billings due to the longer collection period
+- **New relief for 2026 ([ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf))**: For annual periods beginning after December 15, 2025, any entity may elect to assume that conditions at the balance sheet date will not change over the remaining life of **current** receivables and **current** contract assets from ASC 606 contracts. A nonpublic entity that makes that election may also count cash collected after year-end. Long-term retention does not qualify
 
 > **Exam Alert**: Know that CECL applies to retention receivables and contract assets, not just trade receivables. The exam may ask which financial assets are subject to CECL assessment.
 
@@ -1064,9 +1035,9 @@ Contractors face unique going concern risks:
   - Retention receivables
 - **Goodwill**: Excess of purchase price over fair value of net identifiable assets
 
-**Why This Matters**: When a construction company is acquired, the WIP schedule does NOT carry over at book value. Each contract's fair value must be assessed. A contract with a large expected profit may have an intangible asset for the backlog; a contract with an expected loss is a liability.
+**Why This Matters**: When a construction company is acquired, the buyer does not simply adopt the seller's WIP. Under **ASU 2021-08** (effective 2023 for public and 2024 for private calendar-year companies), acquired **contract assets and contract liabilities** (under- and over-billings) are measured using ASC 606, as if the buyer had originated the contracts, not at fair value. The balance is often close to the seller's, adjusted for errors and different estimates. Separately, the buyer records **intangible assets** at fair value for backlog and customer relationships, and assets or liabilities for contracts with off-market terms.
 
-> **Exam Alert**: Know that contract backlog is an identifiable intangible asset in a business combination and that in-process contracts are measured at fair value, not at historical cost-to-cost percentages.
+> **Exam Alert**: Know that contract backlog is an identifiable intangible asset in a business combination measured at fair value, while acquired contract assets and liabilities are an exception to the fair value rule and follow ASC 606 (ASU 2021-08). Older study material may still say everything is at fair value.
 
 ---
 
@@ -1084,6 +1055,8 @@ Contractors face unique going concern risks:
 - A special-purpose entity created to own a project (common in real estate development) may be a VIE
 - The contractor who controls the construction process (power) and bears the most risk (absorbs losses) is likely the primary beneficiary
 
+**Private company alternative (ASU 2018-17)**: A private company may elect not to apply the VIE model to entities under common control (e.g., the owner's separate real estate or equipment LLC) when neither the parent nor the entity is public and the company has no controlling interest under the voting model. The election covers all qualifying entities and requires added disclosures.
+
 > **Exam Alert**: VIE questions test whether you can identify the primary beneficiary. Look for who has power over significant activities AND who absorbs losses/receives benefits.
 
 ---
@@ -1099,11 +1072,11 @@ Contractors face unique going concern risks:
 | **Audit** | Reasonable (positive assurance) | Full examination including testing | "In our opinion, the financial statements present fairly..." |
 
 **Construction Context**:
-- **Bonding companies typically require audited financial statements** for contractors seeking significant bond programs. Some sureties accept reviews for smaller programs.
+- **Bonding companies typically require audited financial statements** for contractors seeking significant bond programs. Many accept reviews for smaller programs.
 - **Banks** may accept reviewed or compiled statements depending on the loan size and the contractor's relationship.
-- **The WIP schedule is always included** regardless of the service level. Even in a compilation, the CPA should understand the WIP.
+- **The WIP schedule is normally included as supplementary information** because sureties and banks ask for it. GAAP does not require it. The CPA's report should say what responsibility, if any, the CPA takes for it.
 
-> **Exam Alert**: Know which level of service sureties typically require (audit) and the key differences between compilation, review, and audit.
+> **Exam Alert**: Know which level of service sureties typically want (audit for larger programs, often a review for smaller ones) and the key differences between compilation, review, and audit.
 
 ---
 
@@ -1111,7 +1084,7 @@ Contractors face unique going concern risks:
 
 1. **Reliability**: Audited statements provide the highest level of assurance that the financial statements are materially correct
 2. **WIP scrutiny**: Auditors test the WIP schedule -- verifying cost estimates, reviewing change orders, assessing % complete
-3. **Internal controls**: The audit process evaluates internal controls over financial reporting, including job costing
+3. **Internal controls**: The auditor gains an understanding of internal controls, including job costing, and reports significant deficiencies. A private company audit does not give an opinion on controls
 4. **Going concern**: Auditors are required to evaluate whether a going concern uncertainty exists
 5. **Fraud detection**: While not the primary purpose, audit procedures are designed to detect material misstatement due to fraud
 
@@ -1119,7 +1092,7 @@ Contractors face unique going concern risks:
 
 ### Going Concern Issues Specific to Contractors
 
-Auditors must evaluate going concern for one year from the financial statement issuance date. Construction-specific indicators:
+Management (ASC 205-40) and the auditor evaluate going concern for one year from the date the statements are issued or, for private companies, available to be issued. Construction-specific indicators:
 
 - **Loss of bonding**: Inability to obtain bonds for new work
 - **Large project losses**: Especially if the contractor has thin equity
@@ -1137,7 +1110,7 @@ Auditors must evaluate going concern for one year from the financial statement i
 |------------|-------------|
 | Cost estimate revisions | Auditor determines that estimated costs to complete are understated (increases costs, reduces profit) |
 | Change order treatment | Unapproved change orders included in revenue must be constrained or removed |
-| Uninstalled materials | Materials included in % complete must be removed or adjusted |
+| Uninstalled materials | Significant materials that meet the ASC 606-10-55-21 conditions are removed from % complete; materials the customer does not yet control go to inventory |
 | Retention classification | Reclassification from current to non-current |
 | Loss contract recognition | Identification of loss contracts not recognized by management |
 | JV accounting method | Correction of JV accounting method (equity vs. proportionate consolidation) |
@@ -1243,6 +1216,8 @@ Dr. Loss on Construction Contracts              1,200,000
 
 This $1,200,000 charge represents: reversal of $400,000 previously recognized profit + $800,000 total estimated loss.
 
+*This single entry shows the net effect on income and CIP. In practice the contractor records revenue and cost of revenue at 51.72% complete as usual, then books only the remaining $386,207 as a separate provision (an added contract cost and a current liability). Do not book an $800,000 provision on top of the $413,793 loss already in the revenue calculation. Either way the balance sheet shows a net liability of $600,000.*
+
 ---
 
 ### Retention Entries
@@ -1255,6 +1230,8 @@ Dr. Accounts Receivable                      90,000
 Dr. Retention Receivable                     10,000
     Cr. Billings on Construction Contracts       100,000
 ```
+
+*For the balance sheet, retention that is still conditional on completion or acceptance is reclassified into that contract's net contract asset or liability.*
 
 **When retention is collected at project completion**:
 ```
@@ -1325,9 +1302,11 @@ Record 50% of all JV transactions on the venturer's books:
 Dr. Cash (50% of JV cash)                   XXX
 Dr. Receivables (50%)                        XXX
 Dr. CIP (50%)                               XXX
+Dr. Cost of Revenue (50%)                    XXX
     Cr. Payables (50%)                           XXX
     Cr. Billings (50%)                           XXX
     Cr. Revenue (50%)                            XXX
+    Cr. Venturer's equity in the JV              XXX
 ```
 
 ---
@@ -1455,25 +1434,19 @@ What is the % complete with and without the uninstalled materials adjustment?
 - % Complete = $5,000,000 / $9,000,000 = **55.6%**
 - Earned Revenue = 55.6% x $12,000,000 = **$6,666,667**
 
-**With adjustment** (significant uninstalled materials excluded):
+**With adjustment** (assuming the four conditions in ASC 606-10-55-21 are met): remove the materials from the numerator, the denominator, AND the transaction price, then recognize revenue equal to their cost.
 - Adjusted costs incurred = $5,000,000 - $1,500,000 = $3,500,000
 - Adjusted estimated total costs = $9,000,000 - $1,500,000 = $7,500,000
 - % Complete = $3,500,000 / $7,500,000 = **46.7%**
-- Earned Revenue from progress = 46.7% x $12,000,000 = **$5,600,000**
-- Plus: Revenue for materials at cost (zero margin) = **$1,500,000**
-- Total Earned Revenue = **$7,100,000**
-
-Wait -- that second approach needs clarification. The standard approach is:
-
-**Correct adjustment**: Remove materials from both numerator and denominator, recognize revenue equal to the cost of materials:
-- % Complete = $3,500,000 / $7,500,000 = **46.7%**
-- Revenue from performance = 46.7% x ($12,000,000 - $1,500,000) = 46.7% x $10,500,000 = **$4,900,000** (approximate)
+- Revenue from progress = 46.67% x ($12,000,000 - $1,500,000) = 46.67% x $10,500,000 = **$4,900,000**
 - Revenue from materials (at cost, zero profit) = **$1,500,000**
-- Total earned revenue = **$6,400,000** (approximate)
+- Total earned revenue = **$6,400,000**
 
-**The key exam point**: Including the uninstalled materials overstates % complete from 46.7% to 55.6%. This distorts the timing of revenue and profit recognition. The exam tests whether you know to exclude significant uninstalled materials from the cost-to-cost calculation.
+**Effect on profit to date**: $6,666,667 - $5,000,000 = $1,666,667 without the adjustment, vs. $6,400,000 - $5,000,000 = **$1,400,000** with it.
 
-**Simplified exam answer**: Without adjustment, % complete = 55.6%. With proper adjustment for uninstalled materials, % complete = 46.7%. The 8.9% difference demonstrates why the adjustment matters -- it prevents premature profit recognition.
+**Common trap**: Applying 46.7% to the full $12,000,000 price and then adding $1,500,000 (which gives $7,100,000) counts the materials' revenue twice.
+
+**Simplified exam answer**: Without adjustment, % complete = 55.6%. With proper adjustment, % complete = 46.7%. The 8.9-point difference shows why the adjustment matters -- it prevents premature profit recognition.
 </details>
 
 ---
@@ -1502,12 +1475,12 @@ Under ASC 606, variable consideration (including unapproved change orders) is in
 
 ### Question 7: Joint Venture Accounting
 
-A contractor has a 40% interest in an incorporated joint venture (LLC). The JV reports $10,000,000 in revenue and $2,000,000 in net income for the year. How does the contractor report this on its financial statements?
+A contractor has a 40% interest in an incorporated joint venture (a corporation). The JV reports $10,000,000 in revenue and $2,000,000 in net income for the year. How does the contractor report this on its financial statements?
 
 <details>
 <summary>Answer</summary>
 
-**Answer**: The contractor uses the **equity method** because this is an incorporated entity (LLC) where the contractor does not have a controlling interest but has significant influence (40%).
+**Answer**: The contractor uses the **equity method** because this is a corporation where the contractor does not have a controlling interest but has significant influence (40%).
 
 **Financial Statement Impact**:
 
@@ -1524,7 +1497,7 @@ A contractor has a 40% interest in an incorporated joint venture (LLC). The JV r
 - All assets, liabilities, and expenses at 40%
 - Much higher reported revenue and total assets
 
-**Exam Tip**: The entity structure determines the method. Incorporated = equity method (unless control exists). Unincorporated = proportionate consolidation.
+**Exam Tip**: The entity structure determines the method. Check control first (control = consolidate). Without control: corporation = equity method; unincorporated construction JV = proportionate consolidation is allowed. An LLC can fall on either side, depending on whether it keeps partnership-style capital accounts for each member.
 </details>
 
 ---
@@ -1629,15 +1602,16 @@ The design is distinct because the customer can benefit from it independently (t
 **Revenue Recognition**:
 - Design ($3,000,000): Recognized over time as design services are performed (likely output method based on milestones or input method based on hours)
 - Construction ($17,000,000): Recognized over time using cost-to-cost method
+- (This assumes the stated prices equal relative standalone selling prices. If not, reallocate the $20,000,000.)
 
-**Contrast**: If the design could NOT be used by another contractor (proprietary to the contractor's methods), the design and construction would likely be a single performance obligation.
+**Contrast**: If the design could NOT be used by another contractor (proprietary to the contractor's methods), the design and construction would likely be a single performance obligation. Many real design-build contracts reach that conclusion because the contractor integrates design and construction into one output, so read the facts closely.
 </details>
 
 ---
 
 ### Question 11: CECL Impact on Retention
 
-A contractor has $2,000,000 in retention receivables that will be collected over the next 1-3 years. Historical loss data shows a 2% loss rate on retention. Current economic conditions suggest a higher risk of owner defaults. The contractor estimates a 3.5% expected loss rate. What is the CECL provision?
+A contractor has $2,000,000 in retention receivables that will be collected over the next 1-3 years. Historical loss data shows a 2% loss rate on retention. Current economic conditions suggest a higher risk of owner defaults. The contractor estimates a 3.5% expected loss rate. What allowance for credit losses is needed (assume no existing allowance)?
 
 <details>
 <summary>Answer</summary>
@@ -1659,6 +1633,7 @@ Dr. Credit Loss Expense (Bad Debt Expense)       70,000
 - Under CECL, the provision is based on **expected losses over the life of the receivable**, not just incurred losses
 - The 3.5% rate incorporates historical experience (2%) PLUS adjustment for current conditions and reasonable forecasts
 - Retention has a longer collection period than regular receivables, so the expected loss rate is typically higher
+- The ASU 2025-05 expedient (no forecast of future conditions) covers only **current** receivables and contract assets, so it does not apply to the portion of this retention that is long-term
 - The allowance is reported as a contra-asset, reducing the net retention receivable to $1,930,000
 
 **Answer**: The CECL provision is **$70,000**, reported as an allowance for credit losses against the retention receivable.
@@ -1714,8 +1689,7 @@ A developer hires a contractor to build Phase 1 of a shopping center for $8,000,
 
 **Implications**:
 - Total transaction price: $14,000,000
-- Combined estimated costs used for a single % complete calculation
-- One WIP schedule line item (or managed as one contract with combined metrics)
+- Next, identify performance obligations in the combined contract. If the two phases are one obligation, use combined costs, a single % complete, and one WIP line. If the phases are distinct, allocate the $14,000,000 by relative standalone selling price and measure each separately
 - This prevents profit manipulation between the two phases (e.g., loading profit into Phase 1 and underpricing Phase 2)
 </details>
 
@@ -1833,7 +1807,7 @@ No -- this is NOT a loss contract. The project is profitable.
 **Additional Observations**:
 - The unapproved change order of $500,000 is fully constrained and excluded from the transaction price. If approved, a cumulative catch-up adjustment would increase revenue in the period of approval.
 - The under-billing of $520,000 means the contractor has earned more than billed -- this strains cash flow.
-- Fade analysis: Year 1 implied total profit = approximately $2,000,000 (based on $600,000/$6,600,000 margin of ~9.09%, which implies $22M x 9.09% = $2M). The Year 2 estimate still shows $2M total profit, so no fade. However, the unapproved change order costs (if any are in the $13.2M) would represent an economic loss that is not yet reflected in revenue.
+- Fade analysis: The margin recognized in Year 1 was $600,000 / $6,600,000 = 9.09%, and the margin to date is $1,320,000 / $14,520,000 = 9.09%, so there is no **margin** fade. Dollar fade can't be computed without Year 1's estimates of price and total cost. Also, the unapproved change order costs (if any are in the $13.2M) would represent an economic loss that is not yet reflected in revenue.
 </details>
 
 ---
@@ -1883,6 +1857,7 @@ Estimated Total Profit = Transaction Price - Total Estimated Costs
 
 Loss Contract Loss = Total Estimated Costs - Transaction Price
     (Recognize FULL amount immediately)
+Loss Provision (liability) = Total Loss x (1 - % Complete)
 
 Fade = Prior Period Estimated Profit - Current Period Estimated Profit
     Positive = Unfavorable (profit deteriorated)
@@ -1891,4 +1866,4 @@ Fade = Prior Period Estimated Profit - Current Period Estimated Profit
 
 ---
 
-*Last updated: March 2026. Reflects ASC 606, ASC 842, ASC 326 (CECL), and current GAAP guidance.*
+*Last Updated: December 2026. Reflects ASC 606, ASC 842, ASC 326 (CECL), and current GAAP guidance.*

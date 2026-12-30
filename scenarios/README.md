@@ -2,7 +2,9 @@
 
 > **10 detailed, multi-part scenarios** that cross multiple CCIFP exam domains. Each presents a realistic construction business situation with specific numbers, names, and details, followed by 5-8 questions covering different domains with comprehensive solutions.
 
-These scenarios simulate the kind of complex, interconnected thinking the CCIFP exam rewards. Real construction financial management never fits neatly into one domain — and neither do these problems.
+These scenarios are practice in connected thinking. The exam itself is multiple choice, so use them to test understanding, not as a model of the question format. Companies and people are fictional, and price, cost, and market figures marked "illustrative" or "estimated" are teaching inputs, not benchmarks.
+
+> **Tax year used:** unless a solution says otherwise, tax figures are for **2026**, with 2027 noted where published. Older prep material may still use the 2023 gross receipts figure ($29M) or 60% bonus depreciation (2024).
 
 **How to use these scenarios:**
 1. Read the situation carefully and note all financial data
@@ -10,16 +12,17 @@ These scenarios simulate the kind of complex, interconnected thinking the CCIFP 
 3. Identify which domain(s) each question tests
 4. Cross-reference with the domain study guides for deeper coverage
 
-**Domain Key:**
-| # | Domain |
-|---|--------|
-| 1 | General Construction Knowledge |
-| 2 | Accounting & Financial Reporting |
-| 3 | Cost Accounting & Budgeting |
-| 4 | Taxation |
-| 5 | Internal Controls & Risk Management |
-| 6 | Information Technology |
-| 7 | Management & Organization |
+**Domain Key:** the numbers below are this repo's seven *study modules*, used in the question labels. The exam uses eight official domains with different weights ([ICCIFP exam content](https://ccifp.cfma.org/examcontent)).
+
+| # | Study module | Official exam domain(s) and weight |
+|---|--------------|------------------------------------|
+| 1 | General Construction Knowledge | Background for Legal (9%) and Risk Management (13%) |
+| 2 | Accounting & Financial Reporting | Accounting and Reporting (23%); Income Recognition Methods (21%) |
+| 3 | Cost Accounting & Budgeting | Budgeting and Planning (14%) |
+| 4 | Taxation | Taxes (6%) |
+| 5 | Internal Controls & Risk Management | Risk Management (13%) |
+| 6 | Information Technology | Information Technology (7%) |
+| 7 | Management & Organization | Human Resources (7%); parts of Budgeting and Planning (14%) and Legal (9%) |
 
 ---
 
@@ -91,7 +94,7 @@ Why does Apex not carry builder's risk insurance on this project? What insurance
 
 **Solution 1 — Revenue Recognition (Domain 2):**
 
-Under ASC 606, Apex recognizes revenue over time using the input method (cost-to-cost), since the highway improvement creates an asset with no alternative use and Apex has an enforceable right to payment for performance completed to date.
+Under ASC 606, Apex recognizes revenue over time using the input method (cost-to-cost), because ODOT controls the highway as Apex builds it (ASC 606-10-25-27(b)). A contractor can also qualify when the work creates an asset with no alternative use to it and it has an enforceable right to payment for performance to date (25-27(c)).
 
 **Step 1: Calculate percent complete at end of Year 1**
 
@@ -122,7 +125,7 @@ Gross profit (Year 1):          $ 2,283,258
 Gross margin:                   11.6%
 ```
 
-Note the gross margin has dropped from the original estimate of 13.0% to 11.6% due to the cost overrun on rock removal. The revised estimated gross profit is $5,800,000 ($50,000,000 - $44,200,000), and Apex has recognized 39.37% of it = $2,283,260 (rounding difference).
+Note the gross margin has dropped from the original estimate of 13.0% to 11.6% due to the cost overrun on rock removal. The revised estimated gross profit is $5,800,000 ($50,000,000 - $44,200,000), and Apex has recognized 39.37% of it = $2,283,258. (Percentages are shown rounded; dollar amounts use the unrounded percentage.)
 
 ---
 
@@ -198,15 +201,15 @@ Under **IRC Section 460**, the percentage-of-completion method is mandatory for 
 
 2. **Type of contract:** Section 460 applies to all construction contracts, *unless* the taxpayer qualifies for the **small construction contract exception** under IRC 460(e)(1)(B).
 
-The small construction contract exception (post-TCJA, as modified) allows the completed contract method (CCM) or any other permissible method if:
-- The contract will be **completed within 2 years**, AND
-- The taxpayer's **average annual gross receipts** for the 3 prior taxable years do not exceed the threshold ($29M for 2024, adjusted for inflation annually).
+The small construction contract exception allows the completed contract method (CCM) or any other permissible method if **both** are true:
+- The contract is expected, when entered into, to be **completed within 2 years** of commencement, AND
+- The taxpayer's **average annual gross receipts** for the 3 tax years *before* the year the contract is entered into do not exceed the Section 448(c) amount: $30M for 2024, **$31M for 2025** ([Rev. Proc. 2024-40](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf)), **$32M for 2026** ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)), $33M for 2027 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)).
 
-Apex has annual revenues of ~$120M, which far exceeds the $29M threshold. Therefore, Apex **does not qualify** for the small construction contract exception and **must use PCM** for federal tax purposes on this contract.
+Apex entered this contract in 2025. Its revenues of ~$120M far exceed $31M, and the 30-month schedule fails the 2-year test on its own. Therefore, Apex **does not qualify** for the small construction contract exception and **must use PCM** for federal tax purposes on this contract.
 
-Under tax PCM, the method is sometimes called the "10% method" because taxpayers may elect to defer recognition until the year in which costs reach 10% of estimated total costs.
+Within PCM, Apex may elect the **10% method** (IRC 460(b)(5)): defer recognizing contract income and costs until the year in which costs incurred reach 10% of estimated total costs. It would not help here, because Year 1 costs are already 39.37% of the estimate.
 
-Additionally, Apex must use the **look-back method** (IRC 460(b)(2)) upon completion of the contract to compute interest on the difference between taxes paid annually and taxes that would have been paid using actual (final) percentages.
+Additionally, Apex must use the **look-back method** (IRC 460(b)(2)) upon completion of the contract to compute interest on the difference between taxes paid annually and taxes that would have been paid using the actual final contract price and costs. Interest can run in either direction and is reported on Form 8697. As an S corporation, Apex should follow the Form 8697 rules on who computes it (entity or shareholders).
 
 ---
 
@@ -240,7 +243,7 @@ Aggregate utilization:           56.7%
 
 **Concerns:**
 
-- The I-70 project represents **41.7%** of Apex's annual revenue in a single contract — this concentration risk will concern the surety.
+- The I-70 contract price equals **41.7%** of one year's revenue ($50M / $120M). Spread over 30 months it is about $20M a year, or roughly 17% of annual revenue. The surety will look at both the single-job size and the concentration.
 - At 66.7% single utilization, Apex has limited room for another large project without requesting a bonding capacity increase.
 - The cost overrun in Year 1 ($700K or 1.6% increase in estimated total costs) will be scrutinized at the next surety review. Sureties want to see contractors who are realistic in their estimating.
 
@@ -276,8 +279,10 @@ Interpretation: Negative SV means the project is **$1.5M behind schedule** in te
 
 **Estimate at Completion (EAC):**
 ```
-EAC = BAC / CPI = $43,500,000 / 1.063 = $40,922,860
+EAC = BAC / CPI = $43,500,000 / 1.0632 = $40,913,514  (unrounded CPI)
 ```
+Note that EVM percent complete (EV / BAC = $18.5M / $43.5M = 42.5%) differs from cost-to-cost (39.4%). That gap is a prompt to investigate, not an error.
+
 This performance-based EAC suggests the project could finish under the original budget of $43.5M if current cost efficiency continues — but this conflicts with the revised estimate of $44.2M, which likely reflects known future costs (remaining rock removal) that the CPI does not capture. The project team should reconcile EVM projections with bottom-up re-estimates.
 
 ---
@@ -286,7 +291,9 @@ This performance-based EAC suggests the project could finish under the original 
 
 **Why no builder's risk insurance:**
 
-Builder's risk (also called "course of construction" insurance) covers damage to a structure being built — the building itself, materials, and equipment installed in it. On a **highway project**, there is no "building" being constructed in the traditional sense. The roadway, once paved, becomes the property of ODOT. Builder's risk is designed for vertical construction (buildings, bridges) where there is a defined structure that could be damaged by fire, windstorm, or other perils.
+Builder's risk (also called "course of construction" insurance) covers damage to a structure being built — the building itself, materials, and equipment installed in it. On a **highway project**, there is no "building" being constructed in the traditional sense. Builder's risk is designed for vertical construction (buildings, bridges) where there is a defined structure that could be damaged by fire, windstorm, or other perils.
+
+Not buying it does not remove the risk: under many public contracts the contractor must repair damage to unfinished work until final acceptance. Check the contract's risk-of-loss clause and price it, especially if the job includes bridges or other structures.
 
 For highway work, the primary property risk is to **Apex's own equipment** (covered by inland marine / contractors' equipment floater) and **materials in transit or stored on-site** (also covered by inland marine or installation floater).
 
@@ -310,22 +317,28 @@ For highway work, the primary property risk is to **Apex's own equipment** (cove
 
 ### Situation
 
-**Summit Builders, LLC** is a general contractor in Nashville, Tennessee, specializing in commercial office and retail construction. Summit is taxed as a partnership (multi-member LLC). The company has been growing rapidly:
+**Summit Builders, Inc.** is a general contractor in Nashville, Tennessee, specializing in commercial office, hotel, and retail construction. Summit is a **C corporation** with a calendar tax year and two equal shareholders. The company has been growing rapidly:
 
 | Year | Gross Receipts |
 |------|---------------|
-| 2023 | $24,500,000 |
-| 2024 | $28,800,000 |
-| 2025 | $33,700,000 |
+| 2022 | $24,000,000 |
+| 2023 | $28,000,000 |
+| 2024 | $33,000,000 |
+| 2025 | $41,000,000 |
 
-Summit's **3-year average gross receipts** for 2023-2025 = ($24.5M + $28.8M + $33.7M) / 3 = **$29,000,000**.
+The test for any year uses the average of the **3 prior tax years**:
 
-The current small contractor threshold for 2025 is **$29,000,000** (adjusted annually for inflation from the base $25M set by TCJA). Summit has *just* crossed the threshold.
+| Test year | Years averaged | Average | Section 448(c) amount | Result |
+|-----------|----------------|---------|-----------------------|--------|
+| 2025 | 2022-2024 | $28,333,333 | $31,000,000 | Passes |
+| **2026** | 2023-2025 | **$34,000,000** | **$32,000,000** | **Fails** |
+
+Summit met the test through 2025. It *first fails* the test for **2026**. (2026 amount per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). An average exactly equal to the amount would still pass.)
 
 **Current Tax Methods:**
-- Revenue recognition: **Completed Contract Method (CCM)** for all long-term contracts
-- Inventory accounting: **Cash method** (no inventories, deducts materials when purchased)
-- Overall method: **Cash basis**
+- Long-term contracts: **Completed Contract Method (CCM)**
+- Materials: small-taxpayer method under Section 471(c) (no traditional inventory accounting)
+- Overall method for everything else (service work, short jobs, overhead): **Cash method**
 
 **Active Long-Term Contracts at 12/31/2025:**
 
@@ -335,29 +348,29 @@ The current small contractor threshold for 2025 is **$29,000,000** (adjusted ann
 | Midtown Retail | $5,400,000 | $4,700,000 | 40% | $1,880,000 |
 | Airport Hotel | $12,000,000 | $10,400,000 | 25% | $2,600,000 |
 
-Under CCM, Summit has recognized **zero revenue** on these contracts because none are complete.
+All three were signed in 2024 or 2025, when Summit met the gross receipts test, and each was expected to finish within 2 years. Under CCM, Summit has recognized **zero revenue** on them for tax because none are complete.
 
 **Additional Data:**
 - Summit has $2.1M in equipment loans and a $3M revolving line of credit (LOC)
-- Interest expense for 2025: $385,000
-- Summit's adjusted taxable income (ATI) before interest: $1,800,000
-- The business has 2 equal partners who each take $300,000 in guaranteed payments
+- Interest expense: $385,000
+- Summit's adjusted taxable income (ATI): $1,800,000
+- Items at 12/31/2025 on completed short jobs and service work, *not* on the three contracts above: accounts receivable **$1,150,000** (billed, not collected, not yet taxed) and unpaid bills **$780,000** (incurred, not yet deducted)
 
 ---
 
 ### Questions
 
 **Question 1 (Domain 4 — Method Change Required):**
-Now that Summit has crossed the $29M threshold, what specific tax method changes are required, and when do they take effect?
+Now that Summit fails the gross receipts test for 2026, what specific tax method changes are required, and when do they take effect?
 
 **Question 2 (Domain 4 — Form 3115):**
 What is Form 3115, and how does Summit file it to implement these changes? Is it an automatic change or does it require IRS consent?
 
 **Question 3 (Domain 4 — Section 481(a) Adjustment):**
-Calculate the Section 481(a) adjustment for the three open contracts. Explain how this adjustment works and its payment timing.
+Is there a Section 481(a) adjustment on the three open contracts? Is there one on the cash-to-accrual change? Calculate any adjustment and explain its timing.
 
 **Question 4 (Domain 7 — Cash Flow Impact):**
-Analyze the cash flow impact on Summit of switching from CCM to PCM. How should the CFO plan for this transition?
+Analyze the cash flow impact on Summit of moving new contracts to PCM while the old ones finish on CCM. How should the CFO plan for this transition?
 
 **Question 5 (Domain 4 — Section 163(j)):**
 Does the interest limitation under IRC Section 163(j) now apply to Summit? If so, what is the impact?
@@ -371,19 +384,19 @@ How does the tax method change affect Summit's GAAP financial statements? Are th
 
 **Solution 1 — Method Changes Required (Domain 4):**
 
-When Summit's 3-year average gross receipts exceed the $29M threshold, Summit **loses eligibility** for several small contractor exceptions. The changes take effect for the **first tax year following** the year in which the threshold is exceeded. Since the 3-year average using 2023-2025 crosses the threshold, the changes take effect for **tax year 2026**.
+Summit **loses eligibility** for several small-taxpayer rules in **2026**, the first tax year whose 3-prior-year average ($34M) exceeds that year's amount ($32M). Failing is measured for the current year. There is no extra one-year delay.
 
 **Required changes:**
 
-1. **Long-term contract method (IRC 460):** Summit must switch from Completed Contract Method (CCM) to the **Percentage-of-Completion Method (PCM)** for any long-term contract entered into in 2026 or later. Contracts entered into before 2026 and not yet complete may remain on CCM (the transition rule under 460(e) applies to *new* contracts).
+1. **Long-term contracts (IRC 460):** Contracts **entered into in 2026 or later** (while Summit fails the test) must use the **Percentage-of-Completion Method (PCM)**, unless another exception applies, such as the one for residential construction contracts. The exemption is tested **contract by contract, for the year the contract is entered into** ([IRC 460(e)](https://www.law.cornell.edu/uscode/text/26/460)). The three contracts signed in 2024-2025 were exempt when signed and **stay on CCM until they are completed**.
 
-   However — critically — the Section 481(a) adjustment will apply to contracts in progress at the **beginning of the year of change** (1/1/2026), requiring Summit to calculate what revenue *would have been* recognized under PCM for these contracts.
+2. **Overall accounting method (IRC 448):** Summit is a C corporation, so it can use the cash method only while it meets the gross receipts test. It must move to the **accrual method** for 2026.
 
-2. **Overall accounting method:** Summit must switch from the **cash method** to the **accrual method** for its overall accounting. The cash method is available only to taxpayers meeting the gross receipts test under IRC 448(c).
+   *Trap:* Section 448 limits the cash method for C corporations, partnerships with a C corporation partner, and tax shelters. An S corporation, or a partnership owned only by individuals, is not forced off the cash method by the gross receipts test alone, although it still loses the Section 460, 471, and 263A small-taxpayer rules.
 
-3. **Inventory method:** If Summit has inventories of materials, it can no longer use the cash method for them. However, if Summit qualifies as a "non-inventory" business (materials are purchased for specific jobs and immediately consumed), this may not require a separate change.
+3. **Inventory (IRC 471):** The simplified small-taxpayer treatment is no longer available. If Summit holds materials that are inventory, it needs an inventory method. If materials are bought for and used on specific jobs, there may be little to change.
 
-4. **UNICAP (IRC 263A):** The uniform capitalization rules now apply. Summit must capitalize certain indirect costs (insurance, taxes, depreciation) to its construction contracts rather than deducting them currently. The small business exception under 263A(i) is no longer available.
+4. **UNICAP (IRC 263A):** The small-taxpayer exception under 263A(i) is gone. Summit must review whether it has costs to capitalize outside its Section 460 contracts. Contracts on PCM follow Section 460's own cost allocation rules.
 
 ---
 
@@ -393,17 +406,17 @@ When Summit's 3-year average gross receipts exceed the $29M threshold, Summit **
 
 **Filing requirements for Summit:**
 
-1. **Type of change:** Switching from CCM to PCM and from cash to accrual are both **automatic consent** changes under Rev. Proc. 2023-34 (or successor revenue procedure). This means Summit does not need to request individual IRS approval — it files Form 3115 under the automatic change procedures.
+1. **Type of change:** The move from cash to an overall accrual method is generally an **automatic** change, if Summit meets the conditions in the IRS list of automatic changes. The list is [Rev. Proc. 2025-23](https://www.irs.gov/irb/2025-24_IRB), modified by later guidance, including [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf). The IRS replaces this list regularly, so check the current one.
 
-2. **Filing deadline:** Form 3115 is filed with the timely filed federal tax return (including extensions) for the **year of change** (2026). A copy is also filed with the IRS National Office in Ogden, UT.
+2. **Filing:** Form 3115 is attached to the timely filed federal return (including extensions) for the **year of change** (2026). A duplicate copy goes to the IRS address given in the Form 3115 instructions.
 
-3. **Separate forms or combined:** Summit may need to file multiple Forms 3115 if changing both the overall accounting method (cash to accrual) and the long-term contract method (CCM to PCM). These are different designated change numbers. The cash-to-accrual change is Change No. 233; the CCM-to-PCM change for long-term contracts is Change No. 31.
+3. **Separate changes:** Cash-to-accrual, inventory, and UNICAP changes have different designated change numbers (DCNs). Look up each in the current list. The instructions say when one form can cover several changes.
 
-4. **Designated automatic accounting method change numbers (DAAM):** Summit must identify the specific change numbers on Form 3115 to qualify for automatic consent.
+4. **User fee:** Automatic changes have **no user fee**. A non-automatic request does ($13,225 standard fee for 2026).
 
-5. **User fee:** Automatic changes filed under the revenue procedure have a reduced user fee (currently $0 for the first change in a given category, or a nominal fee for subsequent changes).
+5. **New contracts on PCM:** Whether the switch for newly signed contracts needs its own Form 3115 depends on the current list and Summit's facts. Have a tax adviser confirm this before the return is filed.
 
-**Key compliance point:** Summit must implement the change on a **cut-off basis** for certain changes (new contracts only under PCM) or with a **Section 481(a) adjustment** (for the overall method change and contracts already in progress). The Form 3115 instructions specify which approach applies to each change.
+**Key compliance point:** A taxpayer-initiated change of method for long-term contracts is made on a **cut-off basis**: only contracts entered into in or after the year of change use the new method, and **no Section 481(a) adjustment is permitted or required** ([Treas. Reg. 1.460-4(g)](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRf2be51fac065c2d/section-1.460-4)). The overall cash-to-accrual change *does* carry a Section 481(a) adjustment.
 
 ---
 
@@ -411,59 +424,35 @@ When Summit's 3-year average gross receipts exceed the $29M threshold, Summit **
 
 The **Section 481(a) adjustment** is a "catch-up" adjustment that prevents income from being permanently omitted or duplicated when a taxpayer changes accounting methods. It represents the **cumulative difference** between income as reported under the old method and income that *would have been reported* under the new method, calculated as of the **beginning of the year of change**.
 
-**Calculation for Summit (as of 1/1/2026):**
+**Part A: the three open contracts. No adjustment.**
 
-For each contract in progress, calculate revenue that *would have been recognized* under PCM through 12/31/2025:
+They remain on CCM, so nothing is omitted or duplicated. What they do hold is *deferred* profit, which Summit should track:
 
-**Riverfront Office:**
-```
-PCM Revenue = 65% x $8,200,000 = $5,330,000
-PCM Costs   = $4,615,000
-PCM Profit  = $715,000
-CCM Revenue = $0 (not complete)
-CCM Profit  = $0
-481(a) adjustment = $715,000
-```
+| Contract | Price x % complete | Costs to date | Profit deferred at 12/31/2025 | Total profit when complete |
+|----------|--------------------|---------------|-------------------------------|----------------------------|
+| Riverfront Office | $5,330,000 | $4,615,000 | $715,000 | $1,100,000 |
+| Midtown Retail | $2,160,000 | $1,880,000 | $280,000 | $700,000 |
+| Airport Hotel | $3,000,000 | $2,600,000 | $400,000 | $1,600,000 |
+| **Total** | | | **$1,395,000** | **$3,400,000** |
 
-**Midtown Retail:**
-```
-PCM Revenue = 40% x $5,400,000 = $2,160,000
-PCM Costs   = $1,880,000
-PCM Profit  = $280,000
-CCM Revenue = $0
-CCM Profit  = $0
-481(a) adjustment = $280,000
-```
+*Common wrong answer:* treating the $1,395,000 as a positive Section 481(a) adjustment spread over 4 years. Many summaries describe the CCM-to-PCM change that way. Under the cut-off rule the full $3,400,000 is taxed in the years the contracts are completed, with no 4-year spread.
 
-**Airport Hotel:**
-```
-PCM Revenue = 25% x $12,000,000 = $3,000,000
-PCM Costs   = $2,600,000
-PCM Profit  = $400,000
-CCM Revenue = $0
-CCM Profit  = $0
-481(a) adjustment = $400,000
-```
-
-**Total Section 481(a) Adjustment:**
-```
-$715,000 + $280,000 + $400,000 = $1,395,000 (positive/unfavorable)
-```
-
-**Payment timing:**
-
-A **positive** (unfavorable) Section 481(a) adjustment — meaning the taxpayer *understated* income under the old method — is spread over **4 taxable years** beginning with the year of change.
+**Part B: the cash-to-accrual change.**
 
 ```
-2026: $1,395,000 / 4 = $348,750
-2027: $348,750
-2028: $348,750
-2029: $348,750
+Receivables earned but not yet taxed:      +$1,150,000
+Expenses incurred but not yet deducted:    -$  780,000
+Section 481(a) adjustment:                 +$  370,000  (positive / unfavorable)
 ```
 
-This is a *positive* adjustment because under CCM, Summit had deferred all profit recognition. Under PCM, that profit should have been recognized as earned. The 4-year spread provides relief — Summit does not have to recognize all $1,395,000 in Year 1.
+**Timing:** a **positive** adjustment is generally taken into income ratably over **4 taxable years**, beginning with the year of change:
 
-A *negative* (favorable) adjustment would be taken entirely in Year 1. Since Summit is going from deferral (CCM) to current recognition (PCM), the adjustment is positive.
+```
+2026, 2027, 2028, 2029: $370,000 / 4 = $92,500 per year
+Federal tax at 21%:     $19,425 per year
+```
+
+A *negative* (favorable) adjustment is taken entirely in the year of change.
 
 ---
 
@@ -471,9 +460,19 @@ A *negative* (favorable) adjustment would be taken entirely in Year 1. Since Sum
 
 **The cash flow impact is significant and requires proactive planning:**
 
-1. **Accelerated tax payments:** Under CCM, Summit deferred all profit recognition until project completion. Under PCM, profit is recognized as costs are incurred. The $1,395,000 Section 481(a) adjustment plus ongoing PCM recognition will create **additional taxable income** that Summit has not previously planned for.
+1. **Bunching:** From 2026 Summit pays tax on two streams at once. The old CCM contracts are taxed in full as they finish, while new contracts are taxed as costs are incurred.
 
-2. **Quantifying the impact:** For a partnership, income flows through to partners on K-1s. Each partner's share of the $348,750 annual adjustment ($174,375 each) will increase their personal tax liability. At a combined federal/state marginal rate of ~37%, each partner faces approximately $64,500 in additional annual tax for the 4-year spread period.
+2. **Quantifying the impact** (federal tax at 21%, before state tax):
+
+   ```
+   Old CCM contracts, if all finish in 2026:   $3,400,000 x 21% = $714,000
+   Section 481(a) spread, 2026 portion:        $   92,500 x 21% = $ 19,425
+   New $10,000,000 job signed in 2026, cost
+     $8,700,000, 50% complete at year-end:     $  650,000 x 21% = $136,500
+   Total from these items:                                        $869,925
+   ```
+
+   Under CCM the $136,500 on the new job would have waited until completion.
 
 3. **Cash management strategies:**
 
@@ -481,13 +480,13 @@ A *negative* (favorable) adjustment would be taken entirely in Year 1. Since Sum
 
    - **LOC management:** Summit may need to increase its $3M revolving line of credit. The CFO should discuss the change with the bank *before* it takes effect.
 
-   - **Estimated tax payments:** Partners must adjust quarterly estimated payments (Form 1040-ES) beginning in Q1 2026 to account for the higher income.
+   - **Estimated tax payments:** Summit should re-forecast its corporate quarterly estimated payments as soon as it knows the test will be failed, using the expected completion dates of the CCM contracts.
 
    - **Contract pricing:** Going forward, Summit should factor the accelerated tax recognition into its bid pricing. Deferral under CCM was essentially an interest-free loan from the government; that benefit is now gone.
 
-   - **Guaranteed payments timing:** The partners may want to adjust the timing of their $300,000 guaranteed payments to align with estimated tax due dates.
+   - **Elections:** Ask the tax adviser about the 10% method for new PCM contracts, and budget for look-back computations (Form 8697) when they are completed.
 
-4. **Long-term planning:** If Summit's revenues dip below the threshold in a future 3-year period, it may be eligible to switch *back* to CCM (though another Form 3115 would be required). The CFO should monitor the 3-year average annually.
+4. **Long-term planning:** If Summit's 3-year average falls back to or below the indexed amount, contracts signed in that later year may qualify for an exempt method again, subject to the method-change rules. The CFO should compute next year's test every fall: the 2027 test uses 2024-2026 receipts against $33M.
 
 ---
 
@@ -495,18 +494,18 @@ A *negative* (favorable) adjustment would be taken entirely in Year 1. Since Sum
 
 **Yes, Section 163(j) now applies to Summit.**
 
-Under the Tax Cuts and Jobs Act (TCJA), IRC Section 163(j) limits the deduction for business interest expense to:
+IRC Section 163(j) limits the deduction for business interest expense to business interest income (none here) plus:
 
 ```
 Business Interest Deduction Limit = 30% of Adjusted Taxable Income (ATI)
 ```
 
-The **small business exception** exempts taxpayers whose 3-year average annual gross receipts do not exceed the Section 448(c) threshold ($29M for 2025). Since Summit has exceeded this threshold, **the exception no longer applies** beginning in 2026.
+The **small business exception** exempts taxpayers whose 3-year average annual gross receipts do not exceed the Section 448(c) amount ($32M for 2026). Summit's average is $34M, so **the exception does not apply** for 2026.
 
-**Calculation (using 2025 data for illustration):**
+**Calculation:**
 
 ```
-ATI (before interest):    $1,800,000
+ATI:                       $1,800,000
 163(j) limit (30% of ATI): $540,000
 Actual interest expense:   $385,000
 ```
@@ -515,13 +514,13 @@ In this case, Summit's interest expense ($385,000) is **below** the 30% ATI limi
 
 **However, the CFO should be concerned because:**
 
-1. **ATI definition changed in 2022:** Starting in 2022, ATI is calculated *without* adding back depreciation and amortization (pre-2022, D&A was added back). This makes ATI smaller and the limitation more likely to bite.
+1. **ATI definition:** For tax years beginning after 2024, depreciation, amortization, and depletion are **added back again** (an EBITDA-type base). They were not added back for 2022-2024 (an EBIT-type base) ([IRS Q&A](https://www.irs.gov/newsroom/questions-and-answers-about-the-limitation-on-the-deduction-for-business-interest-expense)). Use the rule for the year being tested.
 
 2. **Growth trajectory:** As Summit takes on larger projects and more equipment financing, interest expense could grow faster than ATI. A single large equipment purchase financed with debt could push Summit over the limit.
 
-3. **Interaction with PCM:** Switching to PCM will generally *increase* ATI (more income recognized currently), which paradoxically helps with the 163(j) limitation. The Section 481(a) adjustment income also increases ATI.
+3. **Interaction with PCM:** PCM on new contracts and completion of the old CCM contracts both raise taxable income, and so ATI, which helps with the limitation in those years.
 
-4. **Electing real property trade or business:** Summit could elect to be treated as an "electing real property trade or business" under 163(j)(7)(B), which exempts it from the interest limitation. However, this election requires using the **Alternative Depreciation System (ADS)** for all real property, resulting in slower depreciation deductions. The CFO should model both scenarios.
+4. **Electing real property trade or business:** Summit could elect to be treated as an "electing real property trade or business" under 163(j)(7)(B), which exempts it from the interest limitation. However, the election is generally irrevocable and requires the **Alternative Depreciation System (ADS)** for nonresidential real property, residential rental property, and qualified improvement property, which means slower depreciation and no bonus on that property. The CFO should model both scenarios.
 
 ---
 
@@ -530,18 +529,18 @@ In this case, Summit's interest expense ($385,000) is **below** the 30% ATI limi
 **Book and tax methods are independent.** The tax method change does *not* require Summit to change its GAAP financial reporting method.
 
 **Current state:**
-- **GAAP (book):** Summit should already be using **percentage-of-completion** for its financial statements under ASC 606, regardless of its tax method. ASC 606 requires revenue recognition over time for construction contracts where the contractor's performance creates an asset with no alternative use and there is an enforceable right to payment.
+- **GAAP (book):** Summit should already be using **percentage-of-completion** for its financial statements under ASC 606, regardless of its tax method. ASC 606 requires revenue over time when any one of the three criteria in 606-10-25-27 is met, and most construction contracts meet at least one. "Completed contract" is a tax method. It is not an ASC 606 option.
 - **Tax:** Summit was using CCM, which created a **book-tax difference** (temporary difference). Revenue was recognized on the books but deferred for tax.
 
 **Impact of the tax method change:**
 
-1. **Deferred tax liability reduction:** Under CCM, Summit had a **deferred tax liability** on its balance sheet because book income (PCM) exceeded tax income (CCM). Switching tax to PCM will cause this deferred tax liability to **decrease** over time as the book-tax difference unwinds.
+1. **Deferred tax liability reduction:** Under CCM, Summit had a **deferred tax liability** on its balance sheet because book income (PCM) exceeded tax income (CCM). The liability reverses as the old CCM contracts are completed. New contracts on tax PCM create a much smaller book-tax difference.
 
 2. **No income statement impact on GAAP:** The change in tax method does not affect GAAP revenue recognition. Revenue continues to be recognized under ASC 606 using the same cost-to-cost input method.
 
-3. **Tax provision impact:** The current tax provision will increase (more taxable income under PCM), while the deferred tax provision will decrease (smaller temporary difference). The net effect on total tax expense depends on the specific contract mix.
+3. **Tax provision impact:** Current tax expense rises and deferred tax expense falls by a similar amount, so total tax expense changes little at a constant tax rate. The real effect is on *cash*.
 
-4. **Note disclosure:** Summit should disclose the change in tax accounting method in the notes to its financial statements, as it affects the tax provision and deferred taxes.
+4. **Note disclosure:** Summit should make sure its income tax note reflects the change in deferred taxes and the higher cash taxes. (Deferred taxes appear on Summit's books because it is a C corporation. A partnership or S corporation generally records no entity-level federal deferred tax.)
 
 **Key concept for the exam:** Book methods (GAAP) and tax methods (IRC) are separate systems. A contractor can use PCM for books and CCM for tax (when eligible), or PCM for both. The difference creates deferred taxes. When the tax method is forced to change, it is the *deferred tax* accounts that adjust, not the GAAP revenue.
 
@@ -569,17 +568,17 @@ In this case, Summit's interest expense ($385,000) is **below** the 30% ATI limi
 
 **Billings and collections:**
 - Billings to date: $12,500,000
-- Collections to date: $11,900,000
-- Retainage held by owner: $1,260,000 (10% retention)
+- Collections to date: $11,000,000
+- Retainage held by owner: $1,250,000 (10% of billings)
 
 **How did it happen?**
 - The project superintendent, Doug Wheeler, had been submitting optimistic cost-to-complete estimates for months
 - Subcontractor costs for mechanical and electrical work came in $1.2M over the original subcontract amounts due to change orders from the sub that were not tracked
-- Liquidated damages of $500/day will begin accruing in September 2025 (project was supposed to finish in August)
+- Liquidated damages of $500/day began accruing September 1, 2025 (the project was supposed to finish in August). They are **not** in the figures above. Questions 1-3 ignore them, and Solution 4 quantifies them
 - A $350,000 claim for differing site conditions was submitted to the school district but has not been approved
 
 **Prior WIP Reports:**
-Maria realizes that the September WIP showed the project at 78% complete with a 10% gross margin — the estimate to complete was simply carried forward from the prior month without updating. The same thing happened in August.
+Maria realizes that the September WIP showed the project at 78% complete with an 11% gross margin — the estimate to complete was simply carried forward from the prior month without updating. The same thing happened in August.
 
 ---
 
@@ -617,9 +616,7 @@ Under GAAP, there is an **asymmetric** treatment of profits and losses on constr
 - **Profits** are recognized proportionally as the work progresses (percentage-of-completion under ASC 606).
 - **Losses** must be recognized **in full immediately** when the loss becomes evident, regardless of the stage of completion.
 
-This is sometimes called the **"entire loss recognition" rule**. It comes from ASC 605-35-25-45 through 25-50 (legacy guidance still applicable under ASC 606 for construction-type contracts):
-
-> *"When the current estimate of total contract costs exceeds the current estimate of total contract revenue, a provision for the entire loss on the contract shall be made."*
+This is sometimes called the **"entire loss recognition" rule**. It comes from ASC 605-35-25-45 through 25-47, the loss-provision guidance that was kept when ASC 606 replaced the rest of ASC 605-35. In plain words: once current estimates show that total contract cost will exceed total contract consideration, provide for the whole expected loss right away.
 
 The loss must be recognized in the period it is **first identified** — in this case, October 2025. Maria cannot wait until the project is complete or until a future reporting period. The loss must be recognized even though the project is not yet finished and even though costs incurred to date ($12.8M) have not yet exceeded the contract price ($14.2M).
 
@@ -633,34 +630,7 @@ This requires correcting the project's cumulative revenue and cost recognition a
 
 **Step 1: Determine what the correct cumulative figures should be.**
 
-Under the percentage-of-completion method with a loss contract, the approach is:
-
-```
-Percent complete = $12,800,000 / $15,200,000 = 84.21%
-
-Revenue to be recognized (cumulative):
-  = Cost incurred to date + Recognized portion of loss already embedded
-  Actually, for a loss contract, cumulative revenue recognized is:
-  = Contract Price x % Complete = $14,200,000 x 84.21% = $11,957,895
-
-But this understates the loss. The correct approach for a loss contract:
-
-Cumulative revenue = $12,800,000 - $1,000,000 x (1 - 84.21%)
-                   = Actually, use this formula:
-
-Earned revenue = Costs to date + Earned profit (or less earned loss)
-For a loss contract: Earned revenue = Costs to date - Total estimated loss
-                   = $12,800,000 - $1,000,000 = $11,800,000
-
-Wait — the standard approach for a loss contract is:
-
-Cumulative revenue = % Complete x Contract Price = 84.21% x $14,200,000 = $11,957,895
-Cumulative costs recognized = Costs to date = $12,800,000
-```
-
-Actually, let me use the clearest method:
-
-**For a loss contract under PCM, the entire anticipated loss must be recognized immediately.** The practical calculation:
+Revenue on a loss contract is still percent complete times contract price. The part of the loss that has not yet run through the income statement is then added as a provision.
 
 ```
 Previously recognized revenue:          $11,058,000
@@ -671,14 +641,16 @@ Correct cumulative position (October 2025):
   Percent complete: $12,800,000 / $15,200,000 = 84.21%
   Cumulative revenue (% x price): 84.21% x $14,200,000 = $11,957,895
   Cumulative costs: $12,800,000
-  Loss recognized to date (before full provision): ($842,105)
+  Loss recognized to date (before provision): ($842,105)
 
-  Plus: provision for remaining loss
-  Remaining loss = Total loss x (1 - % complete)
-                 = $1,000,000 x 15.79% = $157,895
+  Provision for remaining loss
+    = Total loss x (1 - % complete)
+    = $1,000,000 x 15.79% = $157,895
 
-  Total loss to recognize cumulatively = $1,000,000
+  Total loss recognized cumulatively = $1,000,000
 ```
+
+**Step 2: Determine the October catch-up.**
 
 **Journal Entry:**
 
@@ -695,7 +667,7 @@ Plus provision for anticipated loss on remaining work:
 
 **Entry 1 — Catch up revenue and costs:**
 ```
-Dr. Contract Receivable / CIE*          $899,895
+Dr. Contract asset / liability*         $899,895
     Cr. Contract Revenue                            $899,895
 
 Dr. Cost of Revenue                     $2,960,000
@@ -704,12 +676,12 @@ Dr. Cost of Revenue                     $2,960,000
 
 **Entry 2 — Provision for loss on uncompleted contract:**
 ```
-Dr. Loss on Construction Contracts      $157,895
+Dr. Cost of Revenue (loss provision)    $157,895
     Cr. Provision for Loss on Contracts             $157,895
         (current liability)
 ```
 
-*CIE = Costs and estimated earnings in excess of billings
+*First reduces billings in excess of costs and estimated earnings (contract liability), then creates a contract asset if earned revenue exceeds billings. The provision is presented as contract cost, not as a reduction of revenue.
 
 **Net impact on October 2025 income statement:**
 ```
@@ -739,7 +711,10 @@ This net loss is the swing from the $1,218,000 of profit previously recognized t
 | Billings (to date) | $12,500,000 |
 | **Over/(Under) Billings** | **$542,105** |
 
-The project is **overbilled** by $542,105. This is a liability on the balance sheet.
+The WIP schedule shows the project **overbilled** by $542,105. The balance sheet depends on the retainage:
+
+- **If the $1,250,000 of retainage is due with only the passage of time,** it is a receivable, and the contract liability is $542,105.
+- **If it still depends on completion or acceptance,** it is not a receivable. It is part of the contract's net position: $11,957,895 earned - $11,250,000 billed and unconditional = a **contract asset of $707,895** ([FASB staff paper, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf)).
 
 Additionally, the **Provision for Loss on Contracts** of $157,895 appears as a separate current liability.
 
@@ -762,7 +737,7 @@ The $1.2M in sub change orders were not captured in the job cost system. This is
 The percent-complete figure was derived solely from cost-to-cost. If someone had walked the job and estimated physical completion, the discrepancy would have been obvious. **Control that should exist:** Monthly job site visits by someone from accounting or senior management, comparing physical progress to reported financial progress.
 
 **Failure 5: Liquidated damages not accrued.**
-The project was past the contractual completion date (August 2025) with $500/day in LDs accruing, yet this was not reflected in the cost estimate. **Control that should exist:** The project schedule should be linked to the cost projection. When a project falls behind schedule and LDs are in the contract, the estimated cost to complete must include the LD exposure.
+The project was past the contractual completion date (August 2025) with $500/day in LDs accruing, yet this was not reflected in the cost estimate. **Control that should exist:** The project schedule should be linked to the cost projection. When a project falls behind schedule and LDs are in the contract, the forecast must include the LD exposure. Under ASC 606, LDs are variable consideration that **reduces the transaction price**; they are not a job cost. Exposure here from September 1, 2025 through February 28, 2026 is 181 days x $500 = **$90,500**. Unless Ironclad has a sound basis to expect relief, the expected loss is about $1,090,500, not $1,000,000.
 
 **Failure 6: Lack of exception reporting.**
 The WIP review process did not have triggers for automatic escalation — such as flagging any project where margin drops below a threshold, costs exceed budget by more than X%, or the schedule falls behind by more than Y days.
@@ -860,15 +835,15 @@ Under ASC 606, the $350,000 differing site conditions claim is treated as **vari
    - Has the claim been submitted? Yes.
    - Has the owner acknowledged liability? Not indicated — it has "not been approved."
    - Is there a legal basis? Differing site conditions claims generally have a legal basis under most construction contracts (particularly public contracts with DSC clauses).
-   - What is the likelihood of collection? Unknown without more facts.
+   - Is an amount enforceable, and could recognized revenue later be reversed? Unknown without more facts. (The constraint is about revenue reversal, not the owner's ability to pay.)
 
 3. **Most likely treatment:** Given that the claim has not been approved and there is no indication the owner has acknowledged it, Ironclad should **not include** the $350,000 in the contract price at this time. The variable consideration constraint under ASC 606 would likely prevent recognition because it is not yet "probable" that a significant reversal will not occur.
 
-4. **If the claim were included:** The contract price would increase to $14,550,000, reducing the estimated loss to $650,000. But recognizing the claim prematurely creates a risk of revenue reversal, which is exactly what the ASC 606 constraint is designed to prevent.
+4. **If the claim were included:** The contract price would increase to $14,550,000, reducing the estimated loss to $650,000. But recognizing the claim prematurely creates a risk of revenue reversal, which is exactly what the ASC 606 constraint is designed to prevent. *Technical point:* when estimating consideration for the loss *provision*, ASC 605-35-25-46A says to leave the constraint out. Here entitlement itself is unsettled, so excluding the claim from both calculations is the supportable starting point.
 
 5. **Documentation:** Ironclad should thoroughly document the claim, including the contractual basis, the differing conditions encountered, the additional costs incurred, and all correspondence with the owner. This documentation supports future recognition if the claim is approved or settled.
 
-6. **Disclosure:** Even though the claim is not recognized in revenue, it should be disclosed in the notes to the financial statements as a contingent gain if the amount is material and realization is probable.
+6. **Disclosure:** Even though the claim is not recognized in revenue, a material claim may need note disclosure, worded so it does not suggest that recovery is assured.
 
 ---
 
@@ -886,10 +861,10 @@ Under ASC 606, the $350,000 differing site conditions claim is treated as **vari
 - The JV hires its own project manager but subcontracts work back to the parent companies:
   - Pacific Ridge self-performs concrete and structural steel ($35M subcontract)
   - Cascade self-performs all MEP work ($28M subcontract)
-  - Balance ($37M) goes to third-party subs and direct costs
+  - Balance of the $92.5M estimated cost ($29.5M) goes to the design partner ($6.5M) and to third-party subs and direct costs ($23.0M)
 
 **Financial Data:**
-- Contract price: $100,000,000 (GMP with shared savings 50/50)
+- Contract price: $100,000,000 (guaranteed maximum price, GMP, with savings shared 50/50). For simplicity, assume final revenue equals the GMP
 - Design fee (to the JV's design partner): $6,500,000
 - Estimated total construction cost: $86,000,000
 - Estimated total cost (including design): $92,500,000
@@ -911,7 +886,7 @@ The owner requires **Building Information Modeling (BIM)** at LOD 400 for the ho
 Why did Pacific Ridge and Cascade choose an LLC taxed as a partnership for the JV? What are the alternatives, and what are the tax implications of this choice?
 
 **Question 2 (Domain 2 — Accounting for the JV):**
-How should Pacific Ridge account for its 60% interest in the JV on its own financial statements? Discuss equity method vs. proportionate consolidation.
+How should Pacific Ridge account for its 60% interest in the JV on its own financial statements? Discuss consolidation, the equity method, and proportionate consolidation.
 
 **Question 3 (Domain 4 — K-1 and Tax):**
 How will the JV's income flow to Pacific Ridge and Cascade for tax purposes? What special tax considerations arise from the related-party subcontracts?
@@ -956,12 +931,13 @@ The S corporation option is likely **unavailable** because S corporations cannot
 
 **Solution 2 — Accounting for the JV (Domain 2):**
 
-**Under US GAAP, Pacific Ridge should use the equity method** to account for its 60% interest in the JV.
+**On these facts, the equity method is the expected answer** for Pacific Ridge's 60% interest, *after* it rules out consolidation. The order matters: VIE test first, then voting interest, then equity method.
 
 **Why not full consolidation?**
 Under ASC 810 (Consolidation), an entity must consolidate a variable interest entity (VIE) if it is the primary beneficiary, or consolidate a voting interest entity if it holds a majority of the voting interests. However, in a construction JV:
 
 - The JV is typically jointly controlled (joint management committee, major decisions require unanimous consent). Pacific Ridge's 60% ownership does not give it **unilateral** control if the JV agreement requires joint approval for significant decisions.
+- Caution: Pacific Ridge holds 3 of 5 committee seats. If major decisions pass by simple majority, it may control the JV and have to consolidate. Read the JV agreement for the substantive participating rights Cascade holds.
 - If the JV is not a VIE and Pacific Ridge does not have a controlling financial interest, consolidation is not appropriate.
 
 **Equity method accounting (ASC 323):**
@@ -983,11 +959,11 @@ Distributions received:
 ```
 
 **Proportionate consolidation:**
-Under IFRS (IAS 31, now IFRS 11), proportionate consolidation was historically allowed for joint ventures but has been eliminated in favor of the equity method under IFRS 11. Under US GAAP, proportionate consolidation is **generally not permitted** except in limited circumstances (e.g., unincorporated entities in certain extractive industries).
+Under US GAAP, pro rata (line-by-line) presentation is generally not allowed for an equity method investee, **but construction is one of two industry exceptions** (the other is extractive). ASC 810-10-45-14 permits it for an investment in an *unincorporated* legal entity in the construction industry that would otherwise be accounted for by the equity method. That is why many contractors show their share of JV revenue and cost line by line. For an LLC, the first question is whether it is more like a partnership (separate capital accounts) or a corporation. The choice is an accounting policy to apply consistently and disclose.
 
-However, in the **construction industry**, some contractors historically used a form of proportionate consolidation for JVs, reporting their proportionate share of revenue, cost, and assets/liabilities on a line-by-line basis. While this practice exists, **the equity method is the technically correct treatment under ASC 323** for a significant influence investment.
+IFRS differs: IFRS 11 requires the equity method for a joint *venture* and share-of-assets-and-liabilities accounting for a joint *operation*.
 
-**Key point for CCIFP exam:** The equity method is a single line item on the income statement and balance sheet. The JV's revenue does **not** get added to Pacific Ridge's revenue. This matters for bonding purposes — the surety will want to see the JV's financials separately and will add Pacific Ridge's share of JV backlog to its overall exposure analysis.
+**Key point for CCIFP exam:** The equity method is a single line item on the income statement and balance sheet, so the JV's revenue does **not** get added to Pacific Ridge's revenue. Under the construction-industry pro rata option, Pacific Ridge's *share* does appear line by line. This matters for bonding purposes — the surety will want to see the JV's financials separately and will add Pacific Ridge's share of JV backlog to its overall exposure analysis.
 
 ---
 
@@ -1009,7 +985,7 @@ If the JV agreement allocates income differently than the 60/40 ownership split 
 
 This is a critical issue. Pacific Ridge has a $35M subcontract from the JV, and Cascade has a $28M subcontract. These are **related-party transactions** under IRC 267 and IRC 707.
 
-1. **IRC 707(a) — Disguised payments:** If the subcontract payments are essentially guaranteed payments or disguised distributions rather than arm's-length subcontract payments, the IRS may recharacterize them. The subcontract prices must be at **fair market value** (what a third party would charge).
+1. **IRC 707(a) — Partner acting as a non-partner:** Payments to a partner for work it does as an independent subcontractor are treated as payments to an outsider. If they are really a share of partnership profits or a distribution in disguise, the IRS may recharacterize them. The subcontract prices must be at **fair market value** (what a third party would charge).
 
 2. **IRC 267 — Matching rule:** Between related parties, deductions may be deferred until the corresponding income is recognized by the related party. This could affect timing of the JV's deduction for subcontract costs.
 
@@ -1077,14 +1053,14 @@ The general contractor (or JV) purchases the wrap-up program.
 | **Who controls** | Owner | Contractor (JV) |
 | **Premium cost** | Borne by owner (not in contract price) | Borne by JV (included in GMP) |
 | **Insurance credit** | Subs deduct insurance from bids | Subs deduct insurance from bids |
-| **Typical savings** | 1-3% of project cost | 1-3% of project cost |
+| **Savings often quoted** | About 1-3% of project cost (estimate) | About 1-3% of project cost (estimate) |
 | **Administrative burden** | On owner | On JV |
 | **Claims management** | Owner-controlled | JV-controlled |
 | **Tail coverage** | Owner must purchase completed operations tail | JV must purchase tail |
 
 **Financial analysis:**
 
-Under traditional insurance, each party carries its own coverage. Insurance costs are embedded in each subcontractor's bid (typically 3-5% of labor costs).
+Under traditional insurance, each party carries its own coverage. Insurance costs are embedded in each subcontractor's bid. The amounts below are illustrative; use broker quotes for a real project.
 
 ```
 Estimated insurance cost in sub bids (traditional): ~$2.5M - $4.0M
@@ -1098,9 +1074,9 @@ Estimated savings:                                  ~$1.0M - $1.5M
 
 2. **Removes insurance from the GMP:** Under an OCIP, insurance costs are excluded from the GMP, giving the owner direct visibility and control. Under a CCIP, insurance costs are inside the GMP, potentially creating perverse incentives.
 
-3. **Scale:** At $100M, the project is large enough to justify the administrative cost of a wrap-up program. The breakeven is typically around $50M-$75M.
+3. **Scale:** At $100M, the project is large enough to justify the administrative cost of a wrap-up program. Minimum practical size varies by insurer, state, and labor content, so ask the broker for a feasibility study.
 
-4. **Single occurrence coverage:** A wrap-up provides a single, coordinated coverage program, eliminating gaps and overlaps between multiple policies.
+4. **Single occurrence coverage:** A wrap-up provides a single, coordinated coverage program, reducing gaps and overlaps between multiple policies. Auto, professional, and off-site operations are usually *outside* a wrap-up, so each party still needs its own coverage.
 
 **However, if Mercy Regional is not sophisticated enough to administer an OCIP** (it is a hospital, not a construction company), a **CCIP managed by the JV** may be more practical. The JV has construction insurance expertise and can manage enrollment, audits, and claims more efficiently.
 
@@ -1145,9 +1121,9 @@ Estimated savings:                                  ~$1.0M - $1.5M
 
    - **Change order documentation:** The BIM model provides visual documentation of change order scope, making it easier to price and negotiate changes with the owner.
 
-   - **Prefabrication cost savings:** BIM-driven prefabrication of MEP assemblies can reduce field labor by 15-25%. The CFO should track these savings against the budget to quantify the ROI of BIM investment.
+   - **Prefabrication cost savings:** BIM-driven prefabrication of MEP assemblies can move labor from the field to the shop. The CFO should measure the savings against the budget to quantify the ROI of BIM investment.
 
-6. **Costs and ROI:**
+6. **Costs and benefits (illustrative estimates):**
    ```
    BIM software licenses and CDE:           $150,000 - $250,000
    BIM manager salary (36 months):           $300,000 - $400,000
@@ -1157,7 +1133,7 @@ Estimated savings:                                  ~$1.0M - $1.5M
    Expected savings (clash reduction, prefab,
    reduced rework, fewer change orders):     $1,500,000 - $3,000,000
 
-   ROI:                                      3:1 to 4:1
+   Benefit-to-cost ratio:                    about 3:1 to 4:1
    ```
 
 ---
@@ -1202,7 +1178,8 @@ Bob and Linda want to:
 - The company has a $5M key-person life insurance policy on Bob
 - The company has no existing buy-sell agreement
 - Bob's total estate (including the business) is approximately $18M
-- The current estate tax exemption is $13.61M per person ($27.22M for a married couple, 2024)
+- The federal estate and gift tax exclusion is **$15,000,000 per person** ($30M for a married couple) for deaths and gifts in 2026, and $15,480,000 for 2027 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf); [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf))
+- Interest-bearing debt: $5.0M of equipment loans plus $1.5M drawn on a $3M line of credit = $6.5M
 - The company has been profitable every year for 20 years
 - 5-year average EBITDA: $4,800,000
 
@@ -1243,9 +1220,9 @@ Book value of equity:                     $13,500,000
 Adjustments:
   Equipment FMV vs. book (appreciated):   +$2,200,000
   Real estate FMV vs. book:               +$1,500,000
-  Work-in-process (net underbillings):    +$400,000
+  WIP adjustment (profit not yet booked): +$400,000
   Goodwill (not on books):                +$0 (captured below)
-  Key-person life insurance CSV:          +$1,800,000
+  Life insurance cash value not on books: +$1,800,000
   Deferred tax liability on adjustments:  -$1,200,000
 
 Adjusted net asset value:                 $18,200,000
@@ -1253,7 +1230,7 @@ Adjusted net asset value:                 $18,200,000
 
 **Approach 2: Income-Based (Capitalization of Earnings) Method**
 
-This is the most common method for valuing construction companies:
+All multiples in this scenario are illustrative teaching inputs, not market data:
 
 ```
 Normalized EBITDA (5-year average):       $4,800,000
@@ -1261,54 +1238,55 @@ Add: Bob's excess compensation*:          +$300,000
 Normalized EBITDA:                        $5,100,000
 
 Capitalization multiple:                  4.0x - 5.0x
-(Construction companies typically trade at 3x-6x EBITDA,
-with GCs at the lower end and specialty contractors at the higher end)
+(assumed for this exercise; a real appraisal must support it)
 
 Enterprise value (using 4.5x):           $22,950,000
 Less: interest-bearing debt:              -$6,500,000
 Equity value:                             $16,450,000
 
 *Excess compensation = Bob's salary above market rate for a non-owner CEO
- Bob earns $500,000; market rate for a CEO of a $75M GC: ~$200,000-$250,000
- Excess: ~$300,000 (treated as disguised distribution, added back)
+ Bob earns $500,000; assumed market rate for the role: $200,000
+ Excess: $300,000 (a normalizing adjustment, added back)
 ```
 
 **Approach 3: Market-Based (Comparable Transactions) Method**
 
-Using publicly available construction company transactions:
+Assumed transaction multiples:
 
 ```
-Comparable GC acquisitions (2022-2025):
+Comparable GC acquisitions (illustrative):
   Revenue multiples: 0.15x - 0.35x revenue
   EBITDA multiples: 3.5x - 5.5x EBITDA
 
 Using revenue multiple (0.25x):
-  $75,000,000 x 0.25 = $18,750,000
+  $75,000,000 x 0.25 = $18,750,000 (enterprise value)
+  Less debt $6,500,000 = $12,250,000 (equity value)
 
 Using EBITDA multiple (4.5x):
   $5,100,000 x 4.5 = $22,950,000 (enterprise value)
+  Less debt $6,500,000 = $16,450,000 (equity value)
 ```
 
 **Summary of Valuations:**
 
-| Method | Value |
+| Method | Equity value |
 |--------|-------|
 | Asset-Based | $18,200,000 |
 | Income-Based (4.5x EBITDA) | $16,450,000 (equity) |
-| Market-Based (revenue) | $18,750,000 |
+| Market-Based (revenue) | $12,250,000 |
 | Market-Based (EBITDA) | ~$16,450,000 (equity) |
 
-**Recommended value range:** $16,000,000 - $19,000,000, with a point estimate of **$17,500,000**.
+**Recommended value range:** about $16,000,000 - $18,500,000, with a working figure of **$17,500,000**, near the midpoint of the asset ($18.2M) and income ($16.45M) results. The revenue multiple gets little weight because it ignores profitability. *Always compare equity value with equity value:* a common error is to set an enterprise value next to an equity value without subtracting debt.
 
-**Most appropriate method for construction:** The **income-based method** (capitalization of earnings) is generally most appropriate for construction companies because:
+**Most appropriate method for construction:** The **income-based method** (capitalization of earnings) is often given the most weight for a profitable contractor because:
 - The value of a GC is driven by its earning capacity, relationships, and backlog — not its hard assets
 - Construction companies are asset-light relative to revenue
-- The asset-based method understates the value of intangibles (reputation, bonding capacity, key relationships)
+- The asset-based method leaves out most intangibles (reputation, bonding capacity, key relationships). Here it still comes out highest, a sign that the business earns only a modest return on its assets
 - The market-based method requires comparable transactions, which can be difficult to find for private construction companies
 
 However, sureties and banks often focus on **tangible net worth** (asset-based), so both methods matter depending on the audience.
 
-**Discount for lack of marketability (DLOM):** Since Harmon & Sons is a private company, a DLOM of 15-25% is typically applied. This would reduce the equity value to approximately **$13,000,000 - $15,000,000** for gift/estate tax purposes.
+**Discount for lack of marketability (DLOM):** Since Harmon & Sons is a private company, an appraiser may apply a DLOM. An illustrative 15-25% would reduce $17,500,000 to about **$13,100,000 - $14,900,000**. Use a qualified appraisal: a sale to a family member below fair market value is partly a taxable gift.
 
 ---
 
@@ -1318,33 +1296,35 @@ However, sureties and banks often focus on **tangible net worth** (asset-based),
 
 **Arguments in favor:**
 
-1. **Eliminate double taxation:** C corporation income is taxed at the corporate level (21%) and again when distributed as dividends (qualified dividend rate of 15-20%). An S corporation has single-layer taxation — income passes through to shareholders.
+1. **Eliminate double taxation:** C corporation income is taxed at the corporate level (21%) and again when distributed as dividends (qualified dividend rate of 15-20%). An S corporation generally has single-layer taxation, because income passes through to shareholders.
 
 2. **Estate planning:** For succession planning, S corp status allows income to flow directly to Sarah (as the eventual sole shareholder) without double taxation.
 
-3. **Section 199A deduction:** S corporation shareholders may be eligible for the 20% qualified business income (QBI) deduction under Section 199A, though construction companies are "specified service businesses" only in some cases, and income limitations apply.
+3. **Section 199A deduction:** S corporation shareholders may be eligible for the 20% qualified business income (QBI) deduction under Section 199A, which is now permanent. Construction is **not** a specified service trade or business. Above the income thresholds, the W-2 wage and property limits apply.
 
 **Arguments against / considerations:**
 
-1. **Built-in gains tax (BIG tax):** If Harmon converts to S corp, any built-in gains at the time of conversion that are recognized within 5 years are subject to the built-in gains tax at the corporate level (21%), in *addition* to pass-through taxation. Given the appreciated equipment and real estate (estimated $3.7M in built-in gains), this is a significant concern.
+1. **Built-in gains tax (BIG tax):** If Harmon converts to S corp, any built-in gains at the time of conversion that the *corporation* recognizes within 5 years (for example, by selling assets) are subject to the built-in gains tax at the corporate level (21%), in *addition* to pass-through taxation. Given the appreciated equipment and real estate (estimated $3.7M in built-in gains), this matters if the deal is an *asset* sale or is treated as one (such as a 338(h)(10) election). **A sale of stock by Bob and Linda is not a corporate-level sale of assets and does not trigger the BIG tax.**
 
-2. **Timing:** If Bob plans to sell in 3-5 years, the 5-year BIG recognition period may not have fully expired. Conversion should happen as early as possible to start the 5-year clock.
+2. **Timing:** An election takes effect for a tax year only if made by the 15th day of the 3rd month of that year, or during the prior year (Form 2553). If an asset sale is possible, an earlier election starts the 5-year clock sooner.
 
 3. **LIFO recapture:** If Harmon uses LIFO inventory (unlikely for a GC), conversion triggers LIFO recapture.
 
 4. **Passive income trap:** If the S corp has accumulated C corp earnings and profits (E&P) and earns passive investment income exceeding 25% of gross receipts for 3 consecutive years, the S election can be automatically terminated. This is unlikely for an active construction company but should be monitored.
 
-5. **State tax implications:** North Carolina imposes a flat income tax (currently being phased to 0% by 2030). S corp pass-through would shift the tax burden to individual returns, which may or may not be favorable depending on the phase-out timeline.
+5. **State tax implications:** North Carolina is phasing out its *corporate* income tax (2.00% in 2026, 1% scheduled for 2028, 0% from 2030). Its *individual* rate is 3.99% for 2026 and 3.49% for 2027-2029 ([EY summary of the 2026 law](https://taxnews.ey.com/news/2026-1630-north-carolina-law-progressively-lowers-personal-income-tax-rate-over-several-years)). An S election would move state tax from the falling corporate rate to the individual rate.
 
-**Recommendation:** Convert to S corporation **as soon as possible** to start the 5-year BIG tax clock. The conversion should happen *before* any ownership transfer to Sarah. The planning sequence would be:
+**Recommendation:** Decide on the *exit route first*, then the election:
 
 ```
-Step 1: Elect S corp status (effective 1/1/2026)
-Step 2: Wait at least 5 years (until 1/1/2031) for BIG tax to expire
-Step 3: Execute ownership transfer to Sarah
+Stock sale to Sarah:      S election is optional; no BIG tax on the stock sale.
+                          Compare the federal and NC tax cost each way.
+ESOP with 1042 rollover:  Stay a C corporation through the sale (see Solution 3).
+Asset sale to outsider:   Elect S early. For an election effective 1/1/2027, the
+                          5-year recognition period runs through 12/31/2031.
 ```
 
-If the transfer must happen sooner (within the 5-year window), careful planning is needed to avoid triggering BIG tax on appreciated assets.
+Waiting five years before selling *stock* to Sarah is unnecessary, and it would miss Bob's 3-5 year goal.
 
 ---
 
@@ -1366,15 +1346,17 @@ Structure: Sarah purchases Bob and Linda's stock over 10-15 years via an install
 
 | Pros | Cons |
 |------|------|
-| Tax-deferred sale (IRC 1042 rollover for C corp) | Complex and expensive to establish ($100K-$200K setup) |
-| Motivates all employees | Annual administration costs ($50K-$75K/year) |
+| Tax-deferred sale (IRC 1042 rollover for C corp) | Complex and expensive to establish (estimate: six figures) |
+| Motivates all employees | Ongoing administration, trustee, and valuation costs |
 | If C corp, Bob can defer capital gains via 1042 rollover | Must cover all eligible employees (not just Sarah) |
 | Company gets tax deduction for contributions | ESOP must pay fair market value (annual appraisals) |
 | Builds employee loyalty and retention | Repurchase obligation creates future cash drain |
 
 Structure: The company establishes an ESOP trust, which borrows money (leveraged ESOP) to purchase Bob and Linda's stock. The company makes tax-deductible contributions to the ESOP to repay the loan.
 
-**Key tax benefit of ESOP (C corp only):** Under IRC Section 1042, if the ESOP acquires at least 30% of the company's stock, and the seller reinvests the proceeds in **qualified replacement property** (certain U.S. stocks and bonds) within 12 months, the seller can **defer** the capital gain indefinitely. This is a powerful benefit available only to C corporations.
+**Key tax benefit of an ESOP (mainly for C corps):** Under IRC Section 1042, if the ESOP acquires at least 30% of the company's stock, and the seller reinvests the proceeds in **qualified replacement property** (certain U.S. stocks and bonds) within a 15-month window (3 months before to 12 months after the sale), the seller can **defer** the capital gain, in some cases until death. The ESOP must own at least 30% *after* the sale, and the seller must have held the stock at least 3 years. For S corporations, SECURE 2.0 allows the election only for sales **after December 31, 2027**, and only for up to 10% of the amount realized ([summary](https://schneiderdowns.com/our-thoughts-on/secure-2-act-section-114-summary/)).
+
+**Family trap:** After a 1042 sale, relatives of the seller face strict limits on receiving the sold shares in the ESOP. Lineal descendants such as Sarah can share in only 5% in total ([NCEO](https://nceo.org/esop-operational-issues/c/allocation-restrictions-section-1042-esop)). An S corporation ESOP must also pass the Section 409(p) anti-abuse test. Neither route is a simple way to pass the company to Sarah.
 
 **Option C: External Sale to Third Party**
 
@@ -1388,14 +1370,16 @@ Structure: The company establishes an ESOP trust, which borrows money (leveraged
 
 Structure: Engage an M&A advisor to market the company, solicit offers, and negotiate the sale.
 
-**Recommendation:** A **hybrid approach** combining elements of Options A and B:
+**Recommendation:** Start with **Option A** (internal sale to Sarah), because it matches the family's first goal. Add a partial ESOP only if a feasibility study supports it.
 
-1. Convert to S corp (for ongoing tax efficiency)
-2. Implement a partial ESOP (30-40% of stock) to reward employees and create a market for Bob's stock
-3. Sarah purchases remaining stock via installment note
-4. Bob uses proceeds + installment payments + key-person life insurance to fund retirement and provide an inheritance for Michael
+1. Get a qualified appraisal and set a price and note terms that the company's cash flow can carry (see Solution 6)
+2. If the family wants a partial ESOP (30-40%) with the 1042 rollover, do it **while still a C corporation**, before any S election
+3. Sarah buys the remaining stock on an installment note
+4. Provide for Michael from *non-business* assets: sale proceeds, other estate assets, or life insurance owned outside the company
 
-Note: If staying as a C corp for the ESOP's IRC 1042 benefit, the S corp conversion should wait until after the ESOP transaction. The 1042 rollover is not available for S corps.
+Notes:
+- Bob and Linda's $18M estate is below the $30M combined 2026 exclusion, so federal estate tax is not the main driver today. Income tax and fairness between the children are.
+- The $5M key-person policy belongs to the *company*. It does not pay Michael unless it is restructured, and before death it is worth only its cash value.
 
 ---
 
@@ -1408,10 +1392,11 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
 1. **Capital gain calculation:**
    ```
    Sale price (Bob's 80%):          $14,000,000
-   Basis in stock (original investment
-   + retained earnings accumulated):  $4,000,000 (estimated)
+   Basis in stock (what Bob paid or
+   contributed; assumed):             $4,000,000
    Capital gain:                     $10,000,000
    ```
+   Retained earnings do **not** increase stock basis in a C corporation. (They would in an S corporation.) Linda's $3,500,000 share is computed the same way.
 
 2. **Installment sale treatment (IRC 453):** If Sarah pays over 10 years, Bob can recognize the gain ratably:
    ```
@@ -1420,22 +1405,26 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
    Annual payment: $1,400,000 (principal only)
    Gain recognized per year: $1,400,000 x 71.43% = $1,000,000
 
-   Tax per year (at 20% LTCG + 3.8% NIIT): $238,000
+   Tax per year, at most (20% LTCG + 3.8% NIIT): $238,000
    Interest income on the note: Additional ordinary income
    ```
 
 3. **Installment sale benefits:**
-   - Spreads the gain over 10 years, keeping Bob in lower brackets
-   - Defers the 3.8% Net Investment Income Tax
-   - Provides steady retirement income ($1,400,000/year principal + interest)
+   - Spreads the gain over 10 years. With $1,000,000 of gain a year, part of it still falls in the 20% bracket (which starts above $613,700 of taxable income for joint filers in 2026)
+   - Defers, but does not avoid, the 3.8% Net Investment Income Tax
+   - Provides steady retirement income ($1,400,000/year of principal, plus interest)
+
+   **Installment sale traps:**
+   - **Interest charge on large notes (IRC 453A):** When installment obligations from the year exceed **$5,000,000** at year-end, the seller owes the IRS interest on the deferred tax. After the first payment Bob holds $12,600,000. Deferred tax at 20% = $12,600,000 x 71.43% x 20% = $1,800,000. The share over $5M is 60.3%, so $1,085,714 bears interest. At an assumed 7% that is about **$76,000 for the year**.
+   - **Resale by a related buyer (IRC 453(e)):** If Sarah resells the stock within 2 years, Bob's deferred gain can accelerate.
 
 4. **C corp vs. S corp consideration:** If Harmon is still a C corp at the time of sale, this is a **stock sale**, so the gain is at the shareholder level only. There is no double taxation on a stock sale (unlike an asset sale of a C corp, which would be taxed at both levels).
 
 **For Sarah (Buyer):**
 
 1. **Funding the purchase:** Sarah likely cannot pay $17,500,000 from personal funds. Options:
-   - **Installment note to Bob/Linda:** 10-year note at AFR (Applicable Federal Rate) or higher
-   - **Company-funded:** The company pays Sarah a bonus or increased salary to fund the installment payments. This is tax-deductible to the company but ordinary income to Sarah.
+   - **Installment note to Bob/Linda:** 10-year note at the AFR (Applicable Federal Rate) or higher. For a note repaid in installments, the "term" is its **weighted average maturity**, not its final due date ([Treas. Reg. 1.1274-4(c)(1)](https://www.law.cornell.edu/cfr/text/26/1.1274-4)). Ten equal annual principal payments average 5.5 years, so this note uses the **mid-term** AFR (over 3 and up to 9 years). A 10-year note with a single payment at the end would use the long-term AFR. Look up the rate for the month of sale in the [IRS AFR tables](https://www.irs.gov/applicable-federal-rates)
+   - **Company-funded:** The company pays Sarah a bonus or increased salary to fund the installment payments. This is deductible only to the extent it is *reasonable* pay for her work. It is ordinary income to Sarah, and payroll tax applies.
    - **Third-party financing:** A bank loan secured by the stock (uncommon; banks prefer asset-based lending)
 
 2. **Tax basis:** Sarah's tax basis in the stock = purchase price = $17,500,000. This is important if she ever sells.
@@ -1446,7 +1435,7 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
 
 1. **No direct tax impact** from the stock sale (it is between shareholders).
 2. **If the company funds Sarah's payments** (bonus, salary): The company gets a deduction, but Sarah pays ordinary income tax on the compensation.
-3. **Key-person life insurance:** The $5M policy on Bob could be restructured to fund a buy-sell agreement. If Bob dies before the transition is complete, the insurance proceeds fund the remaining stock purchase.
+3. **Key-person life insurance:** The $5M policy on Bob could be restructured to fund a buy-sell agreement. If Bob dies before the transition is complete, the proceeds could fund the remaining stock purchase. *Caution:* in *Connelly v. United States* (2024), the Supreme Court held that life insurance proceeds held by a corporation to redeem a deceased owner's shares can increase the value of those shares for estate tax. Consider a cross-purchase or insurance LLC structure with counsel.
 
 ---
 
@@ -1458,7 +1447,7 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
 
 2. **Financial stability:** Any large cash outflow to fund the buyout (installment payments to Bob) reduces the company's working capital and liquidity. The surety will scrutinize cash flow projections.
 
-3. **Indemnity agreement:** The current General Agreement of Indemnity (GAI) is likely signed by Bob and Linda personally. The surety will need Sarah to sign the indemnity, and may require personal financial statements from her.
+3. **Indemnity agreement:** The current General Agreement of Indemnity (GAI) is likely signed by Bob and Linda personally. They stay liable for bonds already issued unless the surety releases them in writing. The surety will need Sarah to sign the indemnity, and may require personal financial statements from her.
 
 4. **Continuity of management team:** The surety wants to know that the project management, estimating, and field operations teams remain intact. If key people leave during the transition, bonding capacity could be reduced.
 
@@ -1492,8 +1481,8 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
 **What the bank wants to see:**
 
 1. **Continuity of financial performance:** The bank will review projections showing that Harmon & Sons can:
-   - Continue servicing existing debt ($5M equipment loans + $3M LOC)
-   - Fund the installment payments to Bob ($1,400,000+/year)
+   - Continue servicing existing debt ($5M equipment loans + $1.5M drawn on the $3M LOC)
+   - Fund the installment payments to Bob and Linda ($1,750,000/year of principal, plus interest)
    - Maintain adequate working capital
    - Meet all loan covenants
 
@@ -1505,15 +1494,15 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
 
    Uses of cash:
      Debt service (existing):          ($1,200,000/year)
-     Installment payments to Bob:      ($1,600,000/year) *
+     Installment note, first year:     ($2,625,000) *
      Capital expenditures:             ($800,000/year)
      Working capital needs:            ($500,000/year)
 
-   Net surplus/(deficit):              ($400,000/year) — tight!
+   Net surplus/(deficit), first year:  ($1,425,000), not affordable as drawn
    ```
-   *Including interest
+   *$17,500,000 / 10 years = $1,750,000 principal, plus 5% illustrative interest on $17,500,000 = $875,000. Interest falls each year as principal is repaid. This also ignores the extra tax cost of moving cash from the company to Sarah.
 
-   This analysis shows the transition is financially tight. The bank may require the LOC to be increased or the installment payment term to be extended.
+   The plan needs restructuring before anyone signs. Options: a longer term, a down payment financed by the bank, a smaller first block of stock, gifts of part of the stock within the $15M exclusion, or subordinating the note to the bank and surety.
 
 3. **Personal guarantees:** The existing LOC is likely guaranteed by Bob personally. The bank will need:
    - Sarah to provide a personal guarantee
@@ -1521,7 +1510,7 @@ Assuming an internal sale to Sarah at $17,500,000 for 100% of the stock (Bob's 8
    - Updated personal financial statements from Sarah
 
 4. **Loan covenant review:** Common covenants that could be stressed:
-   - **Minimum tangible net worth:** Installment payments to Bob may be structured as note payable, not reducing equity, but the company's cash position weakens
+   - **Minimum tangible net worth:** If Sarah owes the note, it is not company debt, but dividends or bonuses paid to fund it still reduce equity. If the *company* redeems the stock instead, the note is a company liability and equity falls by the full price
    - **Debt service coverage ratio (DSCR):** Adding the installment payments to debt service could push DSCR below the covenant threshold (typically 1.25x)
    - **Maximum debt-to-equity:** Additional borrowing to fund the transition could breach this covenant
 
@@ -1563,7 +1552,7 @@ In 2025, Lone Star wins three out-of-state projects:
 - Payroll system: Locally hosted QuickBooks Desktop (not cloud)
 - No state tax registrations outside Texas
 - Workers' comp policy covers Texas only
-- All employees currently have Texas withholding only
+- Payroll is set up for federal taxes and Texas unemployment tax only (Texas has no state income tax to withhold)
 - Company vehicles are registered and insured in Texas only
 
 ---
@@ -1594,32 +1583,32 @@ What operational challenges does Lone Star face in managing projects across four
 
 **Solution 1 — Nexus and Filing (Domain 4):**
 
-When Lone Star performs work in another state, it creates **nexus** (a taxable presence) in that state. Here is the analysis by state:
+When Lone Star performs work in another state, it creates **nexus** (a taxable presence) in that state. Here is the analysis by state. **State rates and forms below are for 2026 unless noted. They change often, so confirm them with each state before filing:**
 
 **Texas (home state):**
 - Texas has **no state income tax** for individuals
-- Texas has a **franchise tax** (margin tax) on business entities, but Lone Star is already filing in Texas
+- Texas has a **franchise tax** (margin tax) on business entities, and Lone Star already files there. Out-of-state receipts are apportioned out of Texas margin
 - Texas is a favorable home state because the partners pay no state income tax on Texas-sourced income
 
 **Oklahoma:**
-- **Entity-level:** Oklahoma imposes income tax on partnerships doing business in the state. Lone Star must file an **Oklahoma partnership return** (Form 514) and may owe a **withholding tax** on the nonresident partners' shares of Oklahoma-sourced income.
+- **Entity-level:** The partnership itself generally does not pay Oklahoma income tax unless it elects the pass-through entity tax. Lone Star must file an **Oklahoma partnership return** (Form 514) and generally must **withhold** at 4.5% on nonresident partners' shares of Oklahoma-source income unless the partner files an exemption affidavit (Form OW-15). A composite return is another option ([2026 Form 514 packet](https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/software-developers/Dev514-Pkt-26.pdf)).
 - **Partner-level:** Each partner must file an **Oklahoma nonresident individual return** (Form 511NR) reporting their share of Oklahoma-sourced income.
-- **Apportionment:** Oklahoma income is apportioned based on a single sales factor (revenue sourced to Oklahoma / total revenue). The $8.2M Oklahoma project is approximately 18.2% of Lone Star's revenue.
+- **Apportionment:** Oklahoma generally averages **three factors**: property, payroll, and sales ([OAC 710:50-17-71](https://regulations.justia.com/states/oklahoma/title-710/chapter-50/subchapter-17/part-7/section-710-50-17-71)). The $8.2M project is about 18.2% of one year's $45M revenue, but it spans 14 months, and the property and payroll factors will differ.
 - **Registration:** Lone Star must register with the Oklahoma Tax Commission and the Oklahoma Secretary of State (foreign LLC registration).
-- **Oklahoma tax rate:** Individual income tax up to 4.75%.
+- **Oklahoma tax rate:** Top individual rate 4.5% for 2026 (4.75% for 2025).
 
 **Louisiana:**
-- **Entity-level:** Louisiana is unique — it taxes partnerships at the **entity level** as well as the partner level. Lone Star must file a **Louisiana partnership return** (Form IT-565) and pay Louisiana income tax on Louisiana-sourced income.
-- **Partner-level:** Each partner also files a **Louisiana nonresident return** (Form IT-540B).
-- **Apportionment:** Louisiana uses a single sales factor for apportionment.
+- **Entity-level:** A partnership is a pass-through in Louisiana and pays entity-level income tax only if it elects to. Lone Star must file a **Louisiana partnership return** (Form IT-565) with the composite schedule (Schedule 6922), which reports and pays tax for nonresident partners who do not have an agreement on file ([LDR partnership page](https://revenue.louisiana.gov/businesses/tax-types/partnership-tax)).
+- **Partner-level:** A partner with other Louisiana income, or not covered by the composite return, files a **Louisiana nonresident return** (Form IT-540B).
+- **Apportionment:** Louisiana's formula depends on the type of business. Confirm the rule for construction contractors.
 - **Registration:** Register with the Louisiana Secretary of State and the Louisiana Department of Revenue.
-- **Louisiana tax rate:** Corporate/entity rate of 3.5-7.5% on net income; individual rate up to 4.25%.
+- **Louisiana tax rate:** Louisiana replaced its graduated rates with lower flat rates starting in 2025. Older guides (and some state pages) still show the prior rates, so use the current-year form instructions.
 
 **New Mexico:**
-- **Entity-level:** New Mexico does not tax partnerships at the entity level, but Lone Star must file a **New Mexico information return** (Form PTE). New Mexico does have a **withholding requirement** on nonresident partners' income.
+- **Entity-level:** A partnership pays New Mexico entity-level income tax only if it makes the annual pass-through entity election ([Baker Tilly summary](https://www.bakertilly.com/insights/new-mexico-pass-through-entity-tax)). Either way, Lone Star must file a **New Mexico information return** (Form PTE). New Mexico does have a **withholding requirement** on nonresident partners' income.
 - **Partner-level:** Each partner files a **New Mexico nonresident return** (Form PIT-1).
-- **Gross receipts tax:** New Mexico does not have a traditional sales tax but imposes a **Gross Receipts Tax (GRT)** on services performed in New Mexico. This could apply to Lone Star's construction services at rates of 5.0-8.5% depending on the location. This is a significant cost that must be factored into bids.
-- **Registration:** Register with the New Mexico Taxation and Revenue Department for a CRS (Combined Reporting System) identification number.
+- **Gross receipts tax:** New Mexico does not have a traditional sales tax but imposes a **Gross Receipts Tax (GRT)** on receipts, including construction services, at the rate for the job site. The state rate is 4.875%, and combined rates in 2026 run from about 5% to over 9% (one published table shows 7.625% for Albuquerque: [TaxCloud](https://taxcloud.com/sales-tax/new-mexico/)). A subcontractor may be able to deduct its receipts if the prime gives it the proper nontaxable transaction certificate. This is a significant cost that must be factored into bids.
+- **Registration:** Register with the New Mexico Taxation and Revenue Department for a business tax identification number (older guides call it a "CRS number").
 
 **Key planning point:** The partners should evaluate whether credits for taxes paid to other states will offset any home-state tax. Since Texas has no income tax, there is no state to credit the out-of-state taxes against. The out-of-state taxes are a **pure additional cost** to the partners.
 
@@ -1627,7 +1616,7 @@ When Lone Star performs work in another state, it creates **nexus** (a taxable p
 
 **Solution 2 — Payroll and Withholding (Domain 4):**
 
-**General rule:** Income tax withholding is required in the state where the **work is performed**, not where the employee lives.
+**General rule:** Income tax withholding is required in the state where the **work is performed**, not where the employee lives. Many states exempt short stays. These crews will be on site for months, so assume withholding applies.
 
 **Oklahoma withholding:**
 - Lone Star must register as a withholding agent with the Oklahoma Tax Commission
@@ -1638,27 +1627,30 @@ When Lone Star performs work in another state, it creates **nexus** (a taxable p
 **Louisiana withholding:**
 - Register with the Louisiana Department of Revenue for withholding
 - Withhold Louisiana income tax from all employees working in Louisiana
-- Louisiana requires the employer to begin withholding from the **first day** an employee works in the state (no threshold)
+- From January 1, 2026, a nonresident employee who works in Louisiana for no more than **30 days** in the year is generally exempt, and withholding starts on the 31st day (the limit was 25 days before 2026) ([EY summary](https://taxnews.ey.com/news/2026-0770-louisiana-regulations-adopt-expansion-of-nonresident-income-tax-and-withholding-exemption-to-30-days)). Project crews will pass it, so track days from the start
 - File monthly or quarterly withholding returns
 
 **New Mexico withholding:**
 - Register for withholding with NM Taxation and Revenue Department
-- Withhold New Mexico income tax from all employees working in New Mexico
-- File withholding returns
+- Withhold New Mexico income tax from employees working in New Mexico. Withholding is not required for a nonresident who works there **15 or fewer days** in the calendar year ([FYI-104](https://tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2022/12/FYI-104_2025.pdf))
+- File quarterly withholding returns
 
 **SUI (State Unemployment Insurance):**
 
-This is more complex. The general rules under the Federal Unemployment Tax Act (FUTA) localization rules determine which state gets the SUI:
+Wages are reported to **one** state per employee, not split by days. The states apply the same four tests, in this order:
 
-1. **Localized employees:** If an employee works in one state, SUI is paid to that state.
-2. **Multi-state employees:** If an employee works in multiple states, SUI is paid to the state where the work is **localized** (majority of work), or if not localized, the state of the **base of operations**.
+1. **Localization:** The state where the work is performed, if all of it is there or the work elsewhere is only incidental (temporary or isolated).
+2. **Base of operations:** If not localized, the state of the employee's base, if some work is done there.
+3. **Direction and control:** If there is no base state, the state from which the work is directed, if some work is done there.
+4. **Residence:** If none of these applies, the state where the employee lives, if some work is done there.
 
 For Lone Star:
-- Employees permanently assigned to the Oklahoma project: Oklahoma SUI
-- Employees permanently assigned to Louisiana: Louisiana SUI
-- Employees permanently assigned to New Mexico: New Mexico SUI
-- Employees who travel between states: Texas SUI (base of operations is Dallas)
-- Locally hired employees: SUI in the state where hired
+- Employees who normally work in Texas and go out of state for a temporary job: often still Texas SUI, but the length of these jobs (9-14 months) puts "temporary" in question
+- Employees assigned to one out-of-state project with no expected return to Texas work: usually that state's SUI
+- Employees who rotate among states: usually Texas (base of operations)
+- Local hires who work only in one state: that state's SUI
+
+Get a written answer from the state agencies for the long assignments.
 
 **Payroll system configuration needs:**
 
@@ -1669,7 +1661,7 @@ The payroll system must handle:
 4. Tracking of days/hours worked by state for each employee
 5. Separate workers' comp coding by state
 
-**QuickBooks Desktop limitation:** QuickBooks Desktop can handle multi-state payroll but requires manual setup of each state's withholding tables and separate SUI accounts. This is error-prone with 45+ employees across 4 states. See Question 5 for system recommendations.
+**QuickBooks Desktop limitation:** QuickBooks Desktop can handle multi-state payroll, and a paid payroll subscription updates the tax tables. But each state, SUI account, and employee must be set up by hand, and it does not track days by state. This is error-prone with 45+ employees across 4 states. See Question 5 for system recommendations.
 
 ---
 
@@ -1678,39 +1670,39 @@ The payroll system must handle:
 **Key principle:** Workers' compensation is regulated at the **state level**, and each state has different requirements.
 
 **Texas:**
-- Texas is unique — workers' comp is **voluntary** (employers can opt out). However, most construction companies carry it because GCs and owners require it.
+- Texas is unique — workers' comp is **voluntary** (employers can opt out). However, most construction companies carry it because GCs and owners require it. Texas also requires it on many public projects.
 - Lone Star's existing Texas policy covers Texas operations.
 
 **Oklahoma:**
 - Workers' comp is **mandatory** for employers with any employees
 - Lone Star must either:
-  - Extend its Texas policy to include Oklahoma (add the "other states" endorsement — check if Oklahoma is listed)
+  - Add Oklahoma to **Item 3.A** of its existing policy (the insurer must be licensed there)
   - Purchase a separate Oklahoma workers' comp policy
 - Oklahoma requires that the policy specifically list Oklahoma as a covered state
 
 **Louisiana:**
 - Workers' comp is **mandatory** for employers with one or more employees
-- Louisiana does **not** participate in the NCCI (National Council on Compensation Insurance) — it has its own rating bureau
-- Lone Star may need a **separate Louisiana workers' comp policy** or endorsement
+- Louisiana uses the NCCI (National Council on Compensation Insurance) for its loss cost filings ([Louisiana Department of Insurance](https://ldi.la.gov/news/press-releases/12-21-22-workers-compensation-rates-down-by-over-12-in-2023))
+- Add Louisiana to **Item 3.A**, or buy a separate policy if the insurer does not write there
 - Louisiana has unique provisions including choice of physician rules that differ from Texas
 
 **New Mexico:**
-- Workers' comp is **mandatory**
-- New Mexico participates in NCCI
-- Coverage can typically be added via endorsement to the existing policy
+- Workers' comp is **mandatory** for construction employers
+- New Mexico uses the NCCI
+- Coverage can typically be added to Item 3.A by endorsement
 
-**Critical step: "Other States" endorsement (Part 3C of the workers' comp policy):**
+**Critical step: list each work state in Item 3.A before work starts**
 
-Most workers' comp policies have three parts:
-- **Part A:** Workers' compensation (statutory benefits)
-- **Part B:** Employers' liability
-- **Part C (3C):** Other states coverage
+The policy's Information Page has three items that matter:
+- **Item 3.A:** States where Part One (statutory workers' compensation) applies. **Every state with known or ongoing work belongs here.**
+- **Item 3.B:** Limits for Part Two (employers' liability)
+- **Item 3.C:** Part Three (*other states* insurance), a backstop for work that comes up unexpectedly in a state not listed in 3.A
 
-The "other states" endorsement lists states where coverage extends. Lone Star's Texas-only policy likely lists Texas as the only covered state. Lone Star must:
+**Item 3.C is not enough for planned projects.** If Lone Star already has work in a state on the policy's effective date and that state is not in 3.A, the standard form gives no coverage there unless the insurer is told within 30 days. All three of these projects are planned. Lone Star must:
 
 1. Contact its insurance broker **before** starting work in any new state
-2. Add Oklahoma, Louisiana (may require a separate policy), and New Mexico to the "other states" endorsement
-3. Verify that monopolistic state fund states are addressed (none of the three states here are monopolistic, but this is important for states like Ohio, Wyoming, and Washington)
+2. Add Oklahoma, Louisiana, and New Mexico to **Item 3.A**, and keep 3.C broad for all other non-monopolistic states
+3. Verify that monopolistic state fund states are addressed (none of the three states here is monopolistic, but Ohio, North Dakota, Washington, and Wyoming are, and coverage there comes from the state fund)
 
 **Rate differentials:** Workers' comp rates vary by state and classification code. Mechanical construction rates in Louisiana and Oklahoma may differ significantly from Texas rates, affecting job cost projections. This must be factored into bids.
 
@@ -1718,20 +1710,20 @@ The "other states" endorsement lists states where coverage extends. Lone Star's 
 
 **Solution 4 — Prevailing Wage (Domain 7):**
 
-**The Bayou Convention Center is publicly funded, so prevailing wage requirements apply.**
+**Public funding alone does not settle the question. The *source* of the money does.** The project is described as state-funded, so Lone Star must ask the owner in writing whether any federal money is involved.
 
 **Louisiana Prevailing Wage:**
-Louisiana does **not** have a state prevailing wage law (it was repealed in 1988). However, if the project receives **federal funding** (which many state-funded convention centers do through grants), the **Davis-Bacon Act** applies.
+Louisiana does **not** have a state prevailing wage law (it was repealed in 1988). If the project is funded only by the state, no prevailing wage rate applies unless the contract sets one. If it receives **federal assistance** under a program that carries labor standards, the **Davis-Bacon** rates apply through the related Acts. The rest of this solution assumes it does.
 
 **Davis-Bacon Act requirements:**
 
-1. **Applicability:** Applies to federally funded or federally assisted construction contracts exceeding $2,000.
+1. **Applicability:** Applies to federal construction contracts over $2,000, and to federally assisted construction where the funding statute requires it.
 
 2. **Wage rates:** Lone Star must pay workers at least the **prevailing wage rate** for their classification (journeyman plumber, HVAC mechanic, pipefitter, etc.) as published by the U.S. Department of Labor for the project location (Baton Rouge, East Baton Rouge Parish, LA).
 
 3. **Fringe benefits:** Prevailing wage includes a **base hourly rate** plus a **fringe benefit rate**. If Lone Star's actual fringe benefits (health insurance, retirement, etc.) are less than the published fringe rate, the difference must be paid in cash.
 
-4. **Certified payroll:** Lone Star must submit **weekly certified payroll reports** (WH-347 form) to the prime contractor or contracting agency. These reports detail each worker's name, classification, hours worked, and wages paid.
+4. **Certified payroll:** Lone Star must submit **weekly certified payrolls** to the prime contractor or contracting agency. The WH-347 form ([Rev. January 2025](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/wh347.pdf)) is optional; the information and signed statement are not. These reports detail each worker's name, classification, hours worked, and wages paid.
 
 5. **Job classifications:** Workers must be classified correctly. A common violation is paying a journeyman plumber at the laborer rate. Each classification has a specific wage determination.
 
@@ -1740,7 +1732,7 @@ Louisiana does **not** have a state prevailing wage law (it was repealed in 1988
 **Impact on job costing:**
 
 ```
-Example: Journeyman Plumber
+Example: Journeyman Plumber (illustrative rates; use the wage determination in the contract)
   Lone Star's normal wage:           $32.00/hour
   Davis-Bacon prevailing wage:       $38.50/hour + $14.25 fringe
   Total required compensation:       $52.75/hour
@@ -1753,7 +1745,7 @@ Example: Journeyman Plumber
   2,000 hours each:                  $337,500
 ```
 
-This premium must be captured in the **bid** and tracked in the **job cost system** as a separate cost code or by adjusting labor burden rates for the Louisiana project. Failure to properly account for prevailing wage can turn a profitable project into a loss.
+Overtime, and payroll taxes on any part paid in cash, would add to this. This premium must be captured in the **bid** and tracked in the **job cost system** as a separate cost code or by adjusting labor burden rates for the Louisiana project. Failure to properly account for prevailing wage can turn a profitable project into a loss.
 
 **Compliance risk:** Davis-Bacon violations can result in:
 - Withholding of payments
@@ -1767,23 +1759,23 @@ This premium must be captured in the **bid** and tracked in the **job cost syste
 
 **Why QuickBooks Desktop is inadequate:**
 
-1. **Single-user / local hosting:** QuickBooks Desktop is installed on a local machine (or hosted on a local server). It does not support real-time access from remote job sites in four states. Project managers in Oklahoma, Louisiana, and New Mexico cannot easily enter or review financial data.
+1. **Local installation:** QuickBooks Desktop is installed on a local machine or server. Unless it is hosted remotely, it gives no real-time access from job sites in four states. Intuit has also stopped selling most Desktop versions to new customers ([Intuit notice](https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/)). Project managers in Oklahoma, Louisiana, and New Mexico cannot easily enter or review financial data.
 
-2. **Limited multi-state payroll:** While QuickBooks can technically handle multi-state payroll, it requires extensive manual configuration and does not automatically update state tax tables. With 45+ employees across 4 states, the risk of withholding errors is high.
+2. **Limited multi-state payroll:** While QuickBooks can technically handle multi-state payroll, it requires manual setup for each state and employee, and it does not track where each hour was worked. With 45+ employees across 4 states, the risk of withholding errors is high.
 
-3. **No multi-company or project-level security:** QuickBooks Desktop has limited user permission controls. Project managers should only see their own project data, not company-wide financial information.
+3. **Limited project-level security:** QuickBooks Desktop has limited user permission controls. Project managers should only see their own project data, not company-wide financial information.
 
-4. **Job costing limitations:** QuickBooks job costing is basic — it lacks construction-specific features like cost-to-complete estimates, commitment tracking, subcontract management, and WIP schedule preparation.
+4. **Job costing limitations:** QuickBooks job costing is basic — it has little or no support for commitment tracking, subcontract management, cost-to-complete by cost code, and WIP schedules.
 
-5. **Certified payroll:** QuickBooks does not natively support certified payroll reporting (WH-347). Lone Star would need a separate add-on or manual preparation for the Louisiana project.
+5. **Certified payroll:** Certified payroll support is limited and depends on the version. Lone Star should test whether it can produce a compliant weekly payroll, or plan for an add-on, if the Louisiana project needs one.
 
 6. **Scalability:** As Lone Star grows beyond $45M in revenue and 125 employees across multiple states, QuickBooks Desktop will become a bottleneck.
 
 **Recommended system changes:**
 
-1. **Construction-specific ERP:** Migrate to a construction accounting system such as:
+1. **Construction-specific ERP:** Migrate to a construction accounting system. Examples, not endorsements (confirm features and prices with each vendor):
    - **Sage 300 CRE (Timberline)** — mid-market, strong multi-state payroll and job costing
-   - **Viewpoint Vista** — cloud-capable, robust construction features
+   - **Trimble Viewpoint Vista** — cloud-capable, robust construction features
    - **Foundation Software** — designed for specialty contractors like mechanical
    - **CMiC** — cloud-native, enterprise-grade
 
@@ -1795,14 +1787,14 @@ This premium must be captured in the **bid** and tracked in the **job cost syste
 
 3. **Cloud deployment:** Cloud-based or hosted ERP allows project managers in all four states to access the system in real-time. Field staff can enter time cards, purchase orders, and change orders from the job site.
 
-4. **Document management:** Implement a cloud-based document management system (Procore, PlanGrid, or integrated within the ERP) for submittals, RFIs, change orders, and photos accessible from all locations.
+4. **Document management:** Implement a cloud-based document management system (Procore, Autodesk Build, or integrated within the ERP) for submittals, RFIs, change orders, and photos accessible from all locations.
 
-5. **Time tracking:** Deploy a mobile time-tracking app (e.g., Busybusy, ExakTime, or Procore Time) that captures:
+5. **Time tracking:** Deploy a mobile time-tracking app (e.g., busybusy or Arcoro Time, formerly ExakTime) that captures:
    - State where work is performed (for tax withholding)
    - Cost code for job costing
    - Classification for prevailing wage compliance
 
-**Budget estimate for system migration:**
+**Budget estimate for system migration (illustrative):**
 ```
 ERP software (construction-specific):    $75,000 - $150,000
 Implementation and data migration:       $50,000 - $100,000
@@ -1817,7 +1809,7 @@ Total Year 1:                            $165,000 - $330,000
 
 **Operational challenges:**
 
-1. **Supervision span of control:** With projects in Dallas, OKC (3.5 hours), Baton Rouge (5 hours), and Albuquerque (9.5 hours), executive oversight becomes difficult. Weekly site visits to all locations are impractical.
+1. **Supervision span of control:** With projects in Dallas, OKC (3.5 hours), Baton Rouge (about 6.5-7 hours), and Albuquerque (9.5 hours), executive oversight becomes difficult. Weekly site visits to all locations are impractical.
 
 2. **Workforce management:** Sending 45 employees out of state involves:
    - Per diem (typically $50-$100/day for meals and incidentals)
@@ -1851,7 +1843,7 @@ Total Year 1:                            $165,000 - $330,000
 
 3. **Per diem and travel cost management:**
    ```
-   Estimated travel/per diem costs:
+   Estimated travel/per diem costs (illustrative rates):
    OK project (18 employees x 14 months):
      Per diem: 18 x $75/day x 300 days = $405,000
      Lodging: 18 x $120/night x 300 nights = $648,000
@@ -1866,7 +1858,7 @@ Total Year 1:                            $165,000 - $330,000
 
    Total travel burden: ~$2,553,000
    ```
-   This must be built into bid pricing. It represents approximately **13%** of the combined out-of-state contract value — a significant cost that, if underestimated, could eliminate profit margins.
+   This must be built into bid pricing. **Tax trap:** an assignment in one place that is realistically expected to last *more than one year* is not "temporary." The OK project is 14 months, so per diem and lodging paid to anyone assigned for the whole job are likely **taxable wages** from the start. Plan rotations or gross up the cost. It represents approximately **13%** of the combined out-of-state contract value — a significant cost that, if underestimated, could eliminate profit margins.
 
 4. **Local hiring strategy:** Hiring 8-10 workers locally in each state reduces travel costs but requires:
    - Establishing a local recruiting presence
@@ -1908,10 +1900,12 @@ During construction, the owner made numerous design changes. Redwood submitted t
 | Costs incurred to date | $13,200,000 |
 | Revised estimated total cost | $15,800,000 |
 | Billings to date | $13,800,000 |
-| Collections to date | $12,600,000 |
-| Retainage held | $1,380,000 |
+| Collections to date | $12,000,000 |
+| Retainage held (10% of billings) | $1,380,000 |
 
 **Additional context:**
+- The revised estimated total cost of $15,800,000 already includes the cost of all five changes, whether or not they are approved.
+- The 10% retainage reflects a 2024 contract. California generally caps retainage at 5% on private contracts entered into on or after January 1, 2026 (Civ. Code §8811; confirm the statute and its exceptions).
 - CO-3 (mechanical reroute): The architect confirmed the design conflict. The owner is reviewing but has not formally approved. Redwood considers approval "probable."
 - CO-4 (structural reinforcement): A mid-project building code change required additional steel. The owner argues this was foreseeable and should have been included in the original bid. Redwood disagrees.
 - CO-5 (extended general conditions): The owner-caused delays added 6 weeks to the schedule. The owner disputes that the delays were their fault and has not agreed to extend the contract time.
@@ -1944,7 +1938,10 @@ How should Redwood's job cost system handle approved vs. unapproved change order
 
 **Solution 1 — ASC 606 Treatment (Domain 2):**
 
-Under ASC 606, unapproved change orders and claims are treated as **variable consideration**. The key question is whether the variable consideration should be included in the transaction price, subject to the **constraint**.
+Under ASC 606, unapproved change orders and claims are treated as **variable consideration**. There are two steps:
+
+1. **Is there an enforceable right?** An unapproved change is a contract modification. It counts only if the contract, law, or other evidence makes the changed rights and obligations enforceable, even if the price is not settled or the parties disagree (ASC 606-10-25-10 and 25-11).
+2. **If so, how much?** Estimate the price, then include it only to the extent the **constraint** allows.
 
 **The constraint (ASC 606-10-32-11):** Variable consideration is included in the transaction price only to the extent that it is **probable** that a significant reversal of cumulative revenue recognized will **not** occur when the uncertainty is resolved.
 
@@ -1952,7 +1949,7 @@ Under ASC 606, unapproved change orders and claims are treated as **variable con
 - The architect confirmed the design conflict (strong evidence of owner responsibility)
 - The owner is reviewing (not disputing)
 - The scope and cost are well-documented
-- **Assessment:** It is probable that a significant reversal will not occur. **Include in the transaction price** at the full $310,000.
+- **Assessment:** It is probable that a significant reversal will not occur. **Include in the transaction price.** The full $310,000 is supportable only if the pricing is well documented too; otherwise include the lower amount that meets the test.
 
 Rationale: The design conflict is undisputed, the architect supports the claim, and the change is a direct result of the owner's design. The only uncertainty is formal approval timing, not entitlement.
 
@@ -1988,12 +1985,12 @@ Rationale: Delay claims are inherently uncertain. The causal link between the ow
 ```
 Contract price: $16,270,000 (original + approved COs only)
 Estimated total cost: $15,800,000
-Estimated gross profit: $470,000 (2.97% margin)
+Estimated gross profit: $470,000 (2.89% margin)
 Percent complete: $13,200,000 / $15,800,000 = 83.54%
 
-Revenue earned to date: 83.54% x $16,270,000 = $13,591,858
+Revenue earned to date: 83.54% x $16,270,000 = $13,592,658
 Cost recognized to date: $13,200,000
-Gross profit to date: $391,858
+Gross profit to date: $392,658
 ```
 
 **Scenario B: CO-3 included ($310,000)**
@@ -2004,9 +2001,9 @@ Estimated total cost: $15,800,000
 Estimated gross profit: $780,000 (4.70% margin)
 Percent complete: $13,200,000 / $15,800,000 = 83.54%
 
-Revenue earned to date: 83.54% x $16,580,000 = $13,850,732
+Revenue earned to date: 83.54% x $16,580,000 = $13,851,646
 Cost recognized to date: $13,200,000
-Gross profit to date: $650,732
+Gross profit to date: $651,646
 ```
 
 **Scenario C: All three unapproved COs included ($730,000)**
@@ -2017,14 +2014,14 @@ Estimated total cost: $15,800,000
 Estimated gross profit: $1,200,000 (7.06% margin)
 Percent complete: $13,200,000 / $15,800,000 = 83.54%
 
-Revenue earned to date: 83.54% x $17,000,000 = $14,201,800
+Revenue earned to date: 83.54% x $17,000,000 = $14,202,532
 Cost recognized to date: $13,200,000
-Gross profit to date: $1,001,800
+Gross profit to date: $1,002,532
 ```
 
-**The impact is dramatic.** Depending on the change order treatment, gross profit ranges from $391,858 to $1,001,800 — a difference of $609,942. This illustrates why the ASC 606 variable consideration constraint is critical and why auditors scrutinize change order estimates.
+**The impact is dramatic.** Depending on the change order treatment, gross profit ranges from $392,658 to $1,002,532 — a difference of $609,873. This illustrates why the ASC 606 variable consideration constraint is critical and why auditors scrutinize change order estimates.
 
-**Recommended position (Scenario B):** Include only CO-3, report $650,732 in gross profit. This is the most defensible position under ASC 606.
+**Recommended position (Scenario B):** Include only CO-3, report $651,646 in gross profit. This is the most defensible position under ASC 606.
 
 ---
 
@@ -2038,11 +2035,11 @@ Gross profit to date: $1,001,800
 | Estimated Total Cost | $15,800,000 |
 | Estimated Gross Profit | $470,000 |
 | Percent Complete | 83.54% |
-| Earned Revenue | $13,591,858 |
+| Earned Revenue | $13,592,658 |
 | Costs to Date | $13,200,000 |
-| Earned Gross Profit | $391,858 |
+| Earned Gross Profit | $392,658 |
 | Billings to Date | $13,800,000 |
-| **Over/(Under) Billings** | **$208,142 (overbilled)** |
+| **Over/(Under) Billings** | **$207,342 (overbilled)** |
 
 **Scenario B (Include CO-3):**
 
@@ -2052,11 +2049,11 @@ Gross profit to date: $1,001,800
 | Estimated Total Cost | $15,800,000 |
 | Estimated Gross Profit | $780,000 |
 | Percent Complete | 83.54% |
-| Earned Revenue | $13,850,732 |
+| Earned Revenue | $13,851,646 |
 | Costs to Date | $13,200,000 |
-| Earned Gross Profit | $650,732 |
+| Earned Gross Profit | $651,646 |
 | Billings to Date | $13,800,000 |
-| **Over/(Under) Billings** | **($50,732) (underbilled)** |
+| **Over/(Under) Billings** | **($51,646) (underbilled)** |
 
 **Scenario C (All COs):**
 
@@ -2066,11 +2063,11 @@ Gross profit to date: $1,001,800
 | Estimated Total Cost | $15,800,000 |
 | Estimated Gross Profit | $1,200,000 |
 | Percent Complete | 83.54% |
-| Earned Revenue | $14,201,800 |
+| Earned Revenue | $14,202,532 |
 | Costs to Date | $13,200,000 |
-| Earned Gross Profit | $1,001,800 |
+| Earned Gross Profit | $1,002,532 |
 | Billings to Date | $13,800,000 |
-| **Over/(Under) Billings** | **($401,800) (underbilled)** |
+| **Over/(Under) Billings** | **($402,532) (underbilled)** |
 
 **Observation:** The change order treatment swings the project from overbilled (Scenario A) to underbilled (Scenarios B and C). This is significant because:
 - **Overbilled** positions appear as liabilities on the balance sheet
@@ -2115,7 +2112,7 @@ This is exactly why sureties and auditors focus heavily on change order estimate
 
 2. **Segregation of duties:** The project manager identifies the change, the estimator prices it, and the CFO/controller reviews the ASC 606 treatment. No single person should control the entire process.
 
-3. **Timely submission:** Change orders should be submitted to the owner within the contractual time limits (typically 14-21 days of discovery). Late submission can waive the right to claim.
+3. **Timely submission:** Change orders should be submitted to the owner within the contractual time limits (typically 14-21 days of discovery). Late notice can waive the right to claim, so check the notice clause on day one.
 
 4. **Monthly review:** The CFO should review all pending change orders monthly as part of the WIP review, updating the variable consideration assessment for each.
 
@@ -2134,27 +2131,25 @@ This is exactly why sureties and auditors focus heavily on change order estimate
 **Option 2: Mediation**
 - A neutral third-party mediator facilitates settlement discussions
 - Non-binding (either party can walk away)
-- Cost: $2,000-$10,000 per day (mediator's fee split)
-- Typical success rate: 70-85% of construction mediations result in settlement
+- Cost: usually far less than arbitration or trial; the parties normally split the mediator's fee
+- Many construction disputes settle at or soon after mediation
 - Many construction contracts require mediation before arbitration
 - Preserves confidentiality and business relationships
 
 **Option 3: Arbitration**
 - A neutral arbitrator (or panel) hears evidence and renders a **binding** decision
-- Governed by the contract — if the contract references AIA A201, arbitration is typically required under the AAA Construction Industry Arbitration Rules
-- Cost: $15,000-$100,000+ depending on complexity
-- Timeline: 6-12 months (faster than litigation)
+- Governed by the contract — do not assume that an AIA contract requires arbitration. In current AIA agreements the parties *select* arbitration, litigation, or another method, and litigation applies if they select nothing. If arbitration is selected, AAA construction rules usually apply
+- Cost and time vary with the amount and complexity; usually faster than litigation, not always cheaper
 - Limited appeal rights (binding and final in most cases)
 - Discovery is more limited than litigation
 
 **Option 4: Litigation**
 - Filing a lawsuit in court
-- Most expensive and time-consuming option ($50,000-$500,000+ in legal fees)
-- Timeline: 1-3+ years
+- Often the most expensive and time-consuming option, commonly measured in years
 - Full discovery, depositions, trial
 - Public record (bad for both parties' reputations)
 - Appeal rights available
-- Should be the last resort
+- Usually the last resort, but watch the clock: notice, lien, bond-claim, and limitation deadlines keep running while the parties negotiate
 
 **Contract review:** The first step is to review the contract's dispute resolution clause. AIA, ConsensusDocs, and most standard construction contracts include a multi-step dispute resolution process (typically: direct negotiation, then mediation, then arbitration or litigation).
 
@@ -2164,7 +2159,7 @@ This is exactly why sureties and auditors focus heavily on change order estimate
 
 - CO-5 ($240,000 — extended general conditions): Delay claims are complex and fact-intensive. Redwood should prepare a time impact analysis (TIA) before negotiating. A well-prepared TIA often resolves delay disputes without formal proceedings. If not, mediation is appropriate.
 
-**Financial consideration:** The combined disputed amount ($420,000) must be weighed against dispute resolution costs. If mediation costs $10,000 and has a 75% chance of recovering $300,000, the expected value is $215,000 — still favorable. Arbitration at $50,000+ has a higher threshold to justify.
+**Financial consideration:** The combined disputed amount ($420,000) must be weighed against dispute resolution costs. Illustration: if mediation costs $10,000 and has a 75% chance of recovering $300,000, the expected value is $215,000 — still favorable. Arbitration at $50,000+ has a higher threshold to justify.
 
 ---
 
@@ -2285,9 +2280,9 @@ What change management challenges will Valley Mechanical face, and how should th
 
 **Solution 1 — ERP Options Comparison (Domain 6):**
 
-Three construction-specific ERP systems appropriate for a $40M specialty contractor:
+Three construction-specific systems to consider for a $40M specialty contractor. **The ratings and costs below are illustrative teaching inputs, not product reviews or quotes.** Products change quickly; confirm every feature, integration, and price in a scripted demo:
 
-**Option A: Viewpoint Vista**
+**Option A: Trimble Viewpoint Vista**
 
 | Feature | Rating | Notes |
 |---------|--------|-------|
@@ -2296,7 +2291,7 @@ Three construction-specific ERP systems appropriate for a $40M specialty contrac
 | Service management | Good | Service module available but not best-in-class |
 | Mobile capabilities | Good | Viewpoint Field View for mobile access |
 | Multi-state payroll | Good | Handles multi-state but not as robust as dedicated payroll |
-| Estimating integration | Good | Integrates with HCSS, Trimble, others |
+| Estimating integration | Good | Integrates with Trimble and other estimating tools |
 | Cloud deployment | Yes | Available cloud-hosted |
 | Approximate cost | $150K-$250K Year 1 | $50K-$80K annual |
 | **Best for** | | New construction-focused contractors |
@@ -2329,11 +2324,11 @@ Three construction-specific ERP systems appropriate for a $40M specialty contrac
 | Approximate cost | $120K-$200K Year 1 | $60K-$90K annual |
 | **Best for** | | Companies wanting modern cloud platform |
 
-**Recommendation:** **Foundation Software** is the best fit for Valley Mechanical because:
-1. It is designed specifically for mechanical/specialty contractors
+**Sample recommendation:** Using these illustrative ratings, **Foundation Software** scores best for Valley Mechanical. On the exam and at work, the method (weighted requirements, scripted demos, reference checks) matters more than the brand:
+1. It is aimed at specialty and trade contractors
 2. Strong payroll with built-in certified payroll (critical for prevailing wage projects)
 3. Fits within the $350K budget
-4. The service module, while not best-in-class, can be supplemented with a dedicated service management add-on (ServiceTitan, FieldEdge) that integrates with Foundation
+4. The service module, while not best-in-class, can be supplemented with a dedicated service management add-on (such as ServiceTitan or FieldEdge), if the vendor confirms a working integration
 
 ---
 
@@ -2358,8 +2353,8 @@ Three construction-specific ERP systems appropriate for a $40M specialty contrac
         ▼                  ▼                  ▼
 ┌───────────────┐  ┌───────────────┐  ┌───────────────┐
 │  Estimating   │  │   Service     │  │   Project     │
-│  (HCSS/       │  │  Management   │  │  Management   │
-│   Trimble)    │  │ (ServiceTitan)│  │  (Procore)    │
+│  (Trimble or  │  │  Management   │  │  Management   │
+│   similar)    │  │ (ServiceTitan)│  │  (Procore)    │
 │               │  │               │  │               │
 │ - Takeoff     │  │ - Dispatch    │  │ - RFIs        │
 │ - Bid prep    │  │ - CRM        │  │ - Submittals  │
@@ -2422,7 +2417,7 @@ Three construction-specific ERP systems appropriate for a $40M specialty contrac
 | Historical financial data | Partial | Last 2-3 years of GL detail for comparison |
 | Completed project history | Selective | Cost data from completed projects for estimating benchmarks |
 | Closed AP/AR | No | Leave in QuickBooks for historical reference |
-| Old payroll history | No | Retain in ADP or QuickBooks for tax/compliance |
+| Old payroll history | No | Retain in ADP or QuickBooks for tax/compliance. Load current-year totals if go-live is mid-year, and keep certified payroll records at least 3 years after the work is done |
 
 **Key considerations:**
 
@@ -2461,15 +2456,15 @@ Three construction-specific ERP systems appropriate for a $40M specialty contrac
 The audit findings are related to **lack of segregation of duties** in QuickBooks. Common findings include:
 
 **Finding 1: User can create vendors and process payments.**
-- **QuickBooks weakness:** Limited user permission controls. A single user can set up a vendor and issue a check.
-- **ERP solution:** Role-based access controls. The AP clerk can enter invoices but cannot set up new vendors. The controller can approve new vendors but cannot enter invoices. Two-person approval required for payments above a threshold.
+- **Weakness as set up at Valley:** A single user can set up a vendor and issue a check.
+- **ERP solution:** Role-based access controls. The AP clerk can enter invoices but cannot set up new vendors. A vendor-master administrator outside AP sets up vendors but cannot enter invoices or pay them. Two-person approval required for payments above a threshold.
 
 **Finding 2: User can modify the chart of accounts and enter journal entries.**
-- **QuickBooks weakness:** Most users have admin-level access.
+- **Weakness as set up at Valley:** Too many users have admin-level access.
 - **ERP solution:** Only the controller or CFO has permission to modify the chart of accounts. Journal entries above a threshold require approval by a second person. Audit trail logs all changes.
 
 **Finding 3: No systematic approval workflow.**
-- **QuickBooks weakness:** Purchase orders, invoices, and change orders do not have built-in approval workflows.
+- **Weakness as set up at Valley:** Purchase orders, invoices, and change orders are approved by email or not at all.
 - **ERP solution:** Configurable approval workflows: PO approval based on amount thresholds, invoice approval based on match to PO, change order approval by multiple levels of management.
 
 **Controls to design into the new system:**
@@ -2478,11 +2473,14 @@ The audit findings are related to **lack of segregation of duties** in QuickBook
    ```
    Role              | Create Vendor | Enter AP | Approve AP | Issue Check | Enter JE | Approve JE |
    AP Clerk          |      No       |   Yes    |     No     |     No      |    No    |     No     |
-   AP Manager        |      Yes      |   No     |    Yes     |    Yes      |    No    |     No     |
-   Controller        |      Yes      |   No     |    Yes     |    Yes      |   Yes    |     No     |
-   CFO               |      No       |   No     |    Yes     |    Yes      |   Yes    |    Yes     |
-   Project Manager   |      No       |   No     |    No      |     No      |    No    |     No     |
+   Vendor Admin      |      Yes      |   No     |     No     |     No      |    No    |     No     |
+   AP Manager        |      No       |   No     |    Yes     |     No      |    No    |     No     |
+   Controller        |      No       |   No     |     No     |     No      |   Yes    |     No     |
+   CFO               |      No       |   No     |     No     |    Yes      |    No    |    Yes     |
+   Project Manager   |      No       |   No     |  Coding*   |     No      |    No    |     No     |
    ```
+
+   *The PM confirms job, cost code, and receipt of the work, not payment. No one role can create a vendor *and* approve or pay it, or both enter *and* approve a journal entry. The person who issues checks should not also reconcile the bank account; the controller can do that.
 
 2. **Approval thresholds:**
    - Purchase orders: PM approves up to $10,000; VP approves $10,001-$50,000; CFO approves >$50,000
@@ -2499,7 +2497,7 @@ The audit findings are related to **lack of segregation of duties** in QuickBook
 
 **Solution 5 — Budget and ROI Analysis (Domain 3):**
 
-**3-Year Cost Estimate:**
+**3-Year Cost Estimate (illustrative):**
 
 | Cost Item | Year 1 | Year 2 | Year 3 |
 |-----------|--------|--------|--------|
@@ -2512,7 +2510,9 @@ The audit findings are related to **lack of segregation of duties** in QuickBook
 | **Total** | **$350,000** | **$105,000** | **$75,000** |
 | **Cumulative** | **$350,000** | **$455,000** | **$530,000** |
 
-**3-Year Savings and Productivity Gains:**
+**Budget check:** Year 1 uses all of the $350,000 with no contingency. Year 2, at $105,000, is **$30,000 over** the approved $75,000 annual budget. Ana should ask the board for the Year 2 amount and a contingency *now*, not after go-live.
+
+**3-Year Savings and Productivity Gains (illustrative):**
 
 | Benefit | Year 1 | Year 2 | Year 3 |
 |---------|--------|--------|--------|
@@ -2532,13 +2532,15 @@ The audit findings are related to **lack of segregation of duties** in QuickBook
 ```
 3-Year Net Benefit:   $1,095,000 - $530,000 = $565,000
 3-Year ROI:           $565,000 / $530,000 = 106.6%
-Payback period:       ~18-20 months
+Payback period:       ~19 months (12 + $170,000 / $290,000 x 12)
 ```
 
 The most significant savings come from:
 1. **Service tech efficiency** ($330K over 3 years) — eliminating daily trips to the office
 2. **Avoided losses from better visibility** ($225K over 3 years) — catching cost overruns earlier
 3. **Better estimating** ($150K over 3 years) — feeding actual costs back to estimators
+
+Treat these savings with care. Staff time saved is cash only if it reduces overtime or hiring, or produces billable work. Without the two "softest" lines (better estimating and avoided losses, $375,000), 3-year savings are $720,000 and the net benefit is $190,000.
 
 Year 1 savings are lower because the system is being implemented and users are learning. Full benefits are realized in Years 2-3.
 
@@ -2554,7 +2556,7 @@ Many field employees and office staff have used the current processes for years.
 **Challenge 2: Dual workload during transition.**
 Running two systems in parallel means double the work for 1-2 months.
 
-**Strategy:** Plan the go-live during a **slow period** (if one exists in Phoenix — perhaps mid-summer when extreme heat slows outdoor work). Bring in temporary staff or reduce project load during the transition. Limit parallel processing to 1 month maximum.
+**Strategy:** Plan the go-live during a **slow period**. For an HVAC contractor in Phoenix that is *not* summer, which is peak service season. Fall or winter is a better window. Bring in temporary staff or reduce project load during the transition. Keep the parallel run as short as the reconciliations allow, usually one or two month-end closes.
 
 **Challenge 3: Data accuracy in the new system.**
 If data is migrated incorrectly or users enter data incorrectly in the new system, trust in the system erodes quickly.
@@ -2659,7 +2661,7 @@ Using the **Association of Certified Fraud Examiners (ACFE) Fraud Tree:**
 
 **Ghost Employee Scheme — Category: Asset Misappropriation > Payroll Schemes > Ghost Employees**
 
-This is a form of occupational fraud where a non-existent employee is added to the payroll and the perpetrator collects the wages. It falls under the broader category of **asset misappropriation**, which accounts for approximately 86% of all occupational fraud cases.
+This is a form of occupational fraud where a non-existent employee is added to the payroll and the perpetrator collects the wages. It falls under the broader category of **asset misappropriation**, which appears in about 90% of the occupational fraud cases in the ACFE's [2026 Report to the Nations](https://www.acfe.com/report-to-the-nations). (A case can fall in more than one category.)
 
 **Kickback Scheme — Category: Corruption > Kickbacks**
 
@@ -2686,7 +2688,8 @@ The kickback scheme is classified as **corruption**, not asset misappropriation,
 
 3. **Lifestyle red flags:**
    - Marcus's $65,000 truck on a $95,000 salary
-   - While not conclusive, this is a "tip" indicator — the ACFE reports that tips are the most common method of fraud detection (43% of cases)
+   - While not conclusive, living beyond one's means is a well-known behavioral red flag
+- Separately, **tips** are the most common way fraud is found: about 43% of cases in the 2026 ACFE report, as [summarized here](https://www.portebrown.com/newsblog-archive/new-report-sheds-light-on-recent-fraud-trends). Heritage had no hotline
 
 ---
 
@@ -2694,7 +2697,7 @@ The kickback scheme is classified as **corruption**, not asset misappropriation,
 
 **Step 1: Secure evidence (immediately)**
 - Preserve all electronic records related to the Riverside project (email, payroll files, purchasing records)
-- Lock Marcus out of the payroll and purchasing systems (without alerting him if possible)
+- Restrict Marcus's ability to add employees, approve time, or buy from Delta, on counsel's advice about timing so he is not alerted
 - Obtain copies of bank statements for the ghost employee accounts (may require legal process)
 - Secure all timesheets, purchase orders, and delivery tickets
 
@@ -2711,7 +2714,7 @@ The kickback scheme is classified as **corruption**, not asset misappropriation,
 **Step 4: Legal and HR action**
 - Terminate Marcus's employment (with legal counsel's guidance)
 - Report the fraud to law enforcement (district attorney's office)
-- If the total loss exceeds the fidelity bond deductible ($25,000), file a claim immediately
+- **Notify the crime insurer right away**, before the investigation is finished. Policies set short notice and proof-of-loss deadlines, and coverage for an employee usually ends once the insured learns of the dishonest act
 - Consider civil litigation against Marcus and Delta Building Supply for recovery
 
 **Step 5: Notification**
@@ -2732,10 +2735,10 @@ The kickback scheme is classified as **corruption**, not asset misappropriation,
 
 | # | Weakness | Fraud It Enabled | Corrective Control |
 |---|----------|------------------|--------------------|
-| 1 | Superintendent approves own timesheets | Ghost employees | **Dual approval for payroll:** Timesheet approved by superintendent, independently verified by PM or office manager. HR verifies all new employee setups with I-9, W-4, and in-person verification. |
+| 1 | Superintendent alone approves crew timesheets | Ghost employees | **Dual approval for payroll:** Timesheet approved by superintendent, independently verified by PM or office manager. HR verifies all new employee setups with I-9, W-4, and in-person verification. |
 | 2 | No independent verification of employee existence | Ghost employees | **HR independently verifies** all new hires: I-9, background check, benefits enrollment, direct deposit verification (bank account ownership). Monthly headcount reconciliation between HR records and payroll. |
 | 3 | No competitive bidding requirement below $25,000 | Kickback scheme | **Competitive bids required** for purchases over $5,000. Approved vendor list maintained by procurement (not project superintendent). Vendor setup requires background check. |
-| 4 | No vendor approval process | Kickback scheme | **Vendor approval committee** (controller, purchasing manager, operations VP). COI disclosure required — employees must disclose relationships with vendors. Annual vendor review. |
+| 4 | No vendor approval process | Kickback scheme | **Vendor approval committee** (controller, purchasing manager, operations VP). Conflict-of-interest disclosure required — employees must disclose relationships with vendors. Annual vendor review. |
 | 5 | No purchase order requirement below $10,000 | Kickback scheme/overcharging | **POs required for all purchases over $2,500.** Three-way match (PO + delivery receipt + invoice) for payment. |
 | 6 | Material deliveries accepted by only the superintendent | Material diversion | **Independent receiving:** Material deliveries verified by a second person (assistant super, project engineer). Delivery tickets reconciled to POs weekly. |
 | 7 | No surprise job site audits | Both schemes | **Quarterly surprise audits** by the controller or internal auditor: verify headcount on-site, review material receipts, compare to reported costs. |
@@ -2766,16 +2769,18 @@ Total loss:                  $263,000
        (Expected recovery: $263,000 - $25,000 deductible)
    ```
 
+   Record the receivable only when recovery is **probable**, and only up to the recorded loss. If coverage is disputed, wait. Also check whether the two schemes count as one loss or two under the policy: a second $25,000 deductible would cut the recovery to $213,000. The employer payroll taxes and insurance paid on ghost wages are an additional loss not counted here.
+
 2. **Prior period consideration:** If the fraud spans two fiscal years and Heritage's prior year financial statements have been issued:
    - **Materiality assessment:** Is $263,000 material to Heritage's $55M revenue company? At 0.48% of revenue, it may not be material to the overall financial statements, but it is likely material to the Riverside project's profitability.
    - If material, Heritage may need to **restate** prior period financial statements (for the portion of the fraud that occurred in the prior year) under ASC 250 (Accounting Changes and Error Corrections).
    - If not material, a current-period adjustment is sufficient.
 
 3. **Tax impact:** The fraudulent payroll was likely deducted as wages for tax purposes. Heritage should:
-   - File corrected W-2s (W-2c) for the ghost employees (to void them)
-   - Consider amended returns if the deduction was taken in a prior year
-   - The loss from fraud may be deductible as a theft loss under IRC 165
-   - Insurance recovery is taxable income in the year received
+   - Correct the payroll filings for the ghost employees (Forms W-2c and 941-X, with counsel and the tax adviser)
+   - Consider amended returns if improper wage deductions were taken in a prior year
+   - A theft loss may be deductible under IRC 165 in the year of *discovery*, but only for the part with no reasonable prospect of recovery. The amount expected from insurance is not deductible while the claim is open
+   - The same dollars cannot be deducted twice, once as wages or materials and again as a theft loss
 
 4. **Disclosure:** The loss (net of insurance recovery) should be disclosed if material, either as a separate line item or in the notes to the financial statements.
 
@@ -2826,11 +2831,11 @@ Total loss:                  $263,000
    After correction:
    ```
    Percent complete: $9,537,000 / $10,737,000 = 88.82%
-   Earned revenue: 88.82% x $12,000,000 = $10,658,400
-   Earned profit: $1,121,400
+   Earned revenue: 88.82% x $12,000,000 = $10,658,843
+   Earned profit: $1,121,843
    ```
 
-   The corrected WIP shows **higher profitability** because the fraudulent costs have been removed. The project was actually performing better than reported — the fraud was masking the true profitability.
+   The corrected WIP shows **higher profitability** because the fraudulent costs have been removed. The project was performing better than reported, and the fraud was masking it. Removing the theft from cost-to-cost also follows ASC 606-10-55-21(a): costs that do not reflect progress are left out of the measure. The company as a whole is still worse off, because the $263,000 is now a separate loss.
 
 5. **Going forward:** Assign a new superintendent to the Riverside project. Conduct a complete re-estimate of cost to complete with independent verification. Review all open POs and committed costs for reasonableness.
 
@@ -2872,16 +2877,17 @@ The $238,000 recovery is well within the $500,000 policy limit. However, recover
 6. **Cooperation clause:** Heritage must cooperate fully with the insurer's investigation
 
 **Timeline:**
-- File the claim as soon as the investigation has sufficient documentation (within 30-60 days of discovery)
-- The insurer will conduct its own investigation (may take 3-6 months)
+- **Give written notice immediately on discovery.** Do not wait for complete documentation. Then file the sworn proof of loss by the policy deadline (often about 120 days; read the policy)
+- The insurer will conduct its own investigation, which can take months
 - Payment typically follows completion of the insurer's investigation
 - Heritage may need to pursue recovery from Marcus individually to satisfy the insurer's subrogation rights
 
 **Key points:**
-- The fidelity bond covers **direct losses** only — not consequential damages (lost profits on other projects, investigation costs, legal fees)
+- Fidelity coverage is for **direct losses**. Lost profits are excluded, and investigation costs and legal fees usually are too unless there is an endorsement
+- Kickback losses are harder to prove than ghost payroll. Many policies require intent to cause the employer a loss, so the $95,000 is less certain than the $168,000
 - Some policies have **per occurrence** limits vs. **aggregate** limits — verify which applies
 - If Heritage did not carry a fidelity bond, recovery would be limited to civil litigation against Marcus (who likely has limited assets)
-- This loss is a strong argument for the surety and bank requiring Heritage to increase its fidelity bond limit
+- This loss is a good reason to review the crime coverage limit, and to treat controls, not insurance, as the first defense
 
 ---
 
@@ -2907,7 +2913,7 @@ Atlas wants to acquire **Pinnacle Electric, Inc.**, a $25M electrical subcontrac
 | EBITDA | $2,750,000 (11% margin) |
 | Net income (S corp, pre-distribution) | $1,800,000 |
 | Total assets | $9,500,000 |
-| Total liabilities | $4,200,000 |
+| Total liabilities | $4,200,000 (including $1,300,000 of equipment loans, its only interest-bearing debt) |
 | Stockholders' equity (book value) | $5,300,000 |
 | Tangible net worth | $4,800,000 |
 | Goodwill/intangibles on books | $500,000 (customer relationships from a prior acquisition) |
@@ -2982,24 +2988,24 @@ Add back: Personal expenses run through company: +$75,000
 Normalized EBITDA:                       $2,775,000
 
 EBITDA multiple for electrical subs:     4.0x - 6.0x
-(Specialty contractors with strong margins
-and licensed workforce command higher multiples)
+(illustrative; a real appraisal must support it)
 
 Enterprise value (at 5.0x):              $13,875,000
-Less: Interest-bearing debt:             -$2,500,000
-Equity value:                            $11,375,000
+Less: Interest-bearing debt:             -$1,300,000
+Equity value:                            $12,575,000
 ```
 
 **Market Approach (Comparable Transactions):**
 
 ```
-Electrical contractor acquisitions (2023-2025):
+Electrical contractor acquisitions (illustrative):
   Revenue multiples: 0.30x - 0.60x
   EBITDA multiples: 4.0x - 6.5x
 
-Revenue-based: $25,000,000 x 0.45 = $11,250,000
-EBITDA-based: $2,775,000 x 5.0 = $13,875,000 (enterprise value)
-                                  = $11,375,000 (equity value)
+Revenue-based: $25,000,000 x 0.45 = $11,250,000 (enterprise value)
+               Less debt $1,300,000 = $ 9,950,000 (equity value)
+EBITDA-based:  $2,775,000 x 5.0  = $13,875,000 (enterprise value)
+               Less debt $1,300,000 = $12,575,000 (equity value)
 ```
 
 **Valuation Summary:**
@@ -3007,17 +3013,17 @@ EBITDA-based: $2,775,000 x 5.0 = $13,875,000 (enterprise value)
 | Method | Equity Value |
 |--------|-------------|
 | Asset Approach | $6,500,000 |
-| Income Approach (5.0x) | $11,375,000 |
-| Market Approach (revenue) | $11,250,000 |
-| Market Approach (EBITDA) | $11,375,000 |
+| Income Approach (5.0x) | $12,575,000 |
+| Market Approach (revenue) | $9,950,000 |
+| Market Approach (EBITDA) | $12,575,000 |
 
 **Likely purchase price range: $10,000,000 - $13,000,000**
 
-The asset approach provides the floor — no rational buyer would sell for less than the adjusted net assets. The income and market approaches converge around $11M-$12M, reflecting the company's earning power.
+The asset approach provides the floor — a rational *seller* would rarely accept less than the adjusted net assets. The income and market approaches bracket roughly $10M-$12.6M, reflecting the company's earning power.
 
 **Recommended offer: $11,500,000** with potential earn-out provisions tied to Pinnacle retaining key electricians and meeting EBITDA targets for 2 years post-acquisition.
 
-**Key valuation issue:** Tom Rivera's electrical contractor license is **personal** to Tom. If Tom retires, someone else at Pinnacle must hold the license. If the two VPs are licensed, this is not a problem. If only Tom is licensed, there is a significant key-person risk that reduces the value.
+**Key valuation issue:** Tom Rivera's electrical contractor license is **personal** to Tom. If Tom retires, someone else at Pinnacle must qualify for the license. (Electrician and contractor licensing rules vary by state and city; confirm the qualifying-party rules before closing.) If the two VPs are licensed, this is not a problem. If only Tom is licensed, there is a significant key-person risk that reduces the value.
 
 ---
 
@@ -3084,39 +3090,39 @@ The asset approach provides the floor — no rational buyer would sell for less 
 
 | Party | Impact |
 |-------|--------|
-| **Tom (Seller)** | Sells S corp stock → long-term capital gain (if held >1 year). Tax rate: 20% + 3.8% NIIT = 23.8%. On $12M purchase price with $1M basis: $11M gain x 23.8% = **$2,618,000 tax**. Single-layer taxation (S corp = no corporate-level tax). |
-| **Atlas (Buyer)** | Acquires stock → takes over Pinnacle with its existing tax basis in assets (carryover basis). **No step-up in asset basis**. Atlas gets no additional depreciation deductions. Pinnacle's historical tax attributes (including any tax liabilities) transfer to Atlas. |
+| **Tom (Seller)** | Sells S corp stock → long-term capital gain (if held >1 year). On a $12M price with $1M basis: $11M gain x 20% = **$2,200,000 federal tax**. The 3.8% NIIT generally does not reach gain tied to an active business in which an S corporation owner materially participates (IRC 1411(c)(4)). If Tom were passive, the rate would be 23.8%, or $2,618,000. State tax is extra. No corporate-level tax. |
+| **Atlas (Buyer)** | Acquires stock → takes over Pinnacle with its existing tax basis in assets (carryover basis). **No step-up in asset basis**. Atlas gets no additional depreciation deductions. Pinnacle's history, including unknown tax and legal liabilities, comes with it. Its S election ends, because a C corporation cannot be an S corporation shareholder. |
 
 **Asset Purchase:**
 
 | Party | Impact |
 |-------|--------|
-| **Tom (Seller)** | The S corp sells its assets → the gain is allocated among asset classes (ordinary income for inventory and receivables, capital gain for equipment, goodwill). The gain flows through to Tom on his K-1. **Problem for Tom:** Ordinary income on some assets (depreciation recapture, receivables) is taxed at up to 37%, not 23.8%. Then the S corp distributes the cash and liquidates → second layer of tax on the liquidating distribution if the distribution exceeds basis. Total tax burden is **higher** for the seller in an asset purchase. |
-| **Atlas (Buyer)** | Acquires assets → gets a **stepped-up basis** in all assets equal to the purchase price. Atlas allocates the purchase price under IRC 1060 (similar to ASC 805). Equipment gets depreciated from FMV. Goodwill ($5.5M+ estimated) is amortizable over 15 years under IRC 197. **Significant tax benefit to Atlas.** |
+| **Tom (Seller)** | The S corp sells its assets → the gain is allocated among asset classes (ordinary income for inventory and receivables, capital gain for equipment, goodwill). The gain flows through to Tom on his K-1. **Problem for Tom:** Some of the gain (mainly depreciation recapture on equipment, and any receivables not yet taxed) is ordinary income at up to 37%. There is usually **no second layer of tax** when the S corp liquidates, because the gain passed through to Tom raises his stock basis. The exception is corporate-level built-in gains tax if Pinnacle was a C corp within the last 5 years. Total tax is usually **somewhat higher** for the seller in an asset purchase. |
+| **Atlas (Buyer)** | Acquires assets → gets a **stepped-up basis** in all assets equal to the purchase price. Atlas allocates the purchase price under IRC 1060 (similar to ASC 805). Equipment is depreciated from FMV and may qualify for 100% bonus depreciation, which is permanent for qualifying property acquired after January 19, 2025. Goodwill and other intangibles (about $6.4M here, see Solution 4) are amortizable over 15 years under IRC 197. **Significant tax benefit to Atlas.** |
 
 **Tax Comparison Summary:**
 
 | Structure | Seller (Tom) | Buyer (Atlas) |
 |-----------|-------------|---------------|
 | Stock Purchase | Favorable (LTCG rates) | Unfavorable (no step-up) |
-| Asset Purchase | Unfavorable (ordinary income on some assets) | Favorable (step-up, depreciation, 197 amortization) |
+| Asset Purchase | Less favorable (ordinary income on some assets) | Favorable (step-up, depreciation, 197 amortization) |
 
 **Likely structure:** The seller almost always prefers a stock deal; the buyer almost always prefers an asset deal. The resolution usually involves a **price adjustment** — Atlas pays a slightly higher price in exchange for Tom agreeing to an asset purchase structure, compensating Tom for the additional tax cost.
 
 **Alternative: Section 338(h)(10) Election:**
-If Atlas purchases the S corp stock, the parties can jointly elect under **IRC 338(h)(10)** to treat the stock purchase as a **deemed asset purchase** for tax purposes. This gives Atlas the tax benefits of an asset purchase (step-up) while legally acquiring the stock (preserving contracts, licenses, and relationships). Tom recognizes gain as if the assets were sold. This election requires **both buyer and seller consent** and is commonly used in S corp acquisitions.
+If Atlas purchases the S corp stock, the parties can jointly elect under **IRC 338(h)(10)** to treat the stock purchase as a **deemed asset purchase** for tax purposes. This gives Atlas the tax benefits of an asset purchase (step-up) while legally acquiring the stock (preserving contracts, licenses, and relationships). Tom recognizes gain as if the assets were sold. This election requires a **corporate buyer** that acquires at least 80% of the stock by purchase within 12 months, and **both buyer and seller consent**. It is commonly used in S corp acquisitions.
 
 Estimated benefit of 338(h)(10) to Atlas:
 ```
-Goodwill amortization (~$5,500,000 over 15 years):
-  Annual amortization: $366,667
-  Annual tax savings (at 21% corporate rate): $77,000
-  15-year total tax savings: $1,155,000
+Goodwill and other intangibles ($6,400,000 over 15 years):
+  Annual amortization: $426,667
+  Annual tax savings (at 21% corporate rate): $89,600
+  15-year total tax savings: $1,344,000
 
-Equipment step-up depreciation ($900,000 over 5-7 years):
-  Annual tax savings: ~$27,000 - $38,000
+Equipment step-up ($900,000), if 100% bonus depreciation applies:
+  First-year tax savings: $189,000
 
-Total present value of tax benefits: ~$800,000 - $1,000,000
+Total present value at a 6%-8% discount rate: about $940,000 - $1,050,000
 ```
 
 This quantifies how much Atlas could afford to increase the purchase price to compensate Tom for the additional tax cost of the 338(h)(10) election.
@@ -3125,45 +3131,52 @@ This quantifies how much Atlas could afford to increase the purchase price to co
 
 **Solution 4 — Purchase Price Allocation / ASC 805 (Domain 2):**
 
-Under **ASC 805 (Business Combinations)**, when Atlas acquires Pinnacle, it must allocate the purchase price to the identifiable assets acquired and liabilities assumed at their **fair values**. Any excess of the purchase price over the net fair value of identifiable assets is recorded as **goodwill**.
+Under **ASC 805 (Business Combinations)**, when Atlas acquires Pinnacle, it must allocate the purchase price to the identifiable assets acquired and liabilities assumed at their **fair values**. (One exception: contract assets and liabilities are measured under ASC 606, per ASU 2021-08.) Any excess of the purchase price over the net fair value of identifiable assets is recorded as **goodwill**.
 
-**Purchase Price Allocation (assuming $12,000,000 stock purchase):**
+**Purchase Price Allocation (assuming a $12,000,000 stock purchase with a 338(h)(10) election, so tax basis equals fair value and there is no deferred tax on the step-up):**
 
 | Asset/Liability | Book Value | Fair Value | Notes |
 |-----------------|-----------|------------|-------|
-| Cash | $500,000 | $500,000 | |
-| Accounts receivable | $3,800,000 | $3,700,000 | Less allowance for doubtful accounts |
+| Cash | $1,000,000 | $1,000,000 | |
+| Accounts receivable | $3,800,000 | $3,700,000 | Net of amounts not expected to be collected |
 | Contract assets (underbillings) | $400,000 | $400,000 | |
 | Inventory/materials | $300,000 | $300,000 | |
 | Vehicles and equipment | $3,200,000 | $4,100,000 | Appraised FMV |
 | Other current assets | $300,000 | $300,000 | |
-| Customer relationships | $0 | $1,200,000 | Identified intangible — valued using income approach |
+| Customer relationships | $500,000 | $1,200,000 | Identified intangible, valued using an income approach; replaces the old book amount |
 | Trade name ("Pinnacle Electric") | $0 | $300,000 | Identified intangible |
 | Backlog (in-progress contracts) | $0 | $600,000 | Identified intangible — expected profit on backlog |
 | Assembled workforce | $0 | $0 | Not separately recognized under ASC 805 |
-| **Total identified assets** | | **$11,400,000** | |
+| **Total identified assets** | **$9,500,000** | **$11,900,000** | |
 | Less: Accounts payable | ($1,500,000) | ($1,500,000) | |
 | Less: Accrued liabilities | ($800,000) | ($800,000) | |
 | Less: Overbillings | ($600,000) | ($600,000) | |
 | Less: Equipment loans | ($1,300,000) | ($1,300,000) | |
-| **Total identified liabilities** | | **($4,200,000)** | |
-| **Net identified assets at FV** | | **$7,200,000** | |
+| **Total identified liabilities** | **($4,200,000)** | **($4,200,000)** | |
+| **Net identified assets** | **$5,300,000** | **$7,700,000** | |
 | **Purchase price** | | **$12,000,000** | |
-| **Goodwill** | | **$4,800,000** | |
+| **Goodwill** | | **$4,300,000** | |
 
 **Key points:**
 
-1. **Goodwill of $4,800,000** represents the premium Atlas is paying for Pinnacle's going-concern value: its workforce, reputation, bonding capacity, and synergies with Atlas's operations. Goodwill is **not amortized** under GAAP — it is tested annually for impairment.
+1. **Goodwill of $4,300,000** represents the premium Atlas is paying for Pinnacle's going-concern value: its workforce, reputation, bonding capacity, and synergies with Atlas's operations. By default, goodwill is **not amortized** under GAAP and is tested for impairment at least annually. A **private company** such as Atlas may instead elect to amortize it straight-line over 10 years or less and test it only when a triggering event occurs (ASU 2014-02).
 
 2. **Customer relationships ($1,200,000)** are an identifiable intangible asset amortized over their estimated useful life (typically 5-10 years for construction relationships).
 
 3. **Trade name ($300,000)** may have an indefinite or finite life depending on whether Atlas plans to continue using the "Pinnacle Electric" name.
 
-4. **Backlog ($600,000)** is the expected profit embedded in Pinnacle's in-progress contracts. It is amortized as the contracts are completed (typically within 12-18 months).
+4. **Backlog ($600,000)** is the value of the expected profit in signed contracts, after a fair return on the assets needed to perform them. It is amortized as the contracts are completed (typically within 12-18 months).
 
 5. **Assembled workforce** — the value of having 60 licensed electricians — is NOT separately recognized under ASC 805. Its value is subsumed into goodwill. This is significant because the workforce is arguably the most valuable asset.
 
 6. **Deferred tax implications:** The step-up in equipment and identified intangibles creates a **deferred tax liability** (the tax basis of the assets remains at historical cost in a stock deal unless a 338(h)(10) election is made). This deferred tax liability reduces the net identified assets and increases goodwill.
+
+   ```
+   Without the election (assume book basis = tax basis, 25% combined rate):
+   Net step-up: $11,900,000 - $9,500,000 = $2,400,000
+   Deferred tax liability: $2,400,000 x 25% = $600,000
+   Goodwill: $4,300,000 + $600,000 = $4,900,000
+   ```
 
 ---
 
@@ -3216,44 +3229,49 @@ Under **ASC 805 (Business Combinations)**, when Atlas acquires Pinnacle, it must
 
 **How the acquisition affects Atlas's bonding:**
 
-**Combined financial picture:**
+**Combined financial picture** (assumes the $12M price is fully financed with new debt; dollars in millions):
 
 ```
-                        Atlas     Pinnacle    Combined
-Revenue:              $100.0M      $25.0M     $125.0M
-Total assets:          $35.0M       $9.5M      $44.5M
-Total liabilities:     $18.0M       $4.2M      $22.2M
-Equity:                $17.0M       $5.3M      $22.3M*
-Bonded backlog:        $78.0M      $18.0M      $96.0M
-Bonding capacity:
-  Single:              $40.0M         -         TBD
-  Aggregate:          $120.0M         -         TBD
+                        Atlas     Pinnacle   Deal entries   Combined
+                                 (fair value)
+Revenue (before interco
+  eliminations):       $100.0M      $25.0M          -        $125.0M
+Total assets:           $35.0M      $11.9M       +$4.3M*      $51.2M
+Total liabilities:      $18.0M       $4.2M      +$12.0M       $34.2M
+Equity:                 $17.0M       $7.7M       -$7.7M       $17.0M
+Backlog:                $78.0M      $18.0M          -         $96.0M**
 
-* Equity increases by less than Pinnacle's $5.3M because
-  goodwill ($4.8M) is intangible and sureties discount intangibles
+*  Goodwill
+** Before removing any Pinnacle backlog that is work for Atlas
 ```
+
+Pinnacle's equity is **eliminated** in consolidation. Buying a company with cash or debt does not add its equity to Atlas's.
 
 **Surety analysis:**
 
 1. **Tangible net worth impact:**
    ```
-   Atlas pre-acquisition TNW:           $17,000,000
-   Less: Purchase price financed:       -$12,000,000 (debt or cash reduction)
-   Plus: Pinnacle net tangible assets:   +$7,200,000
-   Less: Goodwill (intangible):          -$4,800,000
-   Estimated post-acquisition TNW:       $7,400,000
+   Atlas equity (assume all tangible):          $17,000,000
+   Less: Goodwill acquired:                     -$4,300,000
+   Less: Other intangibles acquired
+         ($1.2M + $0.3M + $0.6M):               -$2,100,000
+   Estimated post-acquisition TNW:              $10,600,000
+
+   Cross-check: $17.0M - $12.0M paid + $5.6M net tangible assets = $10.6M
+   Total liabilities / TNW: before $18.0M / $17.0M = 1.1
+                            after  $34.2M / $10.6M = 3.2
    ```
 
-   The acquisition **significantly reduces** Atlas's tangible net worth because of the goodwill component. Sureties focus on TNW, not total equity. A drop from $17M to $7.4M in TNW will concern the surety.
+   The acquisition **significantly reduces** Atlas's tangible net worth and triples its leverage. Sureties focus on TNW, not total equity. A drop from $17M to $10.6M, with liabilities above 3x TNW, will concern the surety. (Without the 338(h)(10) election, TNW would be about $10.0M.)
 
-2. **Working capital impact:** If Atlas uses cash or draws on its LOC to fund the acquisition, working capital drops proportionally. The surety will want to see that Atlas can still support its $96M combined backlog.
+2. **Working capital impact:** If Atlas uses cash or draws on its LOC to fund the acquisition, working capital drops dollar for dollar. Term debt hurts it less: only the portion due within 12 months is current. The surety will want to see that Atlas can still support its $96M combined backlog.
 
 3. **What the surety wants to see:**
 
    a. **Financing plan:** How is the $12M acquisition financed? Options:
       - Cash ($8M LOC draw + $4M cash) — severely impacts liquidity
       - Seller note ($8M to Tom over 5 years + $4M cash) — preserves some liquidity
-      - Bank acquisition loan ($10M term loan + $2M cash) — best for bonding, spreads the cost
+      - Bank acquisition loan ($10M term loan + $2M cash) — protects working capital, but adds leverage and debt service
 
    b. **Pro forma financial statements:** Combined balance sheet, income statement, and WIP schedule showing the merged entity can support the bonded program.
 
@@ -3265,7 +3283,7 @@ Bonding capacity:
 
 4. **Positive signals for the surety:**
    - Vertical integration reduces subcontractor default risk (Atlas was previously exposed to $12M/year in electrical subcontractor risk)
-   - Pinnacle's 11% EBITDA margin is healthy (stronger than typical GC margins)
+   - Pinnacle's 11% EBITDA margin is healthy
    - The acquisition adds licensed, experienced workforce
    - Atlas and Pinnacle have a 20+ project track record together
 
@@ -3275,26 +3293,30 @@ Bonding capacity:
    - Key-person risk if Tom Rivera or the VPs leave
    - Atlas is entering a trade (self-performing electrical) it has not previously managed
 
-**Recommendation:** Finance the acquisition with a combination of a $8M bank term loan (5-7 year term) and a $4M seller note from Tom (5-year term with subordination to the bank). This preserves cash and working capital while spreading the acquisition cost. Present the surety with a detailed integration plan and 3-year financial projections showing the combined entity's improved earning power and reduced subcontractor risk.
+**Recommendation:** Finance the acquisition with a combination of an $8M bank term loan (5-7 year term) and a $4M seller note from Tom (5-year term with subordination to the bank). This preserves cash and most working capital while spreading the acquisition cost. Ask the surety *before* signing whether it will treat a fully subordinated seller note as quasi-equity, and be ready to put in more cash equity if leverage of about 3x TNW is too high. Present the surety with a detailed integration plan and 3-year financial projections showing the combined entity's improved earning power and reduced subcontractor risk.
 
 ---
 
 ## Study Tips for Case Study Scenarios
 
-1. **Practice the calculations.** The WIP schedule, percent complete, earned value, and valuation calculations appear across multiple scenarios. Work through them until they are second nature.
+1. **Practice the calculations.** The WIP schedule, percent complete, earned value, and valuation calculations appear across multiple scenarios. Work through them until you can do them without notes.
 
-2. **Understand the "why" not just the "what."** The CCIFP exam tests whether you understand *why* a rule exists, not just whether you can memorize it. For example, why must losses be recognized immediately but profits are recognized over time? (Conservatism principle.)
+2. **Understand the "why" not just the "what."** The CCIFP exam tests whether you understand *why* a rule exists, not just whether you can memorize it. For example, why must losses be recognized immediately but profits are recognized over time? (So a known loss is never carried forward as if it were an asset.)
 
-3. **Look for cross-domain connections.** Every scenario in this document touches 3-6 domains. The exam will test your ability to see how a single business event (like crossing the gross receipts threshold) cascades across tax, accounting, cash flow, and bonding.
+3. **Look for cross-domain connections.** Every scenario in this document touches several domains. Practice seeing how a single business event (like crossing the gross receipts threshold) cascades across tax, accounting, cash flow, and bonding.
 
-4. **Remember the practical side.** The CCIFP is a *practitioner* exam. It tests what a construction CFO would actually do, not just theoretical accounting. Communication with the surety, bank, and owner is just as important as the journal entries.
+4. **Remember the practical side.** The CCIFP is aimed at practitioners, so ask what a construction CFO would actually do. Communication with the surety, bank, and owner is just as important as the journal entries.
 
-5. **Study the thresholds.** Key numbers to memorize:
-   - $29M gross receipts threshold (adjusted annually for inflation)
+5. **Study the thresholds.** Learn the *rule* first, then the current number:
+   - Gross receipts test, 3 prior years: $31M (2025), **$32M (2026)**, $33M (2027). Older materials may use $29M (2023)
    - IRC 460 long-term contract rules
-   - Section 163(j) interest limitation (30% of ATI)
-   - Section 481(a) adjustment spread (4 years for positive, 1 year for negative)
-   - Estate tax exemption ($13.61M per person, 2024)
+   - Section 163(j) interest limitation (30% of ATI, with depreciation added back again from 2025)
+   - Section 481(a) adjustment spread (4 years for positive, 1 year for negative), and **no** 481(a) adjustment for long-term contract changes made on a cut-off basis
+   - Estate tax exclusion ($15M per person for 2026, $15.48M for 2027)
    - ESOP Section 1042 requirements (30% ownership, qualified replacement property)
 
-6. **Use the scenarios as a self-test.** Cover the solutions, read the situation and questions, and write your own answers. Then compare. The gaps in your knowledge will become immediately apparent.
+6. **Use the scenarios as a self-test.** Cover the solutions, read the situation and questions, and write your own answers. Then compare. That shows you what to study next.
+
+---
+
+*Last Updated: December 2026. Tax figures are stated for the year shown. Study aid only: see the [full disclaimer](../README.md#important-disclaimer).*

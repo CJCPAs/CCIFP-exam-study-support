@@ -1,8 +1,10 @@
-# Domain 3: Cost Accounting & Budgeting (~15% of Exam)
+# Domain 3: Cost Accounting & Budgeting
+
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](README.md#important-disclaimer).*
 
 > **The bridge between estimating and financial reporting.** Domain 3 tests your ability to track costs at the job level, allocate overhead fairly, evaluate equipment decisions, and use variance analysis to predict project outcomes. If Domain 2 is about *reporting* construction financials, Domain 3 is about *generating* the data that makes those reports meaningful.
 
-**Exam weight**: ~15% (~30 questions out of 200)
+**Exam weight**: This guide supports mainly the official **Budgeting and Planning** domain (**14%**, about 28 of 200 questions). Job costing and estimates at completion also feed **Accounting and Reporting (23%)** and **Income Recognition (21%)** ([exam content](https://ccifp.cfma.org/examcontent)). "Domain 3" is this repo's module number, not an official domain number.
 
 **Key relationships**: Domain 3 feeds directly into Domain 2 (WIP schedules rely on accurate job costs) and Domain 5 (internal controls over cost reporting). Expect cross-domain questions.
 
@@ -41,7 +43,7 @@ Job Number: 2024-015 (Riverside Office Building)
 ├── Phase 04: Masonry
 │   ├── Cost Type 1: Labor          $18,000
 │   └── ...
-└── Phase 16: Electrical
+└── Phase 26: Electrical
     ├── Cost Type 3: Subcontractor  $245,000
     └── ...
 ```
@@ -56,8 +58,11 @@ Construction companies use **cost code systems** to organize costs consistently 
 | 04 | Masonry | 04-200 Unit Masonry |
 | 05 | Metals | 05-100 Structural Steel |
 | 09 | Finishes | 09-200 Plaster, 09-600 Flooring |
-| 15 | Mechanical | 15-100 Plumbing, 15-500 HVAC |
-| 16 | Electrical | 16-100 Wiring, 16-400 Switchgear |
+| 22 | Plumbing | 22-100 Piping, 22-400 Fixtures |
+| 23 | HVAC | 23-300 Ductwork, 23-700 Air handling units |
+| 26 | Electrical | 26-050 Wiring, 26-240 Switchgear |
+
+*Since 2004 MasterFormat has used about 50 divisions and six-digit section numbers. Many contractors still use shortened codes like these, or the older 16-division numbering (15 = Mechanical, 16 = Electrical), so recognize both.*
 
 The **chart of accounts** for a construction company bridges the job cost system to the general ledger. A typical construction GL has:
 
@@ -78,11 +83,11 @@ The **chart of accounts** for a construction company bridges the job cost system
 | **Equipment** | Equipment used on the specific job | Crane rental, excavator charges, concrete pump |
 | **Other Direct** | Miscellaneous job-specific costs | Permits, testing, temporary utilities, bonds |
 
-**Indirect costs** cannot be traced to a single job:
+**Indirect costs** support the work but are not tied to a specific work item. Field overhead can usually be traced to a job; home office overhead cannot:
 
 | Category | Examples |
 |----------|----------|
-| **Field overhead** | Superintendent salary, job trailer, temporary fencing, site cleanup |
+| **Field (job) overhead** | Superintendent, job trailer, temporary fencing, site cleanup. When dedicated to one job, charge it directly to that job; allocate it only when shared among jobs |
 | **Home office overhead** | Rent, accounting staff, executive salaries, insurance, IT |
 
 ### Committed Costs vs. Actual Costs vs. Projected Final Costs
@@ -91,7 +96,7 @@ This is a critical distinction for job cost reporting:
 
 | Term | Definition | Example |
 |------|------------|---------|
-| **Committed costs** | Obligations via POs and subcontracts, not yet billed/paid | Signed sub contract for $500K; only $200K billed so far. Committed = $500K |
+| **Committed costs** | Obligations via POs and subcontracts, not yet billed/paid | Signed sub contract for $500K; $200K billed so far. Total commitment = $500K; remaining (unbilled) commitment = $300K |
 | **Actual costs** | Costs incurred and recorded in the accounting system | Invoices posted, payroll charged, materials received |
 | **Projected final cost** | Estimate of total cost at job completion | Actual to date + remaining committed + estimate to complete uncommitted work |
 
@@ -113,7 +118,7 @@ Modern construction accounting systems provide real-time (or near-real-time) job
 
 > **Why This Matters**: A project manager who reviews job costs monthly instead of weekly can miss a $50,000 overrun in concrete labor that, caught early, could have been corrected by reassigning crew. Job cost reports are the early warning system of construction finance.
 
-> **Exam Alert**: The exam tests whether you understand the *flow* of cost data: estimate to budget to actual to projected final cost. Know the difference between committed and actual costs -- a common trap is treating committed costs as if they are already recorded expenses. They are not on the income statement until the work is performed and billed, but they ARE used in projections.
+> **Exam Alert**: The exam tests whether you understand the *flow* of cost data: estimate to budget to actual to projected final cost. Know the difference between committed and actual costs -- a common trap is treating committed costs as if they are already recorded expenses. They are not on the income statement until the work is performed (even if the sub has not billed yet, in which case accrue the cost), but they ARE used in projections.
 
 ---
 
@@ -178,6 +183,8 @@ Notice how Job C receives $240,000 under direct costs but only $120,000 under la
 
 ### Consistency in Application
 
+**Home office overhead is not a GAAP contract cost.** Allocating G&A to jobs is a management tool for pricing and bid analysis. For financial statements, general and administrative costs are expensed as incurred unless the contract explicitly lets the contractor charge them to the customer (ASC 340-40-25-8), so keep them out of the cost-to-cost calculation in the WIP schedule. G&A that the contract makes chargeable can be included, but only if it depicts progress on the work (ASC 606-10-55-21).
+
 > **Exam Alert**: GAAP and sound management both require **consistency** in cost allocation methods. You cannot switch allocation bases period to period to make jobs look more profitable. Once a method is selected, it should be applied consistently unless there is a valid business reason to change, and any change should be disclosed. The exam may present a scenario where switching methods artificially improves a job's margin -- the correct answer is that this is improper.
 
 > **Why This Matters**: Overhead allocation directly impacts job profitability, which drives bonuses, bid strategy, and management decisions. A contractor who allocates overhead poorly may think Job A is profitable when it is actually losing money, and underbid future similar work.
@@ -216,6 +223,8 @@ For a $500,000 excavator with 5-year life:
 Average Investment = ($500,000 x 6) / (2 x 5) = $300,000
 Interest Cost at 8% = $300,000 x 0.08 = $24,000/year
 ```
+
+*This version of the formula ignores salvage value. The fuller version is [P(n+1) + S(n-1)] / 2n. With a $100,000 salvage value: ($500,000 x 6 + $100,000 x 4) / 10 = $340,000, or $27,200 of interest at 8%. Use the version the question gives you; the example below uses the simplified one.*
 
 ### Operating Costs (Variable Costs)
 
@@ -334,7 +343,7 @@ The owner pays actual costs plus a fee:
 | Variation | Description | Risk Allocation |
 |-----------|-------------|----------------|
 | **Cost + Fixed Fee** | Owner pays all costs + agreed fixed fee | Owner bears cost risk |
-| **Cost + Percentage** | Owner pays all costs + % markup on costs | Owner bears cost risk; contractor incentive to increase costs |
+| **Cost + Percentage** | Owner pays all costs + % markup on costs | Owner bears cost risk; contractor incentive to increase costs. **Prohibited on federal contracts** ([FAR Subpart 16.1](https://www.ecfr.gov/current/title-48/chapter-1/subchapter-C/part-16/subpart-16.1)) |
 | **Guaranteed Maximum Price (GMP)** | Cost-plus with a ceiling; contractor absorbs overruns above GMP | Shared risk; savings often shared |
 
 #### Time & Materials (T&M)
@@ -401,7 +410,7 @@ Direct Costs (labor + materials + subs + equipment + other)
 | Contingency | $182,400 | 2% of subtotal |
 | Escalation | $136,800 | 1.5% for 18-month project |
 | Subtotal | $9,439,200 | |
-| Profit | $471,960 | 5% margin |
+| Profit | $471,960 | 5% markup on cost (= 4.8% margin on the bid price) |
 | **Bid Price** | **$9,911,160** | |
 
 ### Bid Strategy and Risk Pricing
@@ -480,7 +489,7 @@ Example:
 
 Three common methods:
 
-1. **Percentage method**: Cost to complete = (Budget - Actual) based on % complete
+1. **Percentage method**: Cost to complete = (Actual cost to date / physical % complete) - Actual cost to date
    - Simple but assumes future performance matches past performance
 2. **Unit cost method**: Remaining units x revised unit cost
    - More accurate when productivity has changed
@@ -601,12 +610,12 @@ SPI = EV / PV = $1,000,000 / $1,200,000 = 0.83  -- only completing 83% of planne
 **Step 4: Forecast completion**
 
 ```
-EAC = BAC / CPI = $2,000,000 / 0.91 = $2,197,802
+EAC = BAC / CPI = $2,000,000 / 0.9091 = $2,200,000   (use the unrounded CPI)
 
-VAC = BAC - EAC = $2,000,000 - $2,197,802 = ($197,802)  -- expected $197,802 OVER BUDGET
+VAC = BAC - EAC = $2,000,000 - $2,200,000 = ($200,000)  -- expected $200,000 OVER BUDGET
 ```
 
-**Interpretation**: This project is in trouble. For every dollar of budgeted work, the contractor is spending $1.10. The project is also only 83% on schedule. If current trends continue, the project will cost approximately $2.2 million instead of $2.0 million -- a $198K overrun.
+**Interpretation**: This project is in trouble. For every dollar of budgeted work, the contractor is spending $1.10. It has also completed only 83% of the work planned to date. If current trends continue, the project will cost $2.2 million instead of $2.0 million -- a $200K overrun.
 
 ### When to Use EVM in Construction
 
@@ -672,15 +681,22 @@ Job B has lower gross margin *and* absorbs more overhead because it has higher d
 ### Break-Even Analysis Incorporating Overhead
 
 ```
-Break-Even Revenue = Fixed Costs (G&A + Job Overhead) / Gross Margin %
+Break-Even Revenue = Total Fixed Costs / Contribution Margin %
+  Total fixed costs = G&A + fixed job overhead
+  Contribution margin % = (Revenue - Variable Costs) / Revenue
 
 Example:
   Annual G&A overhead: $1,500,000
-  Target gross margin: 20%
-  Break-even revenue: $1,500,000 / 0.20 = $7,500,000
+  Fixed job overhead: $500,000
+  Variable costs: 75% of revenue, so contribution margin = 25%
+  Break-even revenue: $2,000,000 / 0.25 = $8,000,000
 
-  The company must generate $7.5M in revenue just to cover G&A.
-  Everything above $7.5M contributes to profit.
+  Check: $8,000,000 - $6,000,000 variable - $2,000,000 fixed = $0
+  Each revenue dollar above $8.0M adds about $0.25 of profit,
+  as long as fixed costs do not rise.
+
+  Do not divide by gross margin after fixed job overhead. That
+  percentage changes with revenue, so the answer comes out wrong.
 ```
 
 ### Under/Over-Absorbed Overhead
@@ -708,7 +724,7 @@ Under-absorbed overhead: $1,300,000 - $1,100,000 = $200,000
 
 This $200,000 must be recognized as an additional expense -- it was not recovered through job charges.
 
-> **Why This Matters**: Overhead is often 15-25% of a contractor's total costs. A company that does not understand its true overhead rate will consistently misprice work. Underbidding by 2-3% on overhead can turn every job into a loss leader.
+> **Why This Matters**: Field and home office overhead together are a large share of a contractor's costs. A company that does not understand its true overhead rate will consistently misprice work. Underbidding by 2-3% on overhead can turn every job into a loss leader.
 
 > **Exam Alert**: Know how to calculate an overhead rate, apply it to a job, and determine whether overhead is under- or over-absorbed. The exam also tests whether you understand that overhead allocation affects job profitability *reporting* -- a job that looks profitable under one allocation method may look unprofitable under another. The actual total company profit does not change; only the distribution across jobs changes.
 
@@ -737,7 +753,7 @@ Change orders modify the original contract -- adding scope, deleting scope, or c
 | **Lump sum** | Scope is well-defined | "Add the conference room for $45,000" |
 | **Unit price** | Quantities uncertain but unit costs agreed | "Additional excavation at $18/CY" |
 | **T&M (time & materials)** | Scope undefined; work needed immediately | Emergency shoring at actual cost + markup |
-| **Cost-plus percentage** | Complex scope, open-ended duration | Cost + 15% markup |
+| **Cost-plus percentage** | Complex scope, open-ended duration (not allowed on federal contracts) | Cost + 15% markup |
 
 ### Documentation Requirements
 
@@ -757,7 +773,7 @@ This is a critical exam topic that bridges Domains 2 and 3:
 | Status | Revenue Recognition | Cost Treatment |
 |--------|-------------------|----------------|
 | **Approved and signed** | Include in contract value | Include in job cost budget |
-| **Pending (probable approval)** | May include revenue if approval probable and amount estimable (ASC 606 variable consideration) | Include anticipated costs in projections |
+| **Pending (probable approval)** | May include revenue only if the right to it is enforceable, and only to the extent it is probable that a significant reversal will not occur (ASC 606 variable consideration) | Include anticipated costs in projections |
 | **Disputed / Claims** | Generally do NOT include revenue until resolved (constrained variable consideration under ASC 606) | Include costs incurred to date; estimate remaining costs |
 
 Under **ASC 606**, a contractor may include estimated variable consideration (including change orders) in the transaction price only to the extent it is *probable* that a significant revenue reversal will *not* occur. This is the **constraint on variable consideration**.
@@ -789,7 +805,7 @@ Revised margin:        $1,570,000 (15.2%)
 
 > **Why This Matters**: Change orders can make or break a job's profitability. A $20 million highway project might have $3-5 million in change orders. How those changes are priced, documented, and accounted for directly impacts the WIP schedule, financial statements, and ultimately bonding capacity.
 
-> **Exam Alert**: The exam tests change order accounting treatment extensively. Key rule: approved change orders are included in revenue and budget. Disputed/unapproved change orders require judgment under ASC 606's variable consideration guidance. The safe exam answer is to NOT recognize revenue for disputed amounts unless there is strong evidence of probable approval. Always include the costs, though -- you cannot ignore costs just because you have not been paid.
+> **Exam Alert**: The exam tests change order accounting treatment extensively. Key rule: approved change orders are included in revenue and budget. Disputed/unapproved change orders require judgment under ASC 606's variable consideration guidance. The safe exam answer is to NOT recognize revenue for disputed amounts unless there is an enforceable right to them and it is probable that a significant revenue reversal will not occur. Always include the costs, though -- you cannot ignore costs just because you have not been paid.
 
 > **Common Mistake**: Failing to update the job budget when a change order is approved. If you add $350K to revenue but do not add the $280K cost to the budget, the job will show an artificially inflated margin, and the percent complete calculation will be distorted.
 
@@ -995,13 +1011,11 @@ A CPI of 0.92 means the contractor is getting only $0.92 of value for every $1.0
 ### Answer 5: A) $5,428,571
 
 ```
-EAC = BAC / CPI = $5,000,000 / 0.92 = $5,434,783
-
-(Rounded to match answer choices: $5,428,571 uses exact CPI = $1,750,000/$1,900,000 = 0.921053)
-
-More precisely:
-EAC = $5,000,000 / (1,750,000/1,900,000) = $5,000,000 x (1,900,000/1,750,000) = $5,428,571
+CPI = $1,750,000 / $1,900,000 = 0.921053  (keep it unrounded)
+EAC = BAC / CPI = $5,000,000 / 0.921053 = $5,428,571
 ```
+
+Using the rounded 0.92 gives $5,434,783, which is not an answer choice. Don't round until the last step.
 
 This means the project is forecast to cost $5,428,571 instead of the budgeted $5,000,000 -- an overrun of $428,571. This formula (BAC/CPI) assumes that current cost inefficiency will continue for the remaining work.
 
@@ -1041,7 +1055,7 @@ Under ASC 606, unapproved change orders are treated as **variable consideration*
 2. **May include revenue** only to the extent it is probable that a significant revenue reversal will not occur (the "constraint")
 3. A verbal acknowledgment may support probable approval, but without documentation and a signed change order, the contractor should be cautious
 
-Option A is too aggressive. Option C ignores real costs that were incurred. Option D is backwards.
+Option A is too aggressive as stated: agreement that work was necessary is not agreement on price. If the verbal approval creates an enforceable right to payment, the contractor may include the portion that passes the constraint. Option C ignores real costs that were incurred. Option D is backwards.
 
 ---
 
@@ -1090,8 +1104,8 @@ This question illustrates the **under-absorption trap**: even if overhead spendi
 | Projected Final Cost | Actual to Date / % Complete |
 | Productivity Rate | Units Installed / Labor Hours |
 | Markup vs. Margin | Markup = Profit / Cost; Margin = Profit / Price |
-| Break-Even Revenue | Fixed Costs / Gross Margin % |
+| Break-Even Revenue | Total Fixed Costs / Contribution Margin % |
 
 ---
 
-*Last updated: March 2026. Study this domain in conjunction with [Domain 2: Accounting & Financial Reporting](domain-2-accounting.md) -- job cost data drives the WIP schedule, which is the most heavily tested topic on the entire exam.*
+*Last Updated: December 2026. Study this domain in conjunction with [Domain 2: Accounting & Financial Reporting](domain-2-accounting.md) -- job cost data drives the WIP schedule, which supports the two largest exam domains.*
