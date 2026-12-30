@@ -1395,7 +1395,7 @@ A: Year-by-year recalculation: Each prior year's % complete is recalculated usin
 
 **Card 332**
 Q: What is the "de minimis" exception to the look-back method?
-A: No look-back is required for a contract that meets BOTH tests: (1) completed within 2 years of starting, AND (2) gross price not over the LESSER of $1,000,000 or 1% of average annual gross receipts for the 3 prior years. The $1M is not indexed. (The IRS's December 2025 instructions use 3 years for contracts entered into after July 4, 2025; see the [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf).) There is also an elective exception when each year's income is within 10% of the look-back amount.
+A: No look-back is required for a contract that meets BOTH tests: (1) completed within 2 years of starting, AND (2) gross price not over the LESSER of $1,000,000 or 1% of average annual gross receipts for the 3 prior years. The $1M is not indexed. Sources conflict for contracts entered into after July 4, 2025: the December 2025 [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf) mention 3 years, but [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) does not list a change to the look-back rule. Study the 2-year rule, and check with a tax advisor on a real contract that runs 2 to 3 years. There is also an elective exception when each year's income is within 10% of the look-back amount.
 
 **Card 333**
 Q: A contractor buys and places in service a $500K excavator in 2026. What depreciation options are available?
@@ -1447,7 +1447,7 @@ A: Most use calendar year (12/31), but some choose a fiscal year aligned with th
 
 **Card 345**
 Q: What is "exempt contract" status for small contractors?
-A: Contracts exempt from mandatory PCM: (1) the contractor meets the small contractor test ($32M for 2026) AND expects the contract to finish within 2 years of commencement (3 years for residential contracts that aren't home construction contracts), OR (2) it's a home construction contract, OR (3) it's a residential construction contract entered into in a tax year beginning after July 4, 2025. The last two apply at any contractor size.
+A: Contracts exempt from mandatory PCM: (1) the contractor meets the small contractor test ($32M for 2026) AND expects the contract to finish within 2 years of commencement, OR (2) it's a home construction contract, OR (3) it's a residential construction contract entered into in a tax year beginning after July 4, 2025. The last two apply at any contractor size.
 
 **Card 346**
 Q: A contractor doing work in 5 states has employees in 3 of those states. What payroll and withholding obligations exist?

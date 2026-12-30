@@ -68,7 +68,7 @@ The good news: **less changed than the industry feared.** The fundamental outcom
 | Over-time recognition | Low | Construction still qualifies for over-time recognition in nearly all cases |
 | Cost-to-cost method | Low | Still the most common input method |
 | Completed-contract method | **High** | Eliminated — no longer permitted |
-| Change orders | **Medium** | Approved changes follow the contract modification rules; unapproved or unpriced changes are variable consideration subject to the constraint |
+| Change orders | **Medium** | Approved changes follow the contract modification rules. If the price is not agreed, estimate it as variable consideration subject to the constraint. Unapproved changes first need an enforceable right |
 | Claims | **Medium-High** | Variable consideration; include only to the extent it is probable that a significant reversal will not occur |
 | Combining/segmenting contracts | Medium | New criteria; different from SOP 81-1 |
 | Disclosures | **High** | Significantly expanded requirements |
@@ -214,7 +214,7 @@ This is where construction gets complex. Variable consideration includes ANY amo
 
 | Type | Description | Example |
 |---|---|---|
-| **Approved but unpriced change orders** | Scope agreed, price still open (an approved *and priced* change order is a contract modification, not variable consideration; see Section 3) | Owner directs a conference room to be added, price to follow |
+| **Approved but unpriced change orders** | Scope agreed, price still open. This is a contract modification, and its *price* is estimated as variable consideration. If the price is also agreed, there is nothing variable to estimate (see Section 3) | Owner directs a conference room to be added, price to follow |
 | **Pending change orders** | Scope changes submitted but not yet approved | Contractor submitted change order, owner reviewing |
 | **Unapproved change orders/claims** | Disputes over additional work or changed conditions | Contractor claims differing site conditions entitled it to extra compensation |
 | **Incentive/bonus payments** | Bonuses for early completion or performance targets | $500,000 bonus for completing 30 days early |

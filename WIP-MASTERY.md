@@ -543,7 +543,7 @@ The contractor is funding $150,000 of this project from other sources. Add retai
 
 ### The Critical Rule for Loss Contracts
 
-> **EXAM ALERT -- THIS IS CRITICAL:** Under **GAAP (ASC 605-35-25-45 to 46)**, when a contract is estimated to result in a loss, the **ENTIRE estimated loss must be recognized IMMEDIATELY** -- not ratably over the life of the contract. This is true regardless of the percentage of completion. (For **income tax**, there is no loss provision: the loss is recognized only as costs are incurred, which creates a book-tax difference.)
+> **EXAM ALERT -- THIS IS CRITICAL:** Under **GAAP (ASC 605-35-25-45 to 46)**, when a contract is estimated to result in a loss, the **ENTIRE estimated loss must be recognized IMMEDIATELY** -- not ratably over the life of the contract. This is true regardless of the percentage of completion. (For **income tax**, there is no loss provision. Under tax PCM the loss comes through as costs are incurred; under CCM it is generally deferred until completion. Either way there is a book-tax difference.)
 
 ### Step-by-Step Calculation
 
@@ -875,7 +875,7 @@ Watch for these warning signs:
 
 | Account | Description |
 |---|---|
-| Costs and Estimated Earnings in Excess of Billings (Under-Billings) -- "contract assets" | Work performed but not yet billed. SUM of all under-billed contracts. |
+| Costs and Estimated Earnings in Excess of Billings (Under-Billings) -- "contract assets" | Work performed but not yet billed, plus billed retainage that is still conditional (see below), net by contract. SUM of all contracts in an asset position. |
 | Retainage Receivable | Amounts billed but held back by owners, **only if nothing but the passage of time remains** before payment is due |
 
 **Retainage under ASC 606:** Retainage that still depends on completing the work or on acceptance is conditional, so it belongs in the net contract asset or liability for that contract, even though it has been billed. See the [FASB staff paper (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf). The problems in this guide ignore retainage to keep the arithmetic clear.

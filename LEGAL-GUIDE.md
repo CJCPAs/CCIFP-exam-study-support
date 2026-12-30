@@ -86,11 +86,13 @@ Without such a clause, a fixed-price contractor usually carries the risk.
 
 ### Worked example: late notice of a constructive change
 
-On a federal fixed-price job, a government inspector's instructions add $3,000 per day of extra work, starting on Day 1. The contractor gives written notice on Day 35. The specifications were not defective.
+On a federal fixed-price job, instructions from the contracting officer add $3,000 per day of extra work, starting on Day 1. They are not labelled a change order. The contractor gives the contracting officer written notice on Day 35, stating the date, circumstances, and source of the order and that it regards the order as a change. The specifications were not defective.
+
+(An inspector usually has no authority to change the contract. If the instruction came from an inspector, first establish that authority or get the contracting officer to confirm it.)
 
 - Under FAR 52.243-4, costs incurred more than 20 days before the notice are not recoverable. Those are the costs of Days 1 to 14.
 - Cost lost to late notice = 14 x $3,000 = **$42,000**.
-- Notice by Day 21 would have preserved all of it.
+- The same notice given by Day 21 would have preserved all of it.
 
 ---
 
@@ -263,7 +265,7 @@ In AIA agreements the parties choose arbitration or litigation. If they choose n
 This overlaps with Human Resources (7%). See [Module 7](domain-7-management.md) for payroll figures.
 
 - **FLSA overtime:** non-exempt employees earn at least 1.5 times their regular rate for hours over 40 in a workweek. Some states also require daily overtime.
-- **Exempt status** needs a salary of at least $684 per week under the federal rule *and* a duties test. A salary alone does not make a job exempt.
+- **Exempt status** for executive, administrative, and professional employees generally needs a salary of at least $684 per week under the federal rule *and* a duties test. A salary alone does not make a job exempt. Some exemptions differ: outside sales has [no salary requirement](https://www.dol.gov/agencies/whd/fact-sheets/17f-overtime-outside-sales), and certain computer employees can be paid hourly.
 - **Davis-Bacon Act:** prevailing wages and fringe benefits, plus weekly certified payroll, on federal construction contracts over $2,000. Related Acts extend it to many federally assisted projects.
 - **Employee or independent contractor?** Labels and signed agreements do not decide it. For federal wage law, DOL announced a [new final rule on November 19, 2026](https://www.dol.gov/index.php/newsroom/releases/whd/whd20261119) that rescinds its 2024 rule. It keeps an economic reality test and gives most weight to control over the work and the opportunity for profit or loss. Law firms report an [effective date of January 22, 2027](https://www.hklaw.com/en/insights/publications/2026/11/dol-finalizes-independent-contractor-rule-restoring-2021-standard). It does not change the tax-law test, and state tests can be stricter. The exam may not reflect it yet.
 - **Retaliation** against workers who report wage or safety problems is unlawful under several federal and state laws.

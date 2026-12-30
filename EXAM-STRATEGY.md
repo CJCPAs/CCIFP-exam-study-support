@@ -151,7 +151,7 @@ This is the largest block of points on the exam.
 
 **ASC 606 Questions:**
 - Know the 5 steps cold — they'll test which step applies
-- "Variable consideration" = unapproved or unpriced change orders, claims, incentives, LDs (approved, priced change orders are contract modifications)
+- "Variable consideration" = the open price of unpriced or unapproved change orders, claims, incentives, LDs (an approved change is a contract modification even if its price is still open)
 - "Constraint" = include only to the extent it is **probable** that no significant reversal will occur ("highly probable" is the IFRS 15 wording)
 - Construction = over time recognition (almost always)
 - Input method = cost-to-cost (most common in construction)
@@ -183,7 +183,7 @@ About 12 questions. Know the rules below, but do not let tax take study time fro
 - Large → PCM for non-exempt contracts
 - Small, and the contract is expected to finish within 2 years → options available (CCM, PCM, accrual, and others)
 - The 10% method is an election for contracts already on PCM
-- Know exceptions at any contractor size: home construction (4 or fewer units per building) and, for contracts entered into in tax years beginning after July 4, 2025, residential construction such as apartments and condos
+- Know exceptions at any contractor size: home construction (4 or fewer units per building) and, for contracts entered into in tax years beginning after July 4, 2025, residential construction such as apartments and condos. Both also need at least 80% of estimated total costs to be for the dwelling units and related site improvements
 
 **Look-Back Questions:**
 - These are multi-step calculations — flag them and return if they slow you down
@@ -218,7 +218,7 @@ About 12 questions. Know the rules below, but do not let tax take study time fro
 Decision tree:
 1. Is this a GAAP or tax question? (Critical distinction!)
 2. If GAAP → ASC 606 (over time for construction, cost-to-cost usually)
-3. If tax → Is the contract exempt (small contractor and 2 years, or home/residential)? → If not, PCM; if so, CCM and other methods are available
+3. If tax → Is the contract exempt (small contractor and 2 years; home construction; or residential construction entered into in a tax year beginning after July 4, 2025)? Older residential contracts of large contractors may use the 70/30 method → If not, PCM; if so, CCM and other methods are available
 
 ### Pattern 2: "What amount should be recognized?"
 
@@ -235,7 +235,7 @@ Common classifications:
 - Under-billing → Current asset
 - Retention → Receivable if only time remains; part of the net contract asset or liability if release depends on further performance or acceptance. Contractors often classify by operating cycle rather than a strict 12 months
 - Mobilization costs → Consider ASC 340-40
-- Approved, priced change orders → Contract modification; unapproved or unpriced → variable consideration
+- Approved, priced change orders → Contract modification. Approved but unpriced → Contract modification with the price estimated as variable consideration. Unapproved → no revenue unless the right is enforceable, then variable consideration
 
 ### Pattern 4: "What is the impact of...?"
 

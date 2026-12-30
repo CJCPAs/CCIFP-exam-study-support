@@ -521,7 +521,7 @@ The taxpayer files Form 8697 for the Year 3 completion year and claims $3,103 in
 
 **1. Small contract exception (mandatory).** Look-back does not apply if **both** are true:
 
-- The contract is completed within 2 years of the contract commencement date (3 years for contracts entered into after July 4, 2025, per the December 2025 [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf)), **and**
+- The contract is completed within 2 years of the contract commencement date (the December 2025 [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf) mention 3 years for contracts entered into after July 4, 2025, but [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) does not list a change to the look-back rule; use 2 years for study and check with a tax advisor on a real contract), **and**
 - The gross contract price does not exceed the **lesser of** $1,000,000 **or** 1% of the contractor's average annual gross receipts for the 3 prior tax years
 
 The $1,000,000 figure is **not** indexed for inflation.
@@ -1695,6 +1695,7 @@ Pacific Coast Builders is headquartered in Oregon (no sales tax). In 2026 they p
 
 **Notes:**
 - Figures change every year. Confirm them against the current IRS revenue procedure before using them on a return.
+- The 1099 row covers nonemployee compensation and most Form 1099-MISC payments, such as rents. Exceptions: royalties stay at $10 and gross proceeds paid to attorneys at $600 ([IRS instructions](https://www.irs.gov/pub/irs-pdf/i1099mec.pdf)).
 - States set their own rules. Many do not follow federal bonus depreciation, Section 179, or 1099 thresholds.
 
 ---

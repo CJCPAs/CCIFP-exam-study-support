@@ -206,7 +206,10 @@ Step 1: For each prior year, recalculate revenue using ACTUAL total price and co
 
 Step 2: Calculate hypothetical tax for each year using actual revenue
 Step 3: Compare with the tax originally reported using estimated revenue
-Step 4: Interest = (Hypothetical Tax − Reported Tax) × IRS OVERPAYMENT Rate, compounded daily
+Step 4: Interest = (Hypothetical Tax − Reported Tax) × [(1 + daily rate)^days − 1]
+         Daily rate = IRS OVERPAYMENT rate / 365 (published quarterly)
+         Days = from that year's return due date to the completion year's return due date
+         Quick estimate: difference × annual rate × years. Do each year separately, then net
         Positive = you owe the IRS;  Negative = the IRS owes you
         (same rate in both directions; Form 8697)
 ```
@@ -532,12 +535,12 @@ SE Tax = 12.4% × Base, up to the Social Security wage base ($184,500 for 2026; 
 ### Installment Sale — Gross Profit Percentage
 
 ```
-Gross Profit % = (Selling Price − Adjusted Basis − Selling Expenses) / Contract Price
+Gross Profit % = (Selling Price − Adjusted Basis − Selling Expenses − Depreciation Recapture) / Contract Price
    Contract Price = Selling Price − debt the buyer assumes (up to basis)
 Taxable Gain Each Year = Principal Received × Gross Profit %
 ```
 
-Used when selling a construction company via installment sale. Depreciation recapture is taxed in the **year of sale** even if no cash is received, and inventory and receivables do not qualify. Interest is taxed separately.
+Used when selling a construction company via installment sale. Depreciation recapture is taxed in the **year of sale** even if no cash is received, so take it out of the gross profit above or it is taxed twice. Example: $100,000 price, $20,000 basis, $80,000 recapture → $80,000 taxed in year 1 and a 0% gross profit percentage. Inventory and receivables do not qualify. Interest is taxed separately.
 
 ---
 

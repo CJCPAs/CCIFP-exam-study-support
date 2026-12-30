@@ -106,7 +106,7 @@ Average = (Year 1 Gross Receipts + Year 2 Gross Receipts + Year 3 Gross Receipts
 
 #### Small Contractor Exemption
 
-The exemption has **two** requirements: (1) average annual gross receipts of **$32M or less** (2026), AND (2) at signing, the contractor expects the contract to be completed **within 2 years** of its start (3 years for residential construction contracts under the 2025 law). Qualifying contracts may use:
+The exemption has **two** requirements: (1) average annual gross receipts of **$32M or less** (2026), AND (2) at signing, the contractor expects the contract to be completed **within 2 years** of its start. (The 3-year period in the 2025 law is not part of this test. It decides whether a residential contract that is not a home construction contract must capitalize costs under Section 263A; see [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf).) Qualifying contracts may use:
 
 - **CCM** (maximum deferral)
 - **PCM** (if they choose)
@@ -251,7 +251,7 @@ Look-back interest receivable (approximate) = $116,667 x 7% = ~$8,167
 
 A contractor is **exempt from the look-back computation** if the contract meets BOTH conditions:
 
-1. The contract is completed within **2 years** of the start date (the December 2025 Form 8697 instructions say 3 years for contracts entered into in tax years beginning after July 4, 2025)
+1. The contract is completed within **2 years** of the start date (the December 2025 [Form 8697 instructions](https://www.irs.gov/pub/irs-pdf/i8697.pdf) mention 3 years for contracts entered into after July 4, 2025, but [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf) does not list a change to the look-back rule; use 2 years for study and check with a tax advisor on a real contract)
 2. The **gross contract price does not exceed the lesser of**:
    - $1,000,000 (fixed by statute, not indexed), OR
    - 1% of the contractor's average annual gross receipts for the 3 preceding tax years
@@ -400,7 +400,8 @@ Pass-through business owners (S-Corp shareholders, partners, LLC members, sole p
 
 ```
 QBI Deduction = the LESSER of:
-  20% x Qualified Business Income (after any W-2/UBIA limit below), or
+  20% x Qualified Business Income, capped at the W-2/UBIA limit below
+    (when it applies), or
   20% x (Taxable Income before this deduction - Net Capital Gain)
 ```
 
@@ -663,7 +664,7 @@ Multi-state contractors face withholding obligations:
 
 - **Employee withholding:** Must withhold income tax for the state where the employee works, not where they live (some states have reciprocity agreements)
 - **Nonresident withholding:** Some states require withholding on payments to nonresident subcontractors or pass-through entity owners
-- **Form 1099-NEC/MISC:** The reporting threshold rose from $600 to **$2,000 for payments made in 2026** and is **$2,100 for 2027** ([IRS Pub. 15](https://www.irs.gov/publications/p15)). Some states keep lower thresholds. Still collect a W-9 before the first payment to any subcontractor
+- **Form 1099-NEC/MISC:** The reporting threshold rose from $600 to **$2,000 for payments made in 2026** and is **$2,100 for 2027** ([IRS Pub. 15](https://www.irs.gov/publications/p15)). This covers nonemployee compensation and most other payments, such as rents; royalties stay at $10 and gross proceeds paid to attorneys at $600 on Form 1099-MISC ([IRS instructions](https://www.irs.gov/pub/irs-pdf/i1099mec.pdf)). Some states keep lower thresholds. Still collect a W-9 before the first payment to any subcontractor
 - **Per diem and travel:** Generally not subject to withholding, but misclassification is an audit risk
 
 ### Sales and Use Tax on Construction Materials
@@ -945,7 +946,7 @@ This prevents the contractor from being hit with $1,200,000 of additional income
 | **CAMT threshold** | $1B average AFSI | Corporate AMT (IRA 2022) |
 | **Look-back de minimis** | Completed within 2 years AND price not over the lesser of $1M or 1% of average receipts | Exemption from look-back computation |
 | **Excess business loss** | $256,000 single / $512,000 MFJ (2026) | Cap on net business losses against other income |
-| **Form 1099-NEC/MISC** | $2,000 (2026 payments); $2,100 (2027) | Reporting of payments to unincorporated subs and others |
+| **Form 1099-NEC/MISC** | $2,000 (2026 payments); $2,100 (2027). Royalties $10; attorney gross proceeds $600 | Reporting of payments to unincorporated subs and others |
 
 ---
 

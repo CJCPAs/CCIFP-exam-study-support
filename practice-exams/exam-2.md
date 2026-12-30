@@ -566,7 +566,7 @@ C) No contract income or costs are reported until the tax year in which at least
 D) 10% of the contract price is recognized as income in the first year regardless of completion
 
 **Question 58. [Domain 4]**
-Delta Construction LLC is taxed as a partnership with three equal members. The LLC has $900,000 of qualified business income (QBI) from construction operations. Each member's taxable income (before QBI deduction) is $250,000 (married filing jointly). The applicable W-2 wages paid by the LLC total $1,800,000 and the unadjusted basis of qualified property is $3,000,000. What is each member's QBI deduction?
+Delta Construction LLC is taxed as a partnership with three equal members. The LLC has $900,000 of qualified business income (QBI) from construction operations. Each member's taxable income (before QBI deduction) is $250,000 (married filing jointly), with no net capital gain. The applicable W-2 wages paid by the LLC total $1,800,000 and the unadjusted basis of qualified property is $3,000,000. What is each member's QBI deduction?
 
 A) $60,000
 B) $63,000
@@ -1126,7 +1126,7 @@ The amounts given are already **tax** amounts. Year 1: interest owed on $180,000
 The 10-percent method is an elective start-up deferral within PCM. The contractor reports no contract revenue and takes no contract cost deduction until the "10-percent year," the first tax year at the end of which at least 10% of estimated total contract costs have been incurred. In that year PCM catches up on a cumulative basis. See [Section 460(b)(5)](https://www.law.cornell.edu/uscode/text/26/460) and Treas. Reg. 1.460-4(b)(6). **Common mistake:** Reading "10%" as a split of contract income between PCM and another method.
 
 **Question 58. Answer: D**
-The deduction is the **lesser of** two amounts: (1) 20% of the member's QBI: $900,000 / 3 = $300,000 x 20% = $60,000; and (2) 20% of taxable income before the QBI deduction, less net capital gain: 20% x $250,000 = **$50,000** (assuming no net capital gain). The taxable income cap controls. At $250,000 MFJ, each member is below the 2026 threshold of $403,500, so the W-2 wage and property limits do not apply, and construction is not an SSTB. **Common mistake:** Stopping at 20% of QBI and forgetting the overall taxable income limit.
+The deduction is the **lesser of** two amounts: (1) 20% of the member's QBI: $900,000 / 3 = $300,000 x 20% = $60,000; and (2) 20% of taxable income before the QBI deduction, less net capital gain: 20% x $250,000 = **$50,000** (there is no net capital gain). The taxable income cap controls. At $250,000 MFJ, each member is below the 2026 threshold of $403,500, so the W-2 wage and property limits do not apply, and construction is not an SSTB. **Common mistake:** Stopping at 20% of QBI and forgetting the overall taxable income limit.
 
 **Question 59. Answer: D**
 For 2026 the SSTB phase-out begins at **$403,500** for married filing jointly ($201,750 for single filers) and is complete at $553,500 MFJ ($276,750 single), per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). Above the top of the range an SSTB produces no QBI deduction. The QBI deduction is now permanent at 20%, and the range widened to $150,000 MFJ / $75,000 single from 2026. (For 2024 the MFJ range was $383,900 to $483,900.) **Common mistake:** Using the single threshold for a joint return, or confusing the start of the range with the point of full elimination.

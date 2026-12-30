@@ -194,7 +194,7 @@ The **Davis-Bacon Act** requires contractors on federal construction contracts o
 | Item | 2026 | 2027 |
 |------|------|------|
 | **Social Security wage base** | $184,500 | $192,300 |
-| **1099-NEC/MISC reporting threshold** | $2,000 (was $600 for 2025 payments) | $2,100 |
+| **1099-NEC/MISC reporting threshold** | $2,000 for NEC and most 1099-MISC payments, such as rents (was $600 for 2025). Royalties stay at $10; attorney gross proceeds at $600 | $2,100 (same exceptions) |
 | **FUTA** | 6.0% on the first $7,000 of wages, usually 0.6% after the state credit; California employers pay a net 2.1% for 2026 because of a credit reduction | Same base and rate; credit-reduction states are set late in the year |
 
 - **FLSA white-collar exemption**: the federal salary floor is $684 per week ($35,568 a year). The higher 2024 levels were vacated in court. States can require more, and the duties test must also be met.

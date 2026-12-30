@@ -183,7 +183,7 @@ Notice how Job C receives $240,000 under direct costs but only $120,000 under la
 
 ### Consistency in Application
 
-**Home office overhead is not a GAAP contract cost.** Allocating G&A to jobs is a management tool for pricing and bid analysis. For financial statements, general and administrative costs are expensed as incurred unless the contract explicitly lets the contractor charge them to the customer (ASC 340-40-25-8), so keep them out of the cost-to-cost calculation in the WIP schedule.
+**Home office overhead is not a GAAP contract cost.** Allocating G&A to jobs is a management tool for pricing and bid analysis. For financial statements, general and administrative costs are expensed as incurred unless the contract explicitly lets the contractor charge them to the customer (ASC 340-40-25-8), so keep them out of the cost-to-cost calculation in the WIP schedule. G&A that the contract makes chargeable can be included, but only if it depicts progress on the work (ASC 606-10-55-21).
 
 > **Exam Alert**: GAAP and sound management both require **consistency** in cost allocation methods. You cannot switch allocation bases period to period to make jobs look more profitable. Once a method is selected, it should be applied consistently unless there is a valid business reason to change, and any change should be disclosed. The exam may present a scenario where switching methods artificially improves a job's margin -- the correct answer is that this is improper.
 
@@ -681,17 +681,22 @@ Job B has lower gross margin *and* absorbs more overhead because it has higher d
 ### Break-Even Analysis Incorporating Overhead
 
 ```
-Break-Even Revenue = Fixed Costs / Gross Margin %
-  (If gross margin is after job overhead, fixed costs = G&A only.
-   If gross margin is before job overhead, add fixed job overhead too.)
+Break-Even Revenue = Total Fixed Costs / Contribution Margin %
+  Total fixed costs = G&A + fixed job overhead
+  Contribution margin % = (Revenue - Variable Costs) / Revenue
 
 Example:
   Annual G&A overhead: $1,500,000
-  Target gross margin (after job overhead): 20%
-  Break-even revenue: $1,500,000 / 0.20 = $7,500,000
+  Fixed job overhead: $500,000
+  Variable costs: 75% of revenue, so contribution margin = 25%
+  Break-even revenue: $2,000,000 / 0.25 = $8,000,000
 
-  The company must generate $7.5M in revenue just to cover G&A.
-  Each revenue dollar above $7.5M adds about $0.20 of profit.
+  Check: $8,000,000 - $6,000,000 variable - $2,000,000 fixed = $0
+  Each revenue dollar above $8.0M adds about $0.25 of profit,
+  as long as fixed costs do not rise.
+
+  Do not divide by gross margin after fixed job overhead. That
+  percentage changes with revenue, so the answer comes out wrong.
 ```
 
 ### Under/Over-Absorbed Overhead
@@ -1099,7 +1104,7 @@ This question illustrates the **under-absorption trap**: even if overhead spendi
 | Projected Final Cost | Actual to Date / % Complete |
 | Productivity Rate | Units Installed / Labor Hours |
 | Markup vs. Margin | Markup = Profit / Cost; Margin = Profit / Price |
-| Break-Even Revenue | Fixed Costs / Gross Margin % |
+| Break-Even Revenue | Total Fixed Costs / Contribution Margin % |
 
 ---
 

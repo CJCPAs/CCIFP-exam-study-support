@@ -198,7 +198,7 @@
 
 **Look-Back Method** — *Domain 4* — Section 460 requirement to recompute prior-year tax on completed PCM contracts using actual (instead of estimated) results and pay or receive **interest** on the difference, at the IRS overpayment rate in both directions. Filed on Form 8697. Not required for contracts finished within 2 years whose price is no more than the lesser of $1,000,000 or 1% of average gross receipts.
 
-**Loss Contract** — *Domain 2* — A contract where total estimated costs exceed the contract price. Under GAAP, the ENTIRE estimated loss must be recognized as soon as it is evident — not just the proportional amount. For tax there is no loss provision; losses are recognized only as costs are incurred.
+**Loss Contract** — *Domain 2* — A contract where total estimated costs exceed the contract price. Under GAAP, the ENTIRE estimated loss must be recognized as soon as it is evident — not just the proportional amount. For tax there is no loss provision: under PCM the loss comes through as costs are incurred, and under CCM it is generally deferred until completion.
 
 **Lump Sum Contract** — *Domain 1, 3* — A contract with a fixed total price for the entire scope of work. Risk of cost overruns falls on the contractor.
 
@@ -437,7 +437,7 @@
 | QBI Phase-In (MFJ) | $394,600 | $403,500 | $416,600 | W-2/UBIA limitation begins |
 | Section 163(j) ATI Limit | 30% | 30% | 30% | Business interest deduction cap |
 | Social Security Wage Base | $176,100 | $184,500 | $192,300 | Payroll tax |
-| 1099-NEC/MISC Threshold (payments made in the year) | $600 | **$2,000** | $2,100 | Subcontractor reporting |
+| 1099-NEC/MISC Threshold (payments made in the year) | $600 | **$2,000** | $2,100 | Subcontractor reporting (royalties stay at $10; attorney gross proceeds at $600) |
 | Miller Act Bond Requirement | $150,000 | $150,000 | Confirm in the FAR | Performance and payment bonds on federal contracts above this |
 
 Sources: [Rev. Proc. 2024-40](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf) and [P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027), [SSA](https://www.ssa.gov/oact/cola/cbb.html), [IRS Pub. 15](https://www.irs.gov/publications/p15). Older exam material may use $29M (2023) or 60% bonus (2024).

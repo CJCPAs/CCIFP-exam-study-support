@@ -711,7 +711,10 @@ This net loss is the swing from the $1,218,000 of profit previously recognized t
 | Billings (to date) | $12,500,000 |
 | **Over/(Under) Billings** | **$542,105** |
 
-The project is **overbilled** by $542,105. This is a liability on the balance sheet. Retainage that depends on completion or acceptance ($1,250,000) is part of the *net* contract asset or liability rather than a receivable ([FASB staff paper, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf)).
+The WIP schedule shows the project **overbilled** by $542,105. The balance sheet depends on the retainage:
+
+- **If the $1,250,000 of retainage is due with only the passage of time,** it is a receivable, and the contract liability is $542,105.
+- **If it still depends on completion or acceptance,** it is not a receivable. It is part of the contract's net position: $11,957,895 earned - $11,250,000 billed and unconditional = a **contract asset of $707,895** ([FASB staff paper, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf)).
 
 Additionally, the **Provision for Loss on Contracts** of $157,895 appears as a separate current liability.
 
